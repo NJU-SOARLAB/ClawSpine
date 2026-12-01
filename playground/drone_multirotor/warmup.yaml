@@ -1,0 +1,40 @@
+# ClawSpine warmup configuration — Multirotor Drone (PX4 + MAVROS 2)
+protocol_version: "1.0"
+robot_id: "drone-px4-01"
+
+capabilities:
+  resources:
+    - flight_controller   # PX4 flight controller
+  sensors:
+    - imu                 # Vehicle attitude (VehicleAttitude)
+    - gps                 # Global position (VehicleGlobalPosition / SensorGps)
+    - local_position      # Local NED position (VehicleLocalPosition)
+    - barometer           # Altitude via barometer
+    - battery             # Battery status (BatteryStatus)
+    - distance_sensor     # Rangefinder / terrain following
+  actuators:
+    - 4_rotors            # Quadrotor ESCs
+  constraints:
+    max_speed_ms: 15.0            # Max horizontal speed
+    max_altitude_m: 120.0         # Max altitude AGL
+    max_climb_rate_ms: 5.0        # Max vertical speed
+    max_payload_kg: 0.5           # Max payload
+    endurance_min: 25             # Flight time on full battery
+
+# Hardware probe configuration
+probe:
+  timeout_s: 15
+  checks:
+    - name: gps
+      topic: /fmu/out/vehicle_global_position
+    - name: imu
+      topic: /fmu/out/vehicle_attitude
+    - name: battery
+      topic: /fmu/out/battery_status
+
+# Registered skills
+skills:
+  - name: safe-flight
+    version: "1.0.0"
+  - name: waypoint-navigation
+    version: "1.0.0"

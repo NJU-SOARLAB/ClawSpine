@@ -1,0 +1,16 @@
+{
+  "protocol_version": "2.0",
+  "type": "hello",
+  "message_id": "msg_invalid_auth",
+  "timestamp_ms": 1786766410000,
+  "payload": {
+    "client": { "id": "client", "name": "client" },
+    "supported_protocol_versions": ["2.0"],
+    "capabilities": [],
+    "auth": {
+      "scheme": "bearer",
+      "token": "fixture-only",
+      "credential_ref": "vault://must-not-mix"
+    }
+  }
+}

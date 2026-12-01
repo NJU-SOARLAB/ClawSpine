@@ -1,0 +1,34 @@
+{
+  "schema": "clawspine.robodojo.upstream.v1",
+  "repository": "RoboDojo-Benchmark/RoboDojo",
+  "revision": "ee67a1468510da7624a089164402359f2afc72c8",
+  "xpolicylab": {
+    "repository": "XPolicyLab/XPolicyLab",
+    "revision": "432f82b1758c5b1202e42a3dfe014546dbc50871"
+  },
+  "isaaclab": {
+    "repository": "yuechen0614/IsaacLab",
+    "revision": "afca7b09d60d8beb9c1cb28b43066499940b969b",
+    "archiveSha256": "ccb4caaa2df9542511274f04adfc831d3e1b35f04a7f5fc128d10864537dc0a3"
+  },
+  "curobo": {
+    "repository": "yuechen0614/curobo",
+    "revision": "d17b54ce32cba095c0b000c4c58777075d11de0e",
+    "archiveSha256": "64684411db8afcb8f372dfd6896a513a778b2319111a391f488082c5c5dced53"
+  },
+  "assets": {
+    "repository": "RoboDojo-Benchmark/RoboDojo",
+    "revision": "0a709fe7863f6c869a8d141676585a883fce4270",
+    "cardLicense": "apache-2.0",
+    "expectedFiles": 15365,
+    "expectedBytes": 41269513111,
+    "modelscopeMirrorRevision": "0e56d8c4c1fd616ead5f72f2a672ebc739fc40ae"
+  },
+  "canonicalTasks": 42,
+  "runnableConfigurations": 54,
+  "environment": "arx_x5",
+  "embodiment": "dual_x5",
+  "smokeTask": "stack_bowls",
+  "smokeLayout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_0.json",
+  "licenseNote": "Pinned LICENSE and pyproject.toml say MIT; README says non-commercial research. Preserve upstream notices and use this integration for research/evaluation; asset-card licensing is recorded separately."
+}

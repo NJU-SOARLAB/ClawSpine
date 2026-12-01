@@ -1,0 +1,159 @@
+{
+  "name": "@clawspine/dsh-runtime",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness compatibility boundary and native runtime services for ClawSpine",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./codex-ultra": {
+      "types": "./dist/codex-ultra.d.ts",
+      "default": "./dist/codex-ultra.js"
+    },
+    "./native": {
+      "types": "./dist/native.d.ts",
+      "default": "./dist/native.js"
+    },
+    "./body-protocol": {
+      "types": "./dist/body-protocol.d.ts",
+      "default": "./dist/body-protocol.js"
+    },
+    "./event-bridge": {
+      "types": "./dist/event-bridge.d.ts",
+      "default": "./dist/event-bridge.js"
+    },
+    "./body-plugin": {
+      "types": "./dist/body-plugin.d.ts",
+      "default": "./dist/body-plugin.js"
+    },
+    "./mobile-body-adapter": {
+      "types": "./dist/mobile-body-adapter.d.ts",
+      "default": "./dist/mobile-body-adapter.js"
+    },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./compat/rc6": {
+      "types": "./dist/compat/rc6.d.ts",
+      "default": "./dist/compat/rc6.js"
+    },
+    "./compat/rc6-agent-loop": {
+      "types": "./dist/compat/rc6-agent-loop.d.ts",
+      "default": "./dist/compat/rc6-agent-loop.js"
+    },
+    "./compat/rc6-ui-host": {
+      "types": "./dist/compat/rc6-ui-host.d.ts",
+      "default": "./dist/compat/rc6-ui-host.js"
+    },
+    "./compat/rc6-ui-client": {
+      "types": "./dist/compat/rc6-ui-client.d.ts",
+      "default": "./dist/compat/rc6-ui-client.js"
+    },
+    "./terminal-results": {
+      "types": "./dist/terminal-results.d.ts",
+      "default": "./dist/terminal-results.js"
+    },
+    "./terminal-presentation": {
+      "types": "./dist/terminal-presentation.d.ts",
+      "default": "./dist/terminal-presentation.js"
+    },
+    "./package.json": "./package.json",
+    "./compat": {
+      "types": "./dist/compat/index.d.ts",
+      "default": "./dist/compat/index.js"
+    },
+    "./compat/agent-loop": {
+      "types": "./dist/compat/agent-loop.d.ts",
+      "default": "./dist/compat/agent-loop.js"
+    },
+    "./compat/ui-client": {
+      "types": "./dist/compat/ui-client.d.ts",
+      "default": "./dist/compat/ui-client.js"
+    },
+    "./compat/ui-host": {
+      "types": "./dist/compat/ui-host.d.ts",
+      "default": "./dist/compat/ui-host.js"
+    }
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "verify": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@clawspine/core": "workspace:*",
+    "@deepseek-ai/schemastery": "3.19.0",
+    "@deepseek-ai/dsh-util-values": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-executor-native": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tool-executor-ptc": "0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-ui-settings": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "catalog:",
+    "@deepseek-ai/dsh-agent": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-agent-loop": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-attachment": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-connection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-layout": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-sidebar": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-persistence": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-persistence-jsonl": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-title": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-api-gateway": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-session": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-chat": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-projection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-sidebar-right": "0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-settings": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-settings": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "catalog:",
+    "@deepseek-ai/dsh-agent": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-agent-loop": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-attachment": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-connection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-layout": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-sidebar": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-persistence": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-persistence-jsonl": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-title": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "@deepseek-ai/dsh-api-gateway": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-session": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-chat": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session-projection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-sidebar-right": "0.2.2-rc.5"
+  },
+  "license": "LGPL-3.0-or-later"
+}

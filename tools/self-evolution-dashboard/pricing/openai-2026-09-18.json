@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "pricing_version": "openai-2026-09-18-v1",
+  "checked_at": "2026-09-18T06:10:00Z",
+  "as_of": "2026-09-18",
+  "effective_from": "2026-09-18",
+  "effective_date_basis": "checked-date reference snapshot; upstream historical effective date not established",
+  "currency": "USD",
+  "historical_policy": "pin this catalog version in exports; do not claim historical invoices or silently reprice previous snapshots",
+  "sources": [
+    {
+      "id": "astra_model",
+      "title": "GPT-6 Astra Model",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "gpt-6-astra; USD/M 10 input, 1 cache read, 12.5 cache write, 50 output; input>272000: input/cache x2 output x1.5; Batch/Flex x0.5; Fast x2"
+    },
+    {
+      "id": "astra_launch",
+      "title": "GPT-6 Astra: A new generation of intelligence",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "API model ID gpt-6-astra; standard10/50USD/M; Fast x2; Astra included in existing subscription allowances"
+    },
+    {
+      "id": "api_pricing",
+      "title": "OpenAI API Pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "Astra short10/1/12.5/50, long20/2/25/75 USD/M; eligible data residency +10%; priority renamed Fast 2026-07-30"
+    },
+    {
+      "id": "api_cache",
+      "title": "Prompt caching",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "ordinary=input-cached-cache_write; cache writes replace ordinary input category at1.25x; cached read0.1x; use reported usage categories"
+    },
+    {
+      "id": "api_fast",
+      "title": "Fast mode",
+      "url": "https://developers.openai.com/api/docs/guides/fast-mode",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "service_tier priority and fast equivalent; actual response tier controls, default on downgrade"
+    },
+    {
+      "id": "pro_tiers",
+      "title": "About ChatGPT Pro tiers",
+      "url": "https://help.openai.com/en/articles/9793128-what-is-chatgpt-pro/",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "Pro100=5x Plus; Pro200=20x Plus; new200 subscriptions/upgrades paused since2026-09-10; existing200 renew; no annual billing"
+    },
+    {
+      "id": "codex_pricing",
+      "title": "ChatGPT Work and Codex Pricing",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "requested_url": "https://developers.openai.com/codex/pricing",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened following redirect",
+      "facts": "shared agentic pool; Astra5h local-message estimates Pro5x25–225/Pro20x100–900, not fixed limits; extra-credit rates250/25/1250 perM input/cache/output; Astra product Fast2.5x"
+    },
+    {
+      "id": "astra_allowance",
+      "title": "Managing usage with GPT-6 Astra in Work and Codex",
+      "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "5h and weekly windows distinct; both must allow usage; banked/full purchased resets change weekly dates; Chat Pro-model messages are separate"
+    },
+    {
+      "id": "personal_credits",
+      "title": "Using Credits for Flexible Usage in ChatGPT (Personal plans)",
+      "url": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "additional credits used after included limits; prices/availability depend on account/region/plan; not API credits; other eligible agentic products share pool"
+    },
+    {
+      "id": "pro_monthly",
+      "title": "ChatGPT Voice (plan monthly price labels only)",
+      "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "explicit Pro100/month and Pro200/month labels; no Voice allowance imported into Codex"
+    },
+    {
+      "id": "enterprise_distinction",
+      "title": "ChatGPT Rate Card (Enterprise token-based pricing)",
+      "url": "https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing",
+      "checked_at": "2026-09-18T06:10:00Z",
+      "method": "official page opened",
+      "facts": "eligible Enterprise token agreements only; Astra Codex no long-context multiplier or cache-write charge; product Fast2.5x; does not publish Pro weekly quota"
+    },
+    {
+      "id": "api_reasoning",
+      "title": "Reasoning models",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning",
+      "checked_at": "2026-09-18T06:18:18.516226+00:00",
+      "method": "official page opened",
+      "facts": "Usage output_tokens includes reasoning_tokens in output_tokens_details; reasoning is billed at output rates and not added twice"
+    }
+  ],
+  "models": [
+    {
+      "model": "gpt-6-astra",
+      "reference_provider": "openai_direct_api",
+      "price_kind": "official_api_replacement_reference",
+      "currency": "USD",
+      "unit": "per_1000000_tokens",
+      "region": "global_standard_without_data_residency_uplift",
+      "rates": {
+        "input": 10,
+        "cached_input": 1,
+        "cache_write_input": 12.5,
+        "output": 50
+      },
+      "long_context": {
+        "criterion": "individual_request_input_tokens > 272000",
+        "threshold_input_tokens": 272000,
+        "strictly_greater": true,
+        "scope": "full_request",
+        "multipliers": {
+          "input": 2,
+          "cached_input": 2,
+          "cache_write_input": 2,
+          "output": 1.5
+        }
+      },
+      "mode_multipliers": {
+        "standard": 1,
+        "default": 1,
+        "batch": 0.5,
+        "flex": 0.5,
+        "fast": 2,
+        "priority": 2
+      },
+      "data_residency_multiplier": 1.1,
+      "peak_offpeak": "no time-of-day differential established in checked API sources",
+      "api_usage_tiers": "API RPM/TPM limits do not establish a different per-token price",
+      "cache_semantics": "input includes cached reads and writes; ordinary_input=input-cached_input-cache_write_input; writes replace ordinary price",
+      "reasoning_semantics": "reasoning tokens are a subset of output; never add twice",
+      "missing_fields": "missing cache/context/tier is unknown; calculate labeled bounds/scenarios; do not use cumulative session input for request context threshold",
+      "sources": [
+        "astra_model",
+        "astra_launch",
+        "api_pricing",
+        "api_cache",
+        "api_fast",
+        "api_reasoning"
+      ]
+    }
+  ],
+  "codex_product_reference": {
+    "currency": "credits",
+    "rates_per_million": {
+      "input": 250,
+      "cached_input": 25,
+      "output": 1250
+    },
+    "fast_multiplier": 2.5,
+    "included_pro_weekly_credits": null,
+    "included_pro_weekly_tokens": null,
+    "usage": "Published additional-credit tariff only; neither an included allowance nor an actual account debit",
+    "enterprise_exception_not_pro_authority": {
+      "astra_codex_long_context_multiplier": 1,
+      "cache_write_charge": 0,
+      "scope": "eligible Enterprise token-based agreements"
+    },
+    "sources": [
+      "codex_pricing",
+      "personal_credits",
+      "enterprise_distinction"
+    ]
+  },
+  "chatgpt_pro": {
+    "status": "assumption_based_equivalent_not_actual_quota",
+    "default_tier": "pro_200",
+    "default_tier_basis": "traditional Pro200 reference chosen as an explicit accounting assumption; user did not specify tier, and local plan_type=pro does not distinguish100/200",
+    "official_fixed_weekly_token_or_credit_allowance": null,
+    "tiers": [
+      {
+        "id": "pro_100",
+        "monthly_usd": 100,
+        "relative_to_plus": 5,
+        "capacity_factor_relative_to_pro200": 0.25,
+        "weekly_membership_allocation_usd": 23.076923076923077,
+        "availability": "new and existing plans available as checked"
+      },
+      {
+        "id": "pro_200",
+        "monthly_usd": 200,
+        "relative_to_plus": 20,
+        "capacity_factor_relative_to_pro200": 1,
+        "weekly_membership_allocation_usd": 46.15384615384615,
+        "availability": "existing subscriptions continue; new subscriptions/upgrades paused since2026-09-10"
+      }
+    ],
+    "windows": {
+      "five_hour_minutes": 300,
+      "weekly_minutes": 10080,
+      "policy": "distinct reset windows; follow observed reset IDs/timestamps, not calendar week; resets may change weekly date"
+    },
+    "calibration_anchor": {
+      "evidence_path": "reports/codex-quota-calibration-2026-09-18.json",
+      "status": "conditional_local_observation_not_clean_account_calibration",
+      "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+      "provider": "openai_codex_subscription",
+      "model": "gpt-6-astra",
+      "plan_type": "pro",
+      "account_identity": null,
+      "start": "2026-09-17T19:28:30.032Z",
+      "end": "2026-09-17T22:30:10.342Z",
+      "window_minutes": 10080,
+      "resets_at": 1789970241,
+      "start_used_percent": 76,
+      "end_used_percent": 100,
+      "delta_percentage_points": 24,
+      "request_count": 229,
+      "long_context_requests": 120,
+      "input_tokens": 64576557,
+      "cached_input_tokens": 64006912,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 184083,
+      "reasoning_output_tokens": 82539,
+      "total_tokens": 64760640,
+      "actual_service_tier": "default",
+      "reference_metric": "API Standard same reported token categories, per-request context tiers; observed Codex cache_write=0; excludes tool fees and regional uplift",
+      "reference_api_usd": 131.021445,
+      "api_counterfactual_all_uncached_written_extra_usd": 2.1449,
+      "conditional_capacity_api_usd": 545.9226875,
+      "rounding_uncertainty_percentage_points": 1,
+      "conditional_capacity_rounding_low_usd": 524.08578,
+      "conditional_capacity_rounding_high_usd": 569.6584565217393,
+      "caveats": [
+        "unknown account identity and Pro tier",
+        "other foreground/unregistered/shared-feature usage may contribute to percentage delta",
+        "end100 may be saturated so percentage granularity is not the only uncertainty",
+        "no proof included-usage charge is proportional to API price metric",
+        "different cache/reasoning/context mix can alter transferability",
+        "observed cache-write0 is Codex usage; hypothetical direct API caching could differ"
+      ]
+    },
+    "capacity_scenarios": [
+      {
+        "id": "low_capacity",
+        "tracked_share_assumption": 1,
+        "weekly_api_equivalent_capacity_usd": 545.9226875,
+        "meaning": "all observed percentage delta attributed to tracked interval; smallest configured capacity and largest experiment share"
+      },
+      {
+        "id": "base_capacity",
+        "tracked_share_assumption": 0.75,
+        "weekly_api_equivalent_capacity_usd": 727.8969166666667,
+        "meaning": "sensitivity assumption: tracked interval supplies75% of consumption; not observed75% coverage"
+      },
+      {
+        "id": "high_capacity",
+        "tracked_share_assumption": 0.5,
+        "weekly_api_equivalent_capacity_usd": 1091.845375,
+        "meaning": "sensitivity assumption: tracked interval supplies50% of consumption; not a statistical upper bound"
+      }
+    ],
+    "scenario_basis": "Observation anchors scale. Fractions1,0.75,0.5 intentionally span no/moderate/substantial untracked shared usage; they are editable sensitivity choices, not measured probabilities or official limits. Actual capacity may lie outside configured range.",
+    "formulas": {
+      "capacity": "100 * interval_api_reference_usd / (delta_percentage_points * tracked_share_assumption)",
+      "tier_capacity": "pro200_scenario_capacity * tier.relative_to_plus / 20 (proportional counterfactual assumption)",
+      "experiment_weekly_share": "experiment_api_reference_usd / tier_capacity; multiply100 for percent; allow >100%",
+      "allocated_membership_usd": "monthly_usd * 12 / 52 * experiment_weekly_share",
+      "monthly_fee_value_equivalence": "experiment_api_reference_usd / monthly_usd; this is not weekly allowance share"
+    },
+    "actual_cash_spend": null,
+    "actual_account_remaining": null,
+    "do_not": "Do not use API dollars/monthly fee as weekly quota%; do not infer five-hour capacity by multiplying official message ranges; do not label scenarios actual debits; do not aggregate unknown-provider usage into known account usage.",
+    "sources": [
+      "pro_tiers",
+      "codex_pricing",
+      "astra_allowance",
+      "personal_credits",
+      "pro_monthly"
+    ]
+  },
+  "fx": {
+    "enabled": false,
+    "rates": [],
+    "policy": "keep USD/CNY separate until a dated sourced conversion is explicitly configured"
+  }
+}

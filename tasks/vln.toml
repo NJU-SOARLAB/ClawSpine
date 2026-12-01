@@ -1,0 +1,93 @@
+# Local VLN task definition for this workspace; select it via fresh.task_profile_file.
+# No sealed selection instructions, ground-truth routes, or scores are copied here.
+schema = "self-evolution.task.v1"
+id = "vln"
+title = "General vision-and-language navigation: local R2R-CE / RxR-CE comparison"
+execution_template = "/home/user/develop/ClawSpineEvolution/pipeline-12h-20260930/repair-r2/preparation/template"
+meta_instruction = """
+Develop a general vision-and-language navigation algorithm that follows natural-language instructions using current and historical permitted visual observations and action feedback. Aim to surpass the current state of the art through transferable improvements, while maintaining strong navigation performance and practical end-to-end time cost across tasks and environments.
+
+Use evaluation feedback to understand underlying navigation capability problems. Seek inspiration and deepen that understanding through high-quality papers, but do not be confined to reproducing their methods. Form your own hypotheses, combine ideas and design better mechanisms. Build on useful open-source algorithms, projects and pretrained models to strengthen local harness modules. YOLO and SAM families are examples, not required choices or limits. Default to existing pretrained weights and avoid training models ourselves; prioritize module selection, integration and algorithm design over training new weights or patching benchmark-specific cases. Retain the sources actually inspected and explain each adopted component's intended contribution.
+
+Keep the user-configured network LLM, such as DeepSeek V4.1 Flash, as the supporting VLN model and respect its provider/model binding. Develop complementary algorithms and appropriately sized models that run locally inside the harness, where useful for perception, language–vision grounding, spatial understanding, memory, state estimation, planning and action feedback. Choose the cloud/local division of work and module organization from evidence. Spatial memory, topological representations and other internal structures are optional, testable hypotheses rather than a prescribed architecture.
+
+For early development, allow Thor-class platforms and PRO6000-class development hardware; do not prematurely enforce Orin NX or AGX Orin resource limits. Keep a credible path toward practical embedded deployment. Seek a good navigation-quality/latency/resource trade-off, considering network round trips, local computation, memory use and model size. Distinguish measurements on the hardware actually used from deployment estimates and future on-device verification.
+
+Use the configured benchmarks to test one shared algorithm and source lineage. Examine success, route quality, generalization and execution cost; fewer calls or smaller models alone do not establish better navigation. A claim of exceeding SOTA requires credible, comparable evaluation conditions and evidence; local pilot improvements are development evidence. Use public DEV feedback for design and preserve the frozen evaluator and selection boundaries.
+
+Keep Hindsight research memory distinct from the robot's memory: Hindsight supports the outer research process; robot memory belongs to the evaluated algorithm and its permitted observation interface.
+"""
+
+[[objectives]]
+metric = "success_rate"
+direction = "maximize"
+priority = "primary"
+description = "Improve navigation success rate (SR) for the shared algorithm under the unchanged evaluator success predicate: per-episode field success, aggregate field sr = successes / valid measurements. Use complete comparable DEV cohorts for cross-version conclusions; report partial coverage and infrastructure gaps separately. Final selection is reserved for the frozen shortlist and cannot guide same-round design. Report each benchmark separately; this metadata does not change evaluator semantics or prescribe a new weighted score."
+
+[[objectives]]
+metric = "spl"
+direction = "maximize"
+priority = "secondary"
+description = "Improve measured SPL (success weighted by path length) while preserving navigation success. The existing DEV evaluator exports spl. Report model requests, measured elapsed time, and known/unknown token usage as execution-cost trade-offs, without inventing missing usage."
+
+[[objectives]]
+metric = "ndtw"
+direction = "maximize"
+priority = "secondary"
+description = "Improve measured normalized Dynamic Time Warping (nDTW), exported as ndtw by the existing DEV evaluator. Preserve the frozen reference/evaluator boundary: private routes are not permitted actor inputs or research instructions; this objective does not modify scoring."
+
+[[objectives]]
+metric = "elapsed_seconds"
+direction = "minimize"
+priority = "tradeoff"
+description = "Seek reasonable end-to-end episode and decision-loop time while preserving navigation quality. Use recorded timings with explicit boundaries; separate cloud/network, local-module and simulator/deployment overhead where measurable. Mark missing timing or embedded memory/compute evidence as unknown. Name the hardware actually measured; Thor/PRO6000 development results do not establish performance on other embedded platforms."
+
+[[benchmarks]]
+id = "r2r_ce"
+purpose = "Measure grounded instruction following, spatial understanding and navigation decisions in continuous environments, together with execution cost. Compare the shared algorithm against the same frozen baseline tasks."
+
+[benchmarks.dataset]
+definition = "Local continuous vision-and-language navigation subset derived from original R2R_VLNCE_v1-3 trajectories with verbatim instructions. This benchmark has 24 DEV units from train and 12 fixed local selection units (6 train + 6 val_seen). Together with RxR-CE the declared comparison contains 72 distinct original trajectories across four previously probed scenes. Claim scope is local_vln_ce_like, official_equivalence=false: this is not the official validation score or an independent holdout. The frozen cohort was hash-sampled by benchmark, source split and scene without score filtering."
+version = "R2R_VLNCE_v1-3; local cohort restart-20260926-expanded-v1"
+runtime_index = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/r2r_ce-runtime-index.json"
+runtime_index_sha256 = "1a9057b07faf6a1e86b4e0f0e335007e580a199df1aad7929097a1ab6884935d"
+input_manifest = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/input-manifest.json"
+input_manifest_sha256 = "33433cda8bf109b80897bf258c19458d3164bd862ed8da4bde7839dd081c9925"
+condition_sha256 = "782d63c606cd3aec3201156942aa0c0762bf009eb1b3a6c6ec878e2edb05310f"
+public_inventory = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/expanded-public-scopes.json"
+public_inventory_sha256 = "d6a499bf26a038c0377f859bef595f402c02b15ccbf8a71bc9e3de4ee75a4f04"
+
+[benchmarks.dataset.cohorts.dev]
+count = 24
+source_splits = ["train"]
+# Original-source counts: train=24
+
+[benchmarks.dataset.cohorts.selection]
+count = 12
+source_splits = ["train", "val_seen"]
+# Original-source counts: train=6, val_seen=6
+
+[[benchmarks]]
+id = "rxr_ce"
+purpose = "Test whether the same algorithm generalizes to longer and more detailed natural-language navigation instructions, including temporal relations and history, while measuring navigation quality and execution cost."
+
+[benchmarks.dataset]
+definition = "Local continuous vision-and-language navigation subset derived from original RxR_VLNCE_v0 guide trajectories with verbatim instructions. This benchmark has 24 DEV units from train and 12 fixed local selection units from val_seen. It is the second evaluation dimension of the same algorithm in the combined 72-trajectory, four-scene local comparison. Claim scope is local_vln_ce_like, official_equivalence=false: local selection is not the full official val_seen benchmark or an independent holdout. The frozen cohort was hash-sampled by benchmark, source split and scene without score filtering."
+version = "RxR_VLNCE_v0; local cohort restart-20260926-expanded-v1"
+runtime_index = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/rxr_ce-runtime-index.json"
+runtime_index_sha256 = "42303c2d8638c1522ff2055034bc69755770d510bdff77cc72e2e2abf5337757"
+input_manifest = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/input-manifest.json"
+input_manifest_sha256 = "33433cda8bf109b80897bf258c19458d3164bd862ed8da4bde7839dd081c9925"
+condition_sha256 = "782d63c606cd3aec3201156942aa0c0762bf009eb1b3a6c6ec878e2edb05310f"
+public_inventory = "/home/user/develop/ClawSpineEvolution/restart-20260926/preparation/data/expanded-public-scopes.json"
+public_inventory_sha256 = "d6a499bf26a038c0377f859bef595f402c02b15ccbf8a71bc9e3de4ee75a4f04"
+
+[benchmarks.dataset.cohorts.dev]
+count = 24
+source_splits = ["train"]
+# Original-source counts: train=24
+
+[benchmarks.dataset.cohorts.selection]
+count = 12
+source_splits = ["val_seen"]
+# Original-source counts: val_seen=12

@@ -1,0 +1,19 @@
+{
+  "protocol_version": "2.0",
+  "type": "media.reference",
+  "message_id": "msg_media_reference_001",
+  "timestamp_ms": 1786766400700,
+  "session_id": "session_001",
+  "payload": {
+    "run_id": "run_001",
+    "command_id": "cmd_001",
+    "references": [
+      {
+        "media_id": "media_camera_001",
+        "kind": "image",
+        "mime_type": "image/jpeg",
+        "size_bytes": 4
+      }
+    ]
+  }
+}

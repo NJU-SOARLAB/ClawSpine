@@ -1,0 +1,18 @@
+{
+  "listeners": [
+    {
+      "bind_ip": "0.0.0.0",
+      "port": 8895
+    }
+  ],
+  "access": {
+    "authentication": "none",
+    "source_allowlist": false,
+    "read_only": false,
+    "experiment_data_read_only": true,
+    "interactive_routes": [
+      "/api/oversight/messages",
+      "/api/oversight/control"
+    ]
+  }
+}

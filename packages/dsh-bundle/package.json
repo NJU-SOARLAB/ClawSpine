@@ -1,0 +1,46 @@
+{
+  "name": "@clawspine/dsh-bundle",
+  "version": "0.1.0",
+  "description": "Installable DeepSeek Harness bundle for the ClawSpine native runtime",
+  "type": "module",
+  "files": [
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "npm test"
+  },
+  "dependencies": {
+    "@clawspine/dsh-adapter": "workspace:*",
+    "@clawspine/dsh-domain-tools": "workspace:*",
+    "@clawspine/dsh-runtime": "workspace:*",
+    "@clawspine/dsh-ui": "workspace:*",
+    "@clawspine/hr-maintenance": "workspace:*",
+    "@clawspine/hr-navigation": "workspace:*",
+    "@clawspine/hr-safeguard": "workspace:*",
+    "@clawspine/mission-agent": "workspace:*",
+    "@clawspine/mission-operator": "workspace:*",
+    "@clawspine/mission-store-json": "workspace:*"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-base": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm-pi-ai": "0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "yaml": "2.9.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "LGPL-3.0-or-later"
+}

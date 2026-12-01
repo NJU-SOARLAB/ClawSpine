@@ -1,0 +1,2094 @@
+[
+  {
+    "path": "/home/user/.codex/sessions/2026/09/17/rollout-2026-09-17T00-47-23-01a0ab1d-ab24-7263-bdcc-841037329f60.jsonl",
+    "bytes": 3666601,
+    "session_id": "01a0a9ab-0b5f-74d0-82c6-afde6bd9b48e",
+    "timestamp": "2026-09-16T16:47:23.428Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0a9ab-0b5f-74d0-82c6-afde6bd9b48e",
+          "depth": 1,
+          "agent_path": "/root/codex_subscription_audit",
+          "agent_nickname": "Confucius",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T00-22-58-01a0b02d-ad73-75f1-8b23-a14b2181a87d.jsonl",
+    "bytes": 3378841,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T16:22:58.675Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T01-56-58-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b083-bc16-7790-9e31-582f8efb9822.jsonl",
+    "bytes": 10014467,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T17:56:58.518Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-14-16-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b0ca-8284-7bb3-9ef0-2c6385b7211f.jsonl",
+    "bytes": 24265121,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T19:14:16.836Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-28-20-01a0b0d7-615a-7951-b143-cb9b7dd73663.jsonl",
+    "bytes": 13501291,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T19:28:20.314Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-38-32-01a0b0e0-b9f0-7912-b9b7-edd446140180.jsonl",
+    "bytes": 2698705,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T19:38:32.817Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/protocol_parity",
+          "agent_nickname": "Einstein",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-38-44-01a0b0e0-e86e-7981-a0fc-780702d1d949.jsonl",
+    "bytes": 2330456,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T19:38:44.718Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/memory_pose",
+          "agent_nickname": "Arendt",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-38-53-01a0b0e1-0ab8-7760-9170-15e47b0d1679.jsonl",
+    "bytes": 3903480,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T19:38:53.497Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_admission",
+          "agent_nickname": "Gauss",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T04-20-12-01a0b106-dd6f-70d3-997a-5c991a122e56.jsonl",
+    "bytes": 3162574,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T20:20:12.272Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_native_resume",
+          "agent_nickname": "Leibniz",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T04-20-23-01a0b107-08bb-7902-abfa-e4697eafe395.jsonl",
+    "bytes": 3297447,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T20:20:23.356Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/suite_execution",
+          "agent_nickname": "Dalton",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T04-20-35-01a0b107-3669-76d2-b7c4-a2f4ad82f9e4.jsonl",
+    "bytes": 1950764,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T20:20:35.049Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/asset_equivalence",
+          "agent_nickname": "Erdos",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-08-27-01a0b133-0b8b-75b0-b9b1-c4eec70a91a6.jsonl",
+    "bytes": 3081032,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:08:27.659Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_motion",
+          "agent_nickname": "Epicurus",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-08-39-01a0b133-3b56-71a3-b1ec-2979aae33746.jsonl",
+    "bytes": 2423565,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:08:39.894Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/protocol_runtime",
+          "agent_nickname": "Rawls",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-08-54-01a0b133-7509-7432-9658-26c2f6d71123.jsonl",
+    "bytes": 2096942,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:08:54.666Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/baseline_driver",
+          "agent_nickname": "Bernoulli",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-49-59-01a0b159-0ff7-7272-b70d-dd0de157f0f6.jsonl",
+    "bytes": 3770865,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:49:59.159Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_braking",
+          "agent_nickname": "Averroes",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-50-16-01a0b159-5369-7490-9cf5-acd60b19d52c.jsonl",
+    "bytes": 2762204,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:50:16.425Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_isolation",
+          "agent_nickname": "Avicenna",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T05-50-37-01a0b159-a5b9-73e0-b0b7-ab446b71de08.jsonl",
+    "bytes": 6018584,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T21:50:37.497Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_scene_tasks",
+          "agent_nickname": "Sagan",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-34-03-01a0b1ef-4505-75c0-9b08-270bc85c3c17.jsonl",
+    "bytes": 1678525,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:34:03.141Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/heading_calibration",
+          "agent_nickname": "Pasteur",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-34-19-01a0b1ef-86b8-7463-917e-238f8582f2bd.jsonl",
+    "bytes": 1431902,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:34:19.960Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/isolated_g1_physics",
+          "agent_nickname": "Zeno",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-34-35-01a0b1ef-c4e1-70e2-9b11-60b1acc6301f.jsonl",
+    "bytes": 2001719,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:34:35.873Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/scene_world_validation",
+          "agent_nickname": "Nash",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-51-46-01a0b1ff-8085-7361-8dda-348f702b48c9.jsonl",
+    "bytes": 1896944,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:51:46.949Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/practical_native_g1",
+          "agent_nickname": "Pauli",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-52-01-01a0b1ff-b7d7-74c2-b383-a979640da10e.jsonl",
+    "bytes": 1688603,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:52:01.112Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/world_reconcile",
+          "agent_nickname": "Singer",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T08-52-11-01a0b1ff-e17a-71b1-a02d-6901dbf22cce.jsonl",
+    "bytes": 2432127,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T00:52:11.770Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/baseline_gate_audit",
+          "agent_nickname": "Raman",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T09-25-16-01a0b21e-294c-7fd0-9da8-1ee96ce8208f.jsonl",
+    "bytes": 1945107,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T01:25:16.236Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/suite_results_and_goat_metric",
+          "agent_nickname": "Euclid",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T09-25-33-01a0b21e-6c81-7d73-a505-f5fce66a32ce.jsonl",
+    "bytes": 4464050,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T01:25:33.441Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_actual_mission",
+          "agent_nickname": "Dewey",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T09-25-46-01a0b21e-9e0c-7820-a07f-879b4a41d39f.jsonl",
+    "bytes": 3363919,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T01:25:46.124Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/official_asset_closure",
+          "agent_nickname": "Herschel",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T09-53-29-01a0b237-fe65-7191-82fc-d3d7554db354.jsonl",
+    "bytes": 403257,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T01:53:29.189Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b21e-6c81-7d73-a505-f5fce66a32ce",
+          "depth": 2,
+          "agent_path": "/root/g1_actual_mission/freshness_instrumentation",
+          "agent_nickname": "Aquinas",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-14-00-01a0b24a-c7ec-7113-abf6-53edeeb12607.jsonl",
+    "bytes": 3937260,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T02:14:00.428Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/lineage_dashboard",
+          "agent_nickname": "Euler",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-14-18-01a0b24b-0d67-7361-8b36-95035a921d31.jsonl",
+    "bytes": 1224433,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T02:14:18.215Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/r2r_env_cohort",
+          "agent_nickname": "Ptolemy",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-14-31-01a0b24b-40de-7e40-9fc7-d57bf2e56b41.jsonl",
+    "bytes": 1661486,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T02:14:31.390Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+          "depth": 1,
+          "agent_path": "/root/g1_terminal_and_baseline_review",
+          "agent_nickname": "Beauvoir",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-25-19-01a0b255-25a5-7002-b4f3-0ab4d6c88898.jsonl",
+    "bytes": 1005000,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-18T02:25:19.781Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b24a-c7ec-7113-abf6-53edeeb12607",
+          "depth": 2,
+          "agent_path": "/root/lineage_dashboard/lineage_audit",
+          "agent_nickname": "Kant",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-45-50-01a0b267-eee3-7ce3-99a1-8df995a4a7be.jsonl",
+    "bytes": 3724673,
+    "session_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+    "timestamp": "2026-09-18T02:45:50.947Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-46-20-01a0b268-63b9-74e1-90cc-ec73c994c9b3.jsonl",
+    "bytes": 1131471,
+    "session_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+    "timestamp": "2026-09-18T02:46:20.857Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+          "depth": 1,
+          "agent_path": "/root/usage",
+          "agent_nickname": "Pauli",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-46-31-01a0b268-8cb5-74a2-b623-6bf408ab69dd.jsonl",
+    "bytes": 1254134,
+    "session_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+    "timestamp": "2026-09-18T02:46:31.349Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+          "depth": 1,
+          "agent_path": "/root/receipts",
+          "agent_nickname": "Parfit",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-46-39-01a0b268-ac16-7b23-ad38-2e4f6439570b.jsonl",
+    "bytes": 3270993,
+    "session_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+    "timestamp": "2026-09-18T02:46:39.382Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+          "depth": 1,
+          "agent_path": "/root/lineage_media",
+          "agent_nickname": "Archimedes",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-53-20-01a0b26e-cc24-71f1-b23e-7291fb429e9d.jsonl",
+    "bytes": 26568796,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T02:53:20.804Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-54-06-01a0b26f-7f7d-76c1-a3ce-f41ae3cfe7e9.jsonl",
+    "bytes": 6272506,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T02:54:06.717Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/baseline_diagnosis",
+          "agent_nickname": "Faraday",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-54-16-01a0b26f-a4a6-7fc2-b4d6-14b72cdc6c96.jsonl",
+    "bytes": 7781784,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T02:54:16.230Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/next_cohort",
+          "agent_nickname": "Singer",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-54-59-01a0b270-4bbc-7c72-b480-64fe24aed2a4.jsonl",
+    "bytes": 13370053,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T02:54:59.004Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_freshness",
+          "agent_nickname": "Goodall",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-19-26-01a0b2f4-8d0e-75d3-a051-fea6119dfac6.jsonl",
+    "bytes": 4209443,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:19:26.478Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-19-56-01a0b2f5-0302-7f12-9aa5-564bbe35a205.jsonl",
+    "bytes": 1155757,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:19:56.675Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/dashboard_actual_stage",
+          "agent_nickname": "Descartes",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-20-05-01a0b2f5-24e1-7400-b58b-859b171b39a2.jsonl",
+    "bytes": 999017,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:20:05.345Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/maintenance_history",
+          "agent_nickname": "Hume",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-24-04-01a0b2f8-cc46-7201-9461-41624111d815.jsonl",
+    "bytes": 286700,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:24:04.806Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/routing_review",
+          "agent_nickname": "Faraday",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-31-26-01a0b2ff-8975-7341-bc69-9eb883867c1d.jsonl",
+    "bytes": 1014586,
+    "session_id": "01a0b2ff-8975-7341-bc69-9eb883867c1d",
+    "timestamp": "2026-09-18T05:31:26.453Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-34-12-01a0b302-1217-7a20-bf96-a6975fe47f6e.jsonl",
+    "bytes": 73008,
+    "session_id": "01a0b302-1217-7a20-bf96-a6975fe47f6e",
+    "timestamp": "2026-09-18T05:34:12.503Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-39-09-01a0b306-9aee-7613-9c37-945777290d44.jsonl",
+    "bytes": 520736,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:39:09.678Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/continuation_history",
+          "agent_nickname": "Beauvoir",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-50-34-01a0b311-0e49-71e2-9fcb-5e5f67ed69b0.jsonl",
+    "bytes": 602378,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:50:34.569Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/krill_metadata",
+          "agent_nickname": "Locke",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-50-50-01a0b311-4d37-75f1-a768-598052699f6d.jsonl",
+    "bytes": 871563,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:50:50.679Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+          "depth": 1,
+          "agent_path": "/root/krill_history",
+          "agent_nickname": "Euclid",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-02-41-01a0b31c-2663-7863-b7e2-5255f988e558.jsonl",
+    "bytes": 4692665,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:02:41.636Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-03-21-01a0b31c-c3bb-7de1-bdec-eea651c4faa2.jsonl",
+    "bytes": 1192526,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:03:21.915Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/bailian_prices",
+          "agent_nickname": "Leibniz",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-03-35-01a0b31c-f8b4-7890-a1be-70172b41a680.jsonl",
+    "bytes": 1180985,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:03:35.476Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/codex_accounting",
+          "agent_nickname": "Dewey",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-03-48-01a0b31d-2d84-74d0-bedc-6073cad53d2b.jsonl",
+    "bytes": 1115998,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:03:48.996Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/openai_prices",
+          "agent_nickname": "Bacon",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-21-44-01a0b32d-97f1-7cc0-a475-33cb12d510b3.jsonl",
+    "bytes": 764488,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:21:44.818Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/krill_gpu_fx",
+          "agent_nickname": "Hume",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-21-59-01a0b32d-d176-7643-b3f0-4d6eb62fb6d6.jsonl",
+    "bytes": 579781,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:21:59.542Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/descendant_accounting",
+          "agent_nickname": "Laplace",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-22-13-01a0b32e-0806-7030-abf9-5db6fb5843f7.jsonl",
+    "bytes": 1916577,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:22:13.510Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/cost_ui",
+          "agent_nickname": "Godel",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-25-41-01a0b331-32da-73a3-a0de-87a7059cd051.jsonl",
+    "bytes": 1192323,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:25:41.083Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/resources_finish",
+          "agent_nickname": "Aristotle",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-26-16-01a0b331-bdca-7c03-8ce9-f4128b1367db.jsonl",
+    "bytes": 1080768,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:26:16.651Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/descendants_finish",
+          "agent_nickname": "Cicero",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-26-38-01a0b332-1184-7030-a887-f329e22e9222.jsonl",
+    "bytes": 653803,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:26:38.084Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+          "depth": 1,
+          "agent_path": "/root/expense_ui_finish",
+          "agent_nickname": "Banach",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-38-14-01a0b33c-b0ea-74c1-a167-013e251a2f95.jsonl",
+    "bytes": 1250622,
+    "session_id": "01a0b33c-b0ea-74c1-a167-013e251a2f95",
+    "timestamp": "2026-09-18T06:38:14.251Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-39-37-01a0b33d-f514-7fd0-b575-d15803908931.jsonl",
+    "bytes": 329061,
+    "session_id": "01a0b33c-b0ea-74c1-a167-013e251a2f95",
+    "timestamp": "2026-09-18T06:39:37.236Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b33c-b0ea-74c1-a167-013e251a2f95",
+          "depth": 1,
+          "agent_path": "/root/audit_recovery",
+          "agent_nickname": "Dirac",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-56-30-01a0b34d-6a28-75b0-a587-11ea1a6ff726.jsonl",
+    "bytes": 1834447,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T06:56:30.248Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/m2_dispatch_prep",
+          "agent_nickname": "Noether",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-56-45-01a0b34d-a53b-71d0-8e07-f7fb80b67d85.jsonl",
+    "bytes": 2797548,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T06:56:45.371Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_close_integrate",
+          "agent_nickname": "Erdos",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-57-05-01a0b34d-f58d-7082-83dd-f5489b62f265.jsonl",
+    "bytes": 2483729,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T06:57:05.933Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/eqa_supplement",
+          "agent_nickname": "Hume",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-00-23-01a0b350-fabb-7310-bce7-cb78b4d083a5.jsonl",
+    "bytes": 2886155,
+    "session_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+    "timestamp": "2026-09-18T07:00:23.867Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-01-14-01a0b351-c0a6-7072-8ed6-5e83420cbf49.jsonl",
+    "bytes": 3345851,
+    "session_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+    "timestamp": "2026-09-18T07:01:14.534Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+          "depth": 1,
+          "agent_path": "/root/lineage_fix",
+          "agent_nickname": "Huygens",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-01-31-01a0b352-021b-7f00-a84e-12a9dda7af44.jsonl",
+    "bytes": 1785036,
+    "session_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+    "timestamp": "2026-09-18T07:01:31.291Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+          "depth": 1,
+          "agent_path": "/root/quota_accounting",
+          "agent_nickname": "Newton",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-01-44-01a0b352-374c-7680-9876-be84439c50c2.jsonl",
+    "bytes": 1301762,
+    "session_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+    "timestamp": "2026-09-18T07:01:44.909Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+          "depth": 1,
+          "agent_path": "/root/docs_report",
+          "agent_nickname": "Turing",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-11-57-01a0b35b-909d-7003-957c-8e1023a7fc88.jsonl",
+    "bytes": 4339686,
+    "session_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+    "timestamp": "2026-09-18T07:11:57.598Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-13-12-01a0b35c-b48d-7573-bc88-719beca9a2b2.jsonl",
+    "bytes": 1064639,
+    "session_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+    "timestamp": "2026-09-18T07:13:12.333Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+          "depth": 1,
+          "agent_path": "/root/trend_data",
+          "agent_nickname": "Anscombe",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-13-23-01a0b35c-e0d7-7080-bb4f-136491d476af.jsonl",
+    "bytes": 3778257,
+    "session_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+    "timestamp": "2026-09-18T07:13:23.671Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+          "depth": 1,
+          "agent_path": "/root/chart_ui",
+          "agent_nickname": "Heisenberg",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-16-19-01a0b35f-8e1e-74e3-9220-7a4f3e8b7f0b.jsonl",
+    "bytes": 2515548,
+    "session_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+    "timestamp": "2026-09-18T07:16:19.102Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+          "depth": 1,
+          "agent_path": "/root/chart_audit",
+          "agent_nickname": "Schrodinger",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-35-13-01a0b370-de5d-7ec2-b545-2057dc18f69b.jsonl",
+    "bytes": 1963506,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T07:35:13.757Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_memory_package",
+          "agent_nickname": "Kepler",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-35-30-01a0b371-1e1d-7362-ae55-982238d8381e.jsonl",
+    "bytes": 4361798,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T07:35:30.078Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/m2_final_decision",
+          "agent_nickname": "Darwin",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-36-11-01a0b371-c01b-78f2-ac2e-e80bee6fae52.jsonl",
+    "bytes": 4163544,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T07:36:11.548Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/eqa_final_closure",
+          "agent_nickname": "Ramanujan",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-13-23-01a0b393-cdd2-77f1-b717-55cc685c28f3.jsonl",
+    "bytes": 1730446,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:13:23.282Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_actual_closure",
+          "agent_nickname": "Plato",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-13-55-01a0b394-4a7c-77f1-9592-8e1d250933c6.jsonl",
+    "bytes": 4066369,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:13:55.196Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_evaluator_contract",
+          "agent_nickname": "Rawls",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-15-13-01a0b395-7b25-7023-87cd-88cfe9757c8d.jsonl",
+    "bytes": 3577487,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:15:13.189Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/g1_world_dispatch",
+          "agent_nickname": "Heisenberg",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-49-54-01a0b3b5-3bde-79e0-bca0-2deee4fef362.jsonl",
+    "bytes": 5339449,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:49:54.143Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/memory_visibility_gate",
+          "agent_nickname": "Tesla",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-50-07-01a0b3b5-714e-7fa2-95de-092c55247f76.jsonl",
+    "bytes": 3435198,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:50:07.823Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/world_viewport_launch",
+          "agent_nickname": "Mendel",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T16-50-22-01a0b3b5-aba0-7b91-a5c5-fbdb7bec5144.jsonl",
+    "bytes": 1710729,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T08:50:22.752Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/private_visibility_wiring",
+          "agent_nickname": "Bernoulli",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-24-46-01a0b3d5-27e1-70f0-af5e-b63ab9288fd3.jsonl",
+    "bytes": 3344942,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T09:24:46.178Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/render_pipeline_review",
+          "agent_nickname": "Wegener",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-26-29-01a0b3d6-bb5f-7351-bd63-c4e47c93500e.jsonl",
+    "bytes": 3455152,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T09:26:29.471Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+          "depth": 1,
+          "agent_path": "/root/visibility_task_lifecycle",
+          "agent_nickname": "Mill",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-42-50-01a0b3e5-b3dd-73e2-a3a5-45c7d1a6e215.jsonl",
+    "bytes": 22360482,
+    "session_id": "01a0b3e5-b3dd-73e2-a3a5-45c7d1a6e215",
+    "timestamp": "2026-09-18T09:42:50.590Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-42-50-01a0b3e5-b3e2-74d2-ac19-b605a5a6f64c.jsonl",
+    "bytes": 1548051,
+    "session_id": "01a0b3e5-b3e2-74d2-ac19-b605a5a6f64c",
+    "timestamp": "2026-09-18T09:42:50.594Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-43-44-01a0b41d-74cb-7623-9c5a-e1cf5af44fa1.jsonl",
+    "bytes": 6787147,
+    "session_id": "01a0b41d-74cb-7623-9c5a-e1cf5af44fa1",
+    "timestamp": "2026-09-18T10:43:44.459Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-44-33-01a0b41e-32d0-7e71-9ad5-cd33a5f71e11.jsonl",
+    "bytes": 5746231,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T10:44:33.105Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/g1_resource_audit",
+          "agent_nickname": "Dalton",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-47-03-01a0b420-7f0d-7a91-90c9-b926963aa0c5.jsonl",
+    "bytes": 6180009,
+    "session_id": "01a0b420-7f0d-7a91-90c9-b926963aa0c5",
+    "timestamp": "2026-09-18T10:47:03.694Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-51-22-01a0b424-72f9-7c11-8ad4-470216f1b125.jsonl",
+    "bytes": 2219507,
+    "session_id": "01a0b424-72f9-7c11-8ad4-470216f1b125",
+    "timestamp": "2026-09-18T10:51:22.745Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-55-33-01a0b428-45e7-7462-ad69-bb4cf4b4ccc9.jsonl",
+    "bytes": 7120708,
+    "session_id": "01a0b428-45e7-7462-ad69-bb4cf4b4ccc9",
+    "timestamp": "2026-09-18T10:55:33.352Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-55-33-01a0b428-4602-7322-a7ca-e64fbba8baaf.jsonl",
+    "bytes": 1340068,
+    "session_id": "01a0b428-4602-7322-a7ca-e64fbba8baaf",
+    "timestamp": "2026-09-18T10:55:33.378Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-56-21-01a0b429-03b5-7e90-9910-952b54f7bb7c.jsonl",
+    "bytes": 235643888,
+    "session_id": "01a0b429-03b5-7e90-9910-952b54f7bb7c",
+    "timestamp": "2026-09-18T10:56:21.942Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T19-01-04-01a0b42d-51e8-7eb3-89c7-9601b0f30550.jsonl",
+    "bytes": 2295198,
+    "session_id": "01a0b42d-51e8-7eb3-89c7-9601b0f30550",
+    "timestamp": "2026-09-18T11:01:04.104Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T22-03-25-01a0b4d4-44b1-7050-a926-0e41ccb456b0.jsonl",
+    "bytes": 9304244,
+    "session_id": "01a0b4d4-44b1-7050-a926-0e41ccb456b0",
+    "timestamp": "2026-09-18T14:03:25.233Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T00-45-58-01a0b569-17a5-7b31-82e9-6af99ea05e1a.jsonl",
+    "bytes": 922083,
+    "session_id": "01a0b569-17a5-7b31-82e9-6af99ea05e1a",
+    "timestamp": "2026-09-18T16:45:58.565Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-11-40-01a0b580-9f18-77d0-8ac9-ed2961b2b94e.jsonl",
+    "bytes": 2431593,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:11:40.568Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-41-26-01a0b580-9f18-77d0-8ac9-ed2961b2b94e_01a0b59b-e130-7d70-a25f-d4081a7efd49.jsonl",
+    "bytes": 723133,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:41:26.960Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-53-18-01a0b580-9f18-77d0-8ac9-ed2961b2b94e_01a0b5a6-bdd5-74b0-8544-3d1590b92ee7.jsonl",
+    "bytes": 1268494,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:53:18.805Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-03-20-01a0b5af-eaa1-7893-9b45-cca0430923ac.jsonl",
+    "bytes": 64628,
+    "session_id": "01a0b5af-eaa1-7893-9b45-cca0430923ac",
+    "timestamp": "2026-09-18T18:03:20.097Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-03-33-01a0b5b0-1de6-7c03-b3d6-54c58f9392fb.jsonl",
+    "bytes": 67791,
+    "session_id": "01a0b5b0-1de6-7c03-b3d6-54c58f9392fb",
+    "timestamp": "2026-09-18T18:03:33.222Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-20-42-01a0b5bf-d369-7f62-8b19-57a3c4c935fb.jsonl",
+    "bytes": 832423,
+    "session_id": "01a0b5bf-d369-7f62-8b19-57a3c4c935fb",
+    "timestamp": "2026-09-18T18:20:42.729Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-58-35-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b5e2-8342-7b93-b183-c594f403396b.jsonl",
+    "bytes": 11608683,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T18:58:35.970Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-12-23-01a0b5ef-223e-78c0-96a2-644414651f47.jsonl",
+    "bytes": 1062775,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T19:12:23.102Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/gpu_fragment_audit",
+          "agent_nickname": "Herschel",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-12-33-01a0b5ef-4a80-7000-8475-3870b615d763.jsonl",
+    "bytes": 1228001,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T19:12:33.408Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/navigation_contract_audit",
+          "agent_nickname": "Sagan",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-26-41-01a0b5fc-3bd1-7363-9b3a-5afec36f0c2e.jsonl",
+    "bytes": 4685469,
+    "session_id": "01a0b5fc-3bd1-7363-9b3a-5afec36f0c2e",
+    "timestamp": "2026-09-18T19:26:41.617Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T12-22-48-01a0b7e7-10d7-72b2-ba87-d9646743142d.jsonl",
+    "bytes": 8795167,
+    "session_id": "01a0b7e7-10d7-72b2-ba87-d9646743142d",
+    "timestamp": "2026-09-19T04:22:48.791Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T18-02-50-01a0b91e-603b-7a91-8eea-335580ab530f.jsonl",
+    "bytes": 3731593,
+    "session_id": "01a0b91e-603b-7a91-8eea-335580ab530f",
+    "timestamp": "2026-09-19T10:02:50.812Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T18-56-43-01a0b94f-b27c-76e0-b064-dfbcc794d65d.jsonl",
+    "bytes": 3134475,
+    "session_id": "01a0b94f-b27c-76e0-b064-dfbcc794d65d",
+    "timestamp": "2026-09-19T10:56:43.132Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T23-02-44-01a0ba30-eeff-76f1-9e9c-77015dc4fb07.jsonl",
+    "bytes": 10361147,
+    "session_id": "01a0ba30-eeff-76f1-9e9c-77015dc4fb07",
+    "timestamp": "2026-09-19T15:02:44.224Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T00-18-53-01a0ba76-a8f6-7261-8dc1-698c720e4945.jsonl",
+    "bytes": 10948139,
+    "session_id": "01a0ba76-a8f6-7261-8dc1-698c720e4945",
+    "timestamp": "2026-09-19T16:18:53.814Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T01-47-17-01a0bac7-94a5-71f0-a8b2-b5a7e6817ec0.jsonl",
+    "bytes": 1792980,
+    "session_id": "01a0bac7-94a5-71f0-a8b2-b5a7e6817ec0",
+    "timestamp": "2026-09-19T17:47:17.029Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T03-11-14-01a0bb14-71eb-72e1-b18f-968964cdd5ac.jsonl",
+    "bytes": 1514188,
+    "session_id": "01a0bb14-71eb-72e1-b18f-968964cdd5ac",
+    "timestamp": "2026-09-19T19:11:14.411Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T03-27-14-01a0bb23-1889-7bb1-b9b9-3e8eeb3cdce2.jsonl",
+    "bytes": 1977257,
+    "session_id": "01a0bb23-1889-7bb1-b9b9-3e8eeb3cdce2",
+    "timestamp": "2026-09-19T19:27:14.569Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T10-30-30-01a0bca6-99f8-7791-b3db-4963e729b672.jsonl",
+    "bytes": 16239286,
+    "session_id": "01a0bca6-99f8-7791-b3db-4963e729b672",
+    "timestamp": "2026-09-20T02:30:30.152Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "clawspine_oversight",
+    "source": "vscode",
+    "thread_source": null,
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T10-38-25-01a0bcad-d9cf-73a3-8b4a-15e37f89930f.jsonl",
+    "bytes": 632248,
+    "session_id": "01a0bcad-d9cf-73a3-8b4a-15e37f89930f",
+    "timestamp": "2026-09-20T02:38:25.231Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T16-34-47-01a0bdf4-2034-7441-9490-1915769526fd.jsonl",
+    "bytes": 2668127,
+    "session_id": "01a0bdf4-2034-7441-9490-1915769526fd",
+    "timestamp": "2026-09-20T08:34:47.991Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T17-02-55-01a0be0d-df6d-78c3-a354-de1d514d7de3.jsonl",
+    "bytes": 2569344,
+    "session_id": "01a0be0d-df6d-78c3-a354-de1d514d7de3",
+    "timestamp": "2026-09-20T09:02:55.341Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T17-46-19-01a0be35-9d55-7ee1-9421-80ad53f39fda.jsonl",
+    "bytes": 1459886,
+    "session_id": "01a0be35-9d55-7ee1-9421-80ad53f39fda",
+    "timestamp": "2026-09-20T09:46:19.863Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/21/rollout-2026-09-21T11-57-27-01a0c21c-919d-79c0-9f2c-d5f145475e96.jsonl",
+    "bytes": 833595,
+    "session_id": "01a0c21c-919d-79c0-9f2c-d5f145475e96",
+    "timestamp": "2026-09-21T03:57:27.325Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "codex-tui",
+    "source": "cli",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/21/rollout-2026-09-21T12-10-57-01a0c228-ecf2-7ae0-9b66-5d7be91b916b.jsonl",
+    "bytes": 108557,
+    "session_id": "01a0c228-ecf2-7ae0-9b66-5d7be91b916b",
+    "timestamp": "2026-09-21T04:10:57.139Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/21/rollout-2026-09-21T16-21-39-01a0c30e-7236-7070-aee3-92d654044d10.jsonl",
+    "bytes": 1687079,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-21T08:21:39.001Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/harness_audit",
+          "agent_nickname": "Pauli",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/21/rollout-2026-09-21T16-21-54-01a0c30e-b043-7392-a354-8a5d3cf9868c.jsonl",
+    "bytes": 2772820,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-21T08:21:54.883Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/results_audit",
+          "agent_nickname": "Confucius",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/21/rollout-2026-09-21T16-22-09-01a0c30e-e76f-7c61-861e-5576119a9720.jsonl",
+    "bytes": 537857,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-21T08:22:09.008Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/session_audit",
+          "agent_nickname": "Kepler",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "krill"
+  }
+]

@@ -1,0 +1,101 @@
+/* Overview density only: detail pages retain their original reading layout. */
+.polished-shell>main[data-tab="overview"]>.title{margin:18px 0 14px}
+.polished-shell>main[data-tab="overview"]>.title h1{font-size:24px;margin-bottom:4px}
+main[data-tab="overview"] .overview-metrics{gap:10px;margin-bottom:14px}
+main[data-tab="overview"] .overview-metrics>button{padding:12px 15px;gap:4px;border-radius:8px}
+main[data-tab="overview"] .overview-metrics strong{font-size:23px;line-height:1.2}
+main[data-tab="overview"] .overview-metrics>button>span{font-size:11px}
+main[data-tab="overview"] .overview-workspace{gap:14px;margin-bottom:14px;grid-auto-rows:auto}
+main[data-tab="overview"] .overview-workspace>.architecture-pane{padding:16px;display:flex;flex-direction:column}
+main[data-tab="overview"] .architecture-heading h3{font-size:16px;margin-top:2px}
+main[data-tab="overview"] .architecture-legend{margin:10px 0 7px;gap:11px}
+main[data-tab="overview"] .overview-workspace>.architecture-pane .architecture-canvas-wrap{min-height:0;flex:0 0 auto;display:block}
+main[data-tab="overview"] .overview-workspace .architecture-canvas{height:auto;max-height:none;min-width:410px}
+main[data-tab="overview"] .architecture-node{padding:8px 10px;gap:3px;border-radius:8px}
+main[data-tab="overview"] .architecture-node-title{font-size:11px;gap:5px}
+main[data-tab="overview"] .architecture-recovery-band{padding:6px 8px;margin-bottom:8px}
+main[data-tab="overview"] .architecture-recovery-band .architecture-node{min-height:46px;padding:6px 8px;gap:2px}
+main[data-tab="overview"] .architecture-targets{padding-top:8px;gap:8px}
+main[data-tab="overview"] .architecture-targets button{padding:7px 8px}
+main[data-tab="overview"] .architecture-caption{margin-top:7px;font-size:9px;line-height:1.6}
+main[data-tab="overview"] .architecture-research-evidence{margin-bottom:7px}
+main[data-tab="overview"] .oversight-embedded{min-height:0;max-height:700px}
+main[data-tab="overview"] .oversight-embedded .embedded-chat-heading{padding:16px 16px 6px}
+main[data-tab="overview"] .oversight-embedded .oversight-chat{padding:6px 16px 0}
+main[data-tab="overview"] .oversight-embedded .oversight-composer{padding:8px 0}
+main[data-tab="overview"] .oversight-embedded .oversight-composer textarea{min-height:58px}
+main[data-tab="overview"] .oversight-embedded .conversation-modes{margin-bottom:5px!important}
+main[data-tab="overview"] .overview-reference{padding:13px 16px;margin-bottom:12px}
+main[data-tab="overview"] .overview-reference>.columns{margin-top:14px}
+main[data-tab="overview"] .overview-reference>.columns>.panel{box-shadow:none;padding:0 10px;border:0;margin-bottom:0}
+main[data-tab="overview"] .overview-secondary{gap:14px}
+main[data-tab="overview"] .overview-secondary>.panel{padding:16px;margin-bottom:14px}
+main[data-tab="overview"] .overview-secondary .evolution-current h2{font-size:23px;margin:8px 0}
+main[data-tab="overview"] .overview-secondary .evolution-current p{margin:5px 0;font-size:11px}
+main[data-tab="overview"] .operations{padding:15px 18px}
+main[data-tab="overview"] .operations>p{margin:6px 0;font-size:11px}
+main[data-tab="overview"] .operations>small{display:block;margin-top:7px;font-size:10px}
+main[data-tab="overview"] .recovery-pane{padding:10px 16px;margin-bottom:14px}
+main[data-tab="overview"] .historical-baseline{padding:13px 16px;margin-bottom:12px}
+/* Keep today's actionable workflow in view; archived and unconfigured sections remain expandable. */
+main[data-tab="overview"] .execution-progress--compact{padding:15px 16px;margin-bottom:14px}
+.execution-progress--compact>.section-head{margin-bottom:6px}
+.execution-progress--compact>.subtle{display:inline-block;margin:0 0 9px!important;font-size:10px!important}
+.execution-progress--compact .execution-current{padding:8px 10px;margin-bottom:9px;gap:10px}
+.execution-progress--compact .execution-current-label{padding-top:3px;font-size:10px}
+.execution-progress--compact .execution-current-steps button{font-size:10px;padding:3px 0}
+.execution-progress--compact .execution-preparation-summary{padding:6px 0;border-bottom:1px solid #edf1f1}
+.execution-preparation-summary>summary{font-size:10px!important;color:#658b7e!important}
+.execution-preparation-summary>summary>i{margin:0 5px 0 2px}
+.execution-preparation-summary>summary>span,.execution-closeout-summary>summary>span{color:#899ba2;margin-left:9px;font-size:10px}
+.execution-preparation-summary[open]>section{margin-top:10px}
+.execution-progress--compact .execution-parallel-fork{margin:8px 0 7px;font-size:9px}
+.execution-progress--compact .execution-parallel-tracks{gap:9px;padding-left:17px}
+.execution-progress--compact .execution-parallel-tracks:before{left:4px}
+.execution-progress--compact .execution-parallel-tracks>section:before{left:-14px;width:13px}
+.execution-progress--compact .execution-flow-section--baseline{padding:8px 10px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.execution-progress--compact .execution-flow-section--baseline>.execution-flow-heading{margin:0;min-height:0;gap:6px}
+.execution-progress--compact .execution-flow-section--baseline>.execution-flow-heading h4{font-size:11px}
+.execution-progress--compact .execution-flow-section--baseline>.execution-flow-heading>span:last-child{display:none}
+.execution-progress--compact .execution-baseline-track{flex:1;gap:12px;min-width:260px}
+.execution-progress--compact .execution-baseline-track>.execution-node{max-width:300px;min-height:40px;padding:7px 10px;gap:3px}
+.execution-progress--compact .execution-baseline-track .execution-node-subtitle{display:none}
+.execution-progress--compact .execution-baseline-track .execution-node-bottom{position:absolute;right:10px;top:8px;gap:10px}
+.execution-progress--compact .execution-baseline-track .execution-node-heading{padding-right:80px}
+.execution-progress--compact .execution-baseline-track>p{font-size:9px;line-height:1.6}
+.execution-progress--compact .execution-flow-section--loop{padding:10px 10px 8px}
+.execution-progress--compact .execution-flow-heading{margin-bottom:8px;gap:6px}
+.execution-progress--compact .execution-node{min-height:75px;padding:9px 10px;gap:5px;border-radius:7px}
+.execution-progress--compact .execution-node-heading>strong{font-size:11px}
+.execution-progress--compact .execution-node-count{font-size:13px}
+.execution-progress--compact .execution-node-measurement{font-size:9px}
+.execution-progress--compact .execution-loop-track{padding-bottom:22px}
+.execution-progress--compact .execution-loop-return{bottom:3px;height:23px}
+.execution-progress--compact .execution-loop-return>span{top:15px;font-size:8px}
+.execution-progress--compact .execution-research-context{margin-top:8px;font-size:9px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.execution-progress--compact .execution-research-context p{margin:0;font-size:9px}
+.execution-progress--compact .execution-research-context summary{font-size:9px}
+.execution-progress--compact .execution-optional-summary{margin-top:6px;border-top:1px dashed #e5ece9;padding-top:6px}
+.execution-progress--compact .execution-optional-summary>summary{font-size:9px;color:#96a5a7}
+.execution-progress--compact .execution-optional-summary>.execution-node{max-width:220px;margin-top:8px}
+.execution-progress--compact .algorithm-coverage{margin-top:8px;padding-top:9px}
+.execution-progress--compact .algorithm-coverage>p{font-size:9px;margin:3px 0 6px}
+.execution-progress--compact .algorithm-coverage-heading{gap:8px;font-size:10px}
+.execution-progress--compact .algorithm-coverage-table th{padding:7px 9px;font-size:10px}
+.execution-progress--compact .algorithm-coverage-table td{padding:8px 9px;font-size:11px}
+.execution-progress--compact .algorithm-coverage-table td small{font-size:9px;margin-top:2px}
+.execution-progress--compact .algorithm-coverage-table td strong{font-size:11px}
+.execution-progress--compact .execution-history-summary{margin-top:7px;padding-top:6px}
+.execution-progress--compact .execution-history-summary>summary{font-size:10px}
+.execution-progress--compact .execution-parallel-join{margin:6px 0;font-size:9px}
+.execution-progress--compact .execution-closeout-summary{border-top:1px solid #e7edef;padding:6px 0}
+.execution-progress--compact .execution-closeout-summary>summary{font-size:10px}
+.execution-progress--compact .execution-closeout-summary[open]>section{margin-top:10px}
+.execution-progress--compact .execution-node-evidence{margin-top:5px;padding:7px 9px;font-size:10px}
+.execution-progress--compact .execution-node-evidence:not(.is-open){border:0;background:transparent;padding:3px 0;color:#95a5ad}
+.execution-progress--compact .stage-evidence{margin-top:5px;padding-top:6px}
+.execution-progress--compact .stage-evidence>summary{font-size:10px}
+@media(min-width:1251px){main[data-tab="overview"] .overview-workspace{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}main[data-tab="overview"] .oversight-embedded .oversight-messages{height:0;min-height:140px;flex:1 1 0}}
+@media(max-width:1250px){main[data-tab="overview"] .overview-workspace>.architecture-pane .architecture-canvas{max-height:440px}main[data-tab="overview"] .oversight-embedded{max-height:620px}main[data-tab="overview"] .overview-workspace .architecture-canvas-wrap{display:flex;justify-content:center}main[data-tab="overview"] .overview-workspace .architecture-canvas{width:auto;max-width:100%}}
+@media(max-width:760px){main[data-tab="overview"] .overview-metrics>button{padding:10px 12px}main[data-tab="overview"] .overview-workspace>.architecture-pane{padding:12px}main[data-tab="overview"] .architecture-canvas{min-width:410px}.execution-progress--compact .execution-current{padding:8px;gap:4px}.execution-progress--compact .execution-parallel-tracks{padding-left:11px}.execution-progress--compact .execution-parallel-tracks:before{left:2px}.execution-progress--compact .execution-parallel-tracks>section:before{left:-10px;width:9px}.execution-progress--compact .execution-baseline-track{min-width:0;flex-basis:100%;gap:4px}.execution-progress--compact .execution-baseline-track>.execution-node{max-width:none;min-height:49px}.execution-progress--compact .execution-baseline-track .execution-node-bottom{position:absolute;top:9px;flex-direction:row;align-items:center}.execution-progress--compact .execution-baseline-track>p{font-size:9px}.execution-progress--compact .execution-node{min-height:68px;padding:9px 10px;gap:4px}.execution-progress--compact .execution-loop-track{padding:0 0 0 13px}.execution-progress--compact .execution-loop-return{height:auto;top:28px;bottom:28px}.execution-progress--compact .execution-loop-return>span{top:50%;font-size:8px}.execution-progress--compact .execution-node-heading{padding-right:83px}.execution-progress--compact .execution-node-subtitle{padding-right:75px}.execution-progress--compact .execution-node-bottom{right:9px;top:9px;font-size:9px}.execution-progress--compact .execution-research-context{font-size:9px}main[data-tab="overview"] .overview-reference>.columns>.panel{padding:0}.execution-progress--compact .algorithm-coverage-table table{min-width:520px}.execution-progress--compact .execution-flow-legend{display:none}}
+@media(min-width:1251px){main[data-tab="overview"] .overview-workspace .architecture-canvas{max-height:400px}main[data-tab="overview"] .oversight-embedded{max-height:none}}

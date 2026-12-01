@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {chromium} from 'playwright';
+import {tokenMillions as fmt} from '../src/token-format.mjs';
+for(const [v,s] of [[0,'0 M'],[1,'<0.001 M'],[999,'<0.001 M'],[1000,'0.001 M'],[1234567,'1.235 M'],[null,'未知'],[NaN,'未知'],[-1,'>−0.001 M']])assert.equal(fmt(v),s);
+const base='http://127.0.0.1:8895',snapshot=await(await fetch(base+'/api/snapshot')).json(),frozen=JSON.stringify(snapshot);
+const browser=await chromium.launch({executablePath:'/home/user/.cache/ms-playwright/chromium-1208/chrome-linux64/chrome',headless:true,args:['--no-sandbox']});
+const page=await browser.newPage({viewport:{width:1560,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.route('**/api/snapshot',r=>r.fulfill({json:snapshot}));await page.goto(base,{waitUntil:'networkidle'});
+assert((await page.locator('.kpis').innerText()).includes(fmt(snapshot.usage.known_total_tokens)));
+await page.getByRole('button',{name:'Token 消耗及费用',exact:true}).click();assert((await page.locator('.usage-summary').innerText()).includes(fmt(snapshot.usage.known_total_tokens)));
+const row=snapshot.usage.by_model_provider[0];assert((await page.locator('.usage-matrix tbody').first().innerText()).includes(fmt(row.input_tokens)));assert((await page.locator('.usage-matrix tbody').first().innerText()).includes(row.actual_calls_known.toLocaleString('zh-CN')));
+await page.locator('.expense-charts-data:not([hidden])').waitFor();const chart=page.getByRole('region',{name:'Token 用量趋势',exact:true});assert((await chart.innerText()).includes('M Token / min'));const point=chart.locator('.chart-interactive').first();if(await point.count()){await point.focus();assert((await point.getAttribute('aria-label')).includes('M Token / min'));}
+await page.getByLabel('Token 计量视图').selectOption('composition');assert((await chart.innerText()).includes(' M'));
+fs.mkdirSync('../reports/dashboard-token-m',{recursive:true});await page.screenshot({path:'../reports/dashboard-token-m/token-desktop.png',fullPage:true});
+await page.getByLabel('Token 计量视图').selectOption('requests');assert((await chart.innerText()).includes('请求 / 桶'));await page.getByLabel('Token 计量视图').selectOption('rate');
+await page.getByRole('button',{name:'Codex执行记录',exact:true}).click();await page.locator('.codex-session').first().waitFor();assert((await page.locator('.codex-session-list').innerText()).includes(' M tokens'));await page.screenshot({path:'../reports/dashboard-token-m/codex-desktop.png',fullPage:true});
+await page.getByRole('button',{name:'Token 消耗及费用',exact:true}).click();await page.setViewportSize({width:390,height:844});await page.screenshot({path:'../reports/dashboard-token-m/token-mobile.png',fullPage:true});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+assert.equal(JSON.stringify(snapshot),frozen);assert.equal((await page.evaluate(async()=>await(await fetch('/api/snapshot')).json())).usage.known_total_tokens,snapshot.usage.known_total_tokens);assert.deepEqual(errors,[]);
+await browser.close();fs.writeFileSync('../reports/dashboard-token-m/smoke.json',JSON.stringify({passed:true,formatter_edge_cases:8,overview:true,matrix:true,chart_rate_tooltip:true,composition:true,request_units_preserved:true,codex:true,mobile_contained:true,frozen_raw_input_unchanged:true,snapshot_id:snapshot.snapshot_id,raw_total_tokens:snapshot.usage.known_total_tokens,formatted_total:fmt(snapshot.usage.known_total_tokens),errors},null,2));

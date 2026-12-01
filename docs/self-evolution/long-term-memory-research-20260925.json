@@ -1,0 +1,71 @@
+{
+  "schema": "self-evolution.memory-research.v1",
+  "researched_on": "2026-09-25",
+  "status": "design-only; no deployment or paid API benchmark",
+  "near_term": {
+    "gpu_scale": 10,
+    "duration_days": 7,
+    "task_store": "existing single-writer SQLite",
+    "memory_service": "one self-hosted Hindsight with durable PostgreSQL"
+  },
+  "future_only": [
+    "multi-week",
+    "100-1000 GPU",
+    "task PostgreSQL migration",
+    "bank sharding",
+    "API/worker replicas"
+  ],
+  "repositories": [
+    {
+      "name": "hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "release": "v0.10.1",
+      "release_commit": "f8950b0c07d9e34c76493dba802bb309f0ce60fd",
+      "reviewed_main": "fee3cad0b12f631544643d7c9e9c9d5e31e73728",
+      "source_reviewed": [
+        "hindsight-api-slim/hindsight_api/worker/poller.py",
+        "hindsight-api-slim/hindsight_api/engine/embeddings.py",
+        "hindsight-api-slim/hindsight_api/engine/db/ops_postgresql.py",
+        "hindsight-docs/docs/developer/api/recall.mdx",
+        "hindsight-docs/docs/developer/api/documents.mdx",
+        "hindsight-integrations/coding-agents/src/codex-hook.ts"
+      ]
+    },
+    {
+      "name": "graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "reviewed_main": "47f648213da99aa96ec190c61dbb3e0d163e1250",
+      "review": "official docs/README; not runtime tested"
+    },
+    {
+      "name": "mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "reviewed_main": "8127e8bd47a8f5b6eabd178c0637e72621b9b976",
+      "review": "official docs/README; not runtime tested"
+    },
+    {
+      "name": "langmem",
+      "url": "https://github.com/langchain-ai/langmem",
+      "reviewed_main": "9d033b47d9ce53e37e92c92241b0496c0278932e",
+      "review": "official docs/README; not runtime tested"
+    }
+  ],
+  "sources": [
+    "https://hindsight.vectorize.io/developer/services",
+    "https://hindsight.vectorize.io/developer/configuration",
+    "https://hindsight.vectorize.io/developer/api/recall",
+    "https://hindsight.vectorize.io/developer/api/documents",
+    "https://hindsight.vectorize.io/developer/api/operations",
+    "https://hindsight.vectorize.io/developer/models",
+    "https://hindsight.vectorize.io/developer/observations",
+    "https://hindsight.vectorize.io/developer/mental-models",
+    "https://hindsight.vectorize.io/developer/extensions",
+    "https://hindsight.vectorize.io/developer/monitoring",
+    "https://hindsight.vectorize.io/sdks/integrations/coding-agents",
+    "https://hindsight.vectorize.io/blog/2026/05/08/how-hindsight-scales",
+    "https://docs.mem0.ai/open-source/overview",
+    "https://langchain-ai.github.io/langmem/",
+    "https://help.getzep.com/graphiti/getting-started/welcome",
+    "https://github.com/pgvector/pgvector"
+  ]
+}

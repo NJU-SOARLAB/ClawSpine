@@ -1,0 +1,317 @@
+[
+  {
+    "title": "Canonical entry",
+    "path": "src/ClawSpine/docs/self-evolution/README.md",
+    "owner": "Outer engineering owner",
+    "cadence": "Policy or interface change",
+    "source_of_truth": "This index; no duplicated result ledger",
+    "status": "maintained",
+    "portability": "repository"
+  },
+  {
+    "title": "Role policy",
+    "path": "src/ClawSpine/docs/self-evolution/model-routing.md",
+    "owner": "User policy; Astra implements",
+    "cadence": "Policy change or verified alias upgrade",
+    "source_of_truth": "control/model_routing.py + dated user task",
+    "status": "implemented; runtime proof separate",
+    "portability": "repository"
+  },
+  {
+    "title": "Independent oversight and chat",
+    "path": "src/ClawSpine/docs/self-evolution/oversight-agent.md",
+    "owner": "User-authorized independent Astra-xhigh supervisor; foreground maintains integration",
+    "cadence": "Operational policy/interface change",
+    "source_of_truth": "control/oversight/PROMPT.md + oversight_agent.py + native session + bounded delegation receipts",
+    "status": "live; native steering, restart continuity and first delegated recovery verified",
+    "portability": "repository guide; current-run service/UI integration"
+  },
+  {
+    "title": "Systematic research cycle",
+    "path": "src/ClawSpine/docs/self-evolution/research-cycle.md",
+    "owner": "Outer engineering and primary research owner",
+    "cadence": "Policy/interface change or completed cycle",
+    "source_of_truth": "control/research_cycle.py + research-cycle-state.json + normal per-review decision/implementation receipts",
+    "status": "176 control checks and real xhigh review/high implementation verified; selected workflow improved; navigation gain unproven",
+    "portability": "repository guide; run-host executable paths"
+  },
+  {
+    "title": "Live plan",
+    "path": "src/ClawSpine/docs/self-evolution/live-plan.md",
+    "owner": "Deterministic watchdog/supervisor projection; primary owns source checkpoints",
+    "cadence": "Each deterministic tick when source hashes change",
+    "source_of_truth": "Latest scientific checkpoint timestamp + current computed coverage/run/operations/dispositions; HANDOFF linked, never overwritten",
+    "status": "executed deterministic projection",
+    "portability": "repository"
+  },
+  {
+    "title": "Runbook",
+    "path": "src/ClawSpine/docs/self-evolution/runbook.md",
+    "owner": "Outer engineering owner",
+    "cadence": "Measured workflow change",
+    "source_of_truth": "Existing skill, scripts, receipts",
+    "status": "maintained",
+    "portability": "repository"
+  },
+  {
+    "title": "Documentation navigation",
+    "path": "src/ClawSpine/docs/README.md",
+    "owner": "Repository maintainer",
+    "cadence": "New guide or changed entry",
+    "source_of_truth": "Guide inventory",
+    "status": "reviewed",
+    "portability": "repository"
+  },
+  {
+    "title": "Benchmark inventory",
+    "path": "src/ClawSpine/docs/benchmarks/README.md",
+    "owner": "Benchmark owner",
+    "cadence": "Interface/evidence change",
+    "source_of_truth": "Dated reports; not fresh GPU admission",
+    "status": "historical evidence indexed",
+    "portability": "repository"
+  },
+  {
+    "title": "Design specification",
+    "path": "src/ClawSpine/docs/dev_plan/navigation_2026_9_18.md",
+    "owner": "Experiment designer",
+    "cadence": "Prospective policy notes only",
+    "source_of_truth": "Original design plus dated overrides",
+    "status": "historical specification",
+    "portability": "repository"
+  },
+  {
+    "title": "Frozen capture",
+    "path": "capture/plan.md",
+    "owner": "Capture owner",
+    "cadence": "Never rewrite",
+    "source_of_truth": "Immutable T0 specification",
+    "status": "preserved",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Parallel evolution skill",
+    "path": "src/ClawSpine/skills/parallel-evolution/SKILL.md",
+    "owner": "Workflow owner",
+    "cadence": "After measured rounds",
+    "source_of_truth": "Reusable launch/freeze/collect principles",
+    "status": "reviewed",
+    "portability": "repository"
+  },
+  {
+    "title": "NAS handoff",
+    "path": "src/ClawSpine/skills/parallel-evolution/references/nas-workflow.md",
+    "owner": "Deployment owner",
+    "cadence": "Topology/runtime change",
+    "source_of_truth": "Producer/consumer hashes, private workers",
+    "status": "reviewed",
+    "portability": "repository"
+  },
+  {
+    "title": "Session lessons",
+    "path": "src/ClawSpine/skills/parallel-evolution/references/session-lessons.md",
+    "owner": "Workflow owner",
+    "cadence": "New measured lesson",
+    "source_of_truth": "Dated exact trials",
+    "status": "reviewed; historical",
+    "portability": "repository"
+  },
+  {
+    "title": "Operations policy",
+    "path": "control/operations-policy.md",
+    "owner": "Primary and recovery owners",
+    "cadence": "User policy/recovery change",
+    "source_of_truth": "Scoped incidents and authorized actions",
+    "status": "current",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Context policy",
+    "path": "control/context-budget-policy.md",
+    "owner": "Outer engineering owner",
+    "cadence": "Context/routing policy change",
+    "source_of_truth": "180000 compaction;6000 tool output",
+    "status": "current",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Handoff",
+    "path": "control/HANDOFF.md",
+    "owner": "Primary owner",
+    "cadence": "Every completed checkpoint",
+    "source_of_truth": "Latest head plus historical evidence links",
+    "status": "live",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "User steering",
+    "path": "control/steering.md",
+    "owner": "Foreground user liaison",
+    "cadence": "Each user instruction",
+    "source_of_truth": "Latest applicable user authorization",
+    "status": "append-only history",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Progress",
+    "path": "progress.md",
+    "owner": "Primary and maintenance owners",
+    "cadence": "Meaningful completion",
+    "source_of_truth": "Dated checkpoint evidence",
+    "status": "append-only history",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Run identity",
+    "path": "run.json",
+    "owner": "Supervisor and primary",
+    "cadence": "Actual stage/resource transition",
+    "source_of_truth": "Deadline, original limits, immutable run ID",
+    "status": "live",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Dashboard",
+    "path": "dashboard/README.md",
+    "owner": "Dashboard owner",
+    "cadence": "UI/data contract change",
+    "source_of_truth": "Readonly projection of event ledger",
+    "status": "reviewed",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Cost accounting",
+    "path": "src/ClawSpine/docs/token_cost_accounting_2026_9_18.md",
+    "owner": "Accounting owner; Terra analysis",
+    "cadence": "Metering/valuation change",
+    "source_of_truth": "Actual/estimated/unknown separate; versioned deltas",
+    "status": "reviewed",
+    "portability": "repository"
+  },
+  {
+    "title": "Memory adapter/source",
+    "path": "control/memory/README.md",
+    "owner": "Memory implementation owner",
+    "cadence": "New source/runtime admission",
+    "source_of_truth": "Pinned source, native image evidence, measured probes",
+    "status": "verified components; semantic gaps remain",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Archived memory paper",
+    "path": "src/ClawSpine/docs/references/ICRA___Agentic_Spatial_Memory.pdf",
+    "owner": "Research owner",
+    "cadence": "Immutable source archive",
+    "source_of_truth": "Paper is research source, not this run performance",
+    "status": "archived",
+    "portability": "repository"
+  },
+  {
+    "title": "Annotations",
+    "path": "control/resources/annotation-registry.json",
+    "owner": "Dataset owner",
+    "cadence": "New exact asset identity",
+    "source_of_truth": "Source/version/license/availability",
+    "status": "dated registry",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Navigation resource ledger",
+    "path": "control/resources/navigation-ledger.json",
+    "owner": "Resource owner",
+    "cadence": "New admission evidence",
+    "source_of_truth": "Availability does not equal semantics",
+    "status": "dated ledger",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Clusters",
+    "path": "control/resources/clusters-current.txt",
+    "owner": "Deployment owner",
+    "cadence": "Before authorized submission if stale",
+    "source_of_truth": "md-ak receipts, site/worker NAS visibility",
+    "status": "snapshot; recheck when needed",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Job ledger",
+    "path": "control/jobs.json",
+    "owner": "Submitting owner; watchdog",
+    "cadence": "Before submit and terminal updates",
+    "source_of_truth": "Run-owned jobs, caps, GPU-hour accounting",
+    "status": "live",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Session procedures",
+    "path": "control/CODEX_SESSIONS.md",
+    "owner": "Supervisor owner",
+    "cadence": "Routing/session change",
+    "source_of_truth": "Persistent primary SID and separate role SIDs",
+    "status": "current override linked",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Continuation closures",
+    "path": "control/continuation-closures.json",
+    "owner": "Recovery owner",
+    "cadence": "Exact attempt closure only",
+    "source_of_truth": "Branch/attempt/fingerprint/ledger hashes",
+    "status": "closed50 preserved",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Operations incidents",
+    "path": "control/operations-incidents.json",
+    "owner": "Incident owner",
+    "cadence": "Failure/check/recovery",
+    "source_of_truth": "Cause-specific attempts and next owner",
+    "status": "live",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Paired decision",
+    "path": "control/habitat/prospective-paired-a5/final-decision.json",
+    "owner": "Scientific owner",
+    "cadence": "Frozen completed decision",
+    "source_of_truth": "32 outcomes,16pairs, context confounding",
+    "status": "unpromoted",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Behavior evidence",
+    "path": "control/habitat/prospective-paired-a5/behavior-summary.json",
+    "owner": "Scientific owner",
+    "cadence": "Completed evidence snapshot",
+    "source_of_truth": "Native journal/trace provenance",
+    "status": "verified closure; causal limits",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Prospective P6",
+    "path": "control/habitat/tool-discipline-a6/checkpoint.json",
+    "owner": "Primary scientific owner",
+    "cadence": "Each meaningful prospective step",
+    "source_of_truth": "Separate candidate IDs, hashes, cohort",
+    "status": "live; read checkpoint",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Shared report snapshot",
+    "path": "reports/report_snapshot.json",
+    "owner": "Deterministic collector",
+    "cadence": "Collection cadence",
+    "source_of_truth": "Dashboard/local/4h Feishu common projection",
+    "status": "live",
+    "portability": "run-host-only"
+  },
+  {
+    "title": "Navigation input availability and improvement loop",
+    "path": "src/ClawSpine/docs/self-evolution/navigation-improvement-loop.md",
+    "owner": "Outer Codex / Krill Astra high; deterministic checks and collector",
+    "cadence": "New runtime/sensor conditions, measured failures or startup interface changes",
+    "source_of_truth": "control/habitat/observation-repair-v1 + prospective-materialization-a7 readiness integration; per-delivery validation limits",
+    "status": "Implemented prospective checks; measured render scope and native scope reported separately; no baseline restart",
+    "portability": "repository guidance; run-host implementation/evidence links"
+  }
+]

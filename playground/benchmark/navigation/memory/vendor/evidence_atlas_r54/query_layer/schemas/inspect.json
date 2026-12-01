@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "entity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "frame_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "radius_m": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 30,
+      "default": 3
+    }
+  },
+  "additionalProperties": false
+}

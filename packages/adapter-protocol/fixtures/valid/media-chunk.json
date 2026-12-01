@@ -1,0 +1,15 @@
+{
+  "protocol_version": "2.0",
+  "type": "media.chunk",
+  "message_id": "msg_media_chunk_001",
+  "timestamp_ms": 1786766400720,
+  "session_id": "session_001",
+  "request_id": "media_req_001",
+  "payload": {
+    "media_id": "media_camera_001",
+    "offset": 0,
+    "data_base64": "AQIDBA==",
+    "eof": true,
+    "total_size_bytes": 4
+  }
+}

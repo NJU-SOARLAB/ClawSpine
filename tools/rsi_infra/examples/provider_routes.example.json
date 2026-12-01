@@ -1,0 +1,25 @@
+{
+  "routes": [
+    {
+      "id": "deepseek_direct",
+      "model": "deepseek-flash",
+      "base_url": "https://api.deepseek.com",
+      "credential_env": "DEEPSEEK_API_KEY",
+      "request_options": {"thinking": {"type": "disabled"}}
+    },
+    {
+      "id": "bailian_token_plan",
+      "model": "qwen3.8-flash",
+      "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "credential_env": "BAILIAN_TOKEN_KEY",
+      "request_options": {"enable_thinking": false}
+    },
+    {
+      "id": "bailian_payg",
+      "model": "qwen3.8-flash",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "credential_env": "DASHSCOPE_API_KEY",
+      "request_options": {"enable_thinking": false}
+    }
+  ]
+}

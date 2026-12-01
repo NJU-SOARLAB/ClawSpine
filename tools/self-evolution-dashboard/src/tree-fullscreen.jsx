@@ -1,0 +1,9 @@
+import {useCallback,useEffect,useRef,useState} from 'react';
+export function useTreeFullscreen(){
+ const ref=useRef(null),returnTo=useRef(null),[mode,setMode]=useState(null);
+ const restore=useCallback(()=>{setMode(null);const saved=returnTo.current;requestAnimationFrame(()=>{saved?.element?.focus?.({preventScroll:true});if(saved)window.scrollTo(saved.x,saved.y);});},[]);
+ const exit=useCallback(async()=>{if(document.fullscreenElement===ref.current){try{await document.exitFullscreen();}catch{restore();}}else restore();},[restore]);
+ const enter=useCallback(async()=>{returnTo.current={element:document.activeElement,x:window.scrollX,y:window.scrollY};setMode('fallback');try{if(ref.current?.requestFullscreen){await ref.current.requestFullscreen();setMode('native');}}catch{/* User gesture may be denied; viewport dialog remains usable. */}ref.current?.querySelector('[data-fullscreen-exit]')?.focus();},[]);
+ useEffect(()=>{if(!mode)return;const prev=document.body.style.overflow;document.body.style.overflow='hidden';const change=()=>{if(!document.fullscreenElement&&mode==='native')restore();};const key=e=>{if(e.key==='Escape'){e.preventDefault();exit();}if(e.key==='Tab'){const items=[...ref.current.querySelectorAll('button,select,a[href],[tabindex="0"]')].filter(e=>e.getClientRects().length&&!e.disabled);const first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}};document.addEventListener('fullscreenchange',change);document.addEventListener('keydown',key);return()=>{document.body.style.overflow=prev;document.removeEventListener('fullscreenchange',change);document.removeEventListener('keydown',key);};},[mode,exit,restore]);
+ return {ref,mode,enter,exit};
+}

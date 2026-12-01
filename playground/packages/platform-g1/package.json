@@ -1,0 +1,50 @@
+{
+  "name": "@clawspine/platform-g1",
+  "version": "0.1.0",
+  "description": "Unitree G1 ROS 2 platform plugin for ClawSpine",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./watchdog": {
+      "types": "./dist/watchdog/index.d.ts",
+      "import": "./dist/watchdog/index.js"
+    }
+  },
+  "bin": {
+    "clawspine-g1-watchdog": "./dist/watchdog-cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@clawspine/core": "^0.1.0",
+    "rclnodejs": "2.1.1"
+  },
+  "peerDependenciesMeta": {
+    "rclnodejs": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@clawspine/core": "link:../../../packages/core",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "license": "LGPL-3.0-or-later"
+}

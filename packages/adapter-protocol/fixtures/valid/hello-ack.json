@@ -1,0 +1,31 @@
+{
+  "protocol_version": "2.0",
+  "type": "hello_ack",
+  "message_id": "msg_hello_ack_001",
+  "timestamp_ms": 1786766400010,
+  "payload": {
+    "server": {
+      "id": "robot-g1-01",
+      "name": "ClawSpine",
+      "version": "0.2.0"
+    },
+    "selected_protocol_version": "2.0",
+    "session_id": "session_001",
+    "principal": {
+      "principal_id": "principal_mission_1",
+      "display_name": "Mission Controller",
+      "roles": ["robot.operator"],
+      "auth_method": "credential_ref"
+    },
+    "capabilities": [
+      { "name": "adapter.tool-calls", "version": "2" },
+      { "name": "adapter.progress", "version": "2" },
+      { "name": "adapter.cancel", "version": "2" },
+      { "name": "adapter.heartbeat", "version": "1" }
+    ],
+    "heartbeat": {
+      "interval_ms": 10000,
+      "timeout_ms": 3000
+    }
+  }
+}

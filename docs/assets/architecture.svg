@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">ClawSpine: one native agent loop, thin robot services</title>
+  <desc id="description">An outer experiment runner dispatches a natural-language task to a native DSH session. DSH tools and generated modules call thin ClawSpine robot services, which coordinate platform controllers and simulated sensors. Feedback returns through observations; independent evaluator evidence and human stop are separate paths.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#41647b" stroke-width="1.5"/></marker>
+    <marker id="red-arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#b64345" stroke-width="1.5"/></marker>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #183447; }
+      .title { font-size: 28px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #587082; }
+      .label { font-size: 19px; font-weight: 650; }
+      .body { font-size: 15px; }
+      .small { font-size: 13px; fill: #587082; }
+      .tag { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }
+      .flow { fill: none; stroke: #41647b; stroke-width: 2; marker-end: url(#arrow); }
+      .feedback { fill: none; stroke: #41647b; stroke-width: 2; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="720" rx="24" fill="#f5f8fb"/>
+  <text x="48" y="53" class="title">One agent loop. An extensible robot.</text>
+  <text x="48" y="82" class="subtitle">Native DSH interaction · Observable modules · Independent experiment evidence</text>
+
+  <rect x="48" y="110" width="1104" height="118" rx="14" fill="#eef0fc" stroke="#cbd2f0"/>
+  <text x="72" y="138" class="tag" fill="#59639c">OUTER EXPERIMENT RUNNER</text>
+  <text x="72" y="168" class="label">Prepare · dispatch · evaluate</text>
+  <text x="72" y="197" class="body">Freeze scene, model and code versions. Keep candidate results separate.</text>
+  <text x="800" y="158" class="body">Private goal predicates stay here.</text>
+  <text x="800" y="185" class="small">The outer developer is not the robot agent.</text>
+
+  <path d="M 230 228 V 277" class="flow"/>
+  <rect x="243" y="237" width="241" height="24" fill="#f5f8fb"/>
+  <text x="250" y="254" class="small">Natural-language user task</text>
+  <path d="M 1020 282 V 238" class="feedback"/>
+  <text x="1040" y="255" class="small">Evidence</text>
+
+  <rect x="48" y="282" width="336" height="208" rx="14" fill="#ffffff" stroke="#bbcad5"/>
+  <text x="72" y="314" class="tag">NATIVE DSH SESSION</text>
+  <text x="72" y="348" class="label">Model + tool loop</text>
+  <text x="72" y="379" class="body">Chat, trajectory and model providers</text>
+  <text x="72" y="406" class="body">Tools · Code Mode · loadable plugins</text>
+  <text x="72" y="433" class="body">Skills and subagents when useful</text>
+  <text x="72" y="469" class="small">No second chat or mandatory HR hierarchy</text>
+
+  <rect x="432" y="282" width="336" height="208" rx="14" fill="#eaf5f3" stroke="#a8d0c8"/>
+  <text x="456" y="314" class="tag">THIN CLAWSPINE SERVICES</text>
+  <text x="456" y="348" class="label">Robot boundary + live Dashboard</text>
+  <text x="456" y="379" class="body">Observations and module registration</text>
+  <text x="456" y="406" class="body">Resources · cancellation · measured stop</text>
+  <text x="456" y="433" class="body">Native UI, settings and bounded media</text>
+  <text x="456" y="469" class="small">Robot facts, not hidden task solutions</text>
+
+  <rect x="816" y="282" width="336" height="208" rx="14" fill="#ffffff" stroke="#bbcad5"/>
+  <text x="840" y="314" class="tag">ISOLATED ROBOT PLATFORM</text>
+  <text x="840" y="348" class="label">Low Reflex + controller</text>
+  <text x="840" y="379" class="body">Joint targets and base velocity</text>
+  <text x="840" y="406" class="body">Physics · contacts · calibrated cameras</text>
+  <text x="840" y="433" class="body">Per-run world state and reset receipts</text>
+  <text x="840" y="469" class="small">Body and lifecycle stay on loopback</text>
+
+  <path d="M 384 357 H 425" class="flow"/>
+  <path d="M 768 357 H 809" class="flow"/>
+  <path d="M 984 490 V 529 H 216 V 498" class="feedback"/>
+  <rect x="475" y="516" width="282" height="27" fill="#f5f8fb"/>
+  <text x="488" y="535" class="body">Measured state + sensor feedback</text>
+
+  <rect x="48" y="574" width="720" height="96" rx="14" fill="#fff1ee" stroke="#e5b8b0"/>
+  <text x="72" y="606" class="tag">HUMAN CONTROL</text>
+  <text x="72" y="637" class="body">Rules · independent stop · observation access · explicit simulation reset</text>
+  <path d="M 768 620 H 984 V 498" fill="none" stroke="#b64345" stroke-width="2" marker-end="url(#red-arrow)"/>
+  <text x="840" y="670" class="small">Infrastructure readiness ≠ task success</text>
+</svg>

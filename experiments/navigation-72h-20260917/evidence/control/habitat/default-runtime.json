@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-19T13:45:59.732381+00:00",
+  "source_sha256": "d0166e5d0f77390f1715de13c7f267a7e56c418418a1410bcab356ae5bc2d024",
+  "package": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/default-deployment-v2/package.json",
+    "sha256": "623aead55675a48d752a6601c2ad8bdc3259772e48f1979e3972eb047ed381a8"
+  },
+  "acceptance": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/acceptance.json",
+    "sha256": "d3645b995b43a24d1416205f28b7d1d43fd4bb3794edc4ac9b70559aa317ca1d"
+  },
+  "consumer": "control/habitat/prepare_future_pair.py",
+  "scope": "Future configurations must freeze this source and independently satisfy current-worker readiness; historical rows unchanged.",
+  "deployment_recipe": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/default-deployment-v2/recipe.json",
+    "sha256": "d03c451383968c9e1ab83651bdacf13478080bd64041a84de09dd67ab6474472"
+  },
+  "compatibility_consumer": "control/habitat/prospective-materialization-a7/materialize_ready.py"
+}

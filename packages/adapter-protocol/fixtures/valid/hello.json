@@ -1,0 +1,27 @@
+{
+  "protocol_version": "2.0",
+  "type": "hello",
+  "message_id": "msg_hello_001",
+  "timestamp_ms": 1786766400000,
+  "payload": {
+    "client": {
+      "id": "mission-1",
+      "name": "DeepSeek Harness",
+      "version": "1.0.0"
+    },
+    "supported_protocol_versions": ["2.0"],
+    "capabilities": [
+      { "name": "adapter.tool-calls", "version": "2", "required": true },
+      { "name": "adapter.progress", "version": "2" },
+      { "name": "adapter.cancel", "version": "2" },
+      { "name": "adapter.heartbeat", "version": "1" }
+    ],
+    "auth": {
+      "scheme": "credential_ref",
+      "credential_ref": "vault://clawspine/mission-1"
+    },
+    "compatibility": {
+      "v1_shim_available": false
+    }
+  }
+}

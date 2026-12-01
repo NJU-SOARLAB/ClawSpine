@@ -1,0 +1,25 @@
+{
+  "schema": "benchmark.module-composition.v1",
+  "source": {
+    "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/scored-source-v3.tgz",
+    "sha256": "3d82e5e2f25d19c3007f8652adecb01fd65a38f7b4802132248d15826a11ad2d"
+  },
+  "composition": {
+    "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/scored-composition-v3.json",
+    "sha256": "952ecd57bd33e8963954e8a252d7c4c2d10d36c3cd9009b59c9392cb526d362a"
+  },
+  "source_load_order": [
+    "pinned-runtime.tgz",
+    "pinned-sdk-overlay.tgz",
+    "scored-source-v3.tgz"
+  ],
+  "memory_source": {
+    "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/memory-base.tgz",
+    "sha256": "39cd39ba7bbedaae58a80803b02265b719a4f72d8cde9c76531e2b58effede9c"
+  },
+  "required_env": {
+    "NAVIGATION_RENDERER_CONCURRENCY": "exclusive"
+  },
+  "status": "assembled_not_deployed",
+  "shared_across_arms": true
+}

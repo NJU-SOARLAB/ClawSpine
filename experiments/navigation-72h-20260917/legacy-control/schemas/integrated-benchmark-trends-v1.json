@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public integrated benchmark complete-suite trends",
+  "type": "object",
+  "required": ["schema", "groups", "points", "gaps", "holdout_sealed", "formal_promotion"],
+  "properties": {
+    "schema": {"const": "benchmark.integrated-trends.v1"},
+    "holdout_sealed": {"const": true},
+    "formal_promotion": {"const": false},
+    "gaps": {"type": "array", "items": {"type": "object"}},
+    "groups": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "suite", "split", "binding", "sources"], "properties": {"kind": {"const": "selection_comparison"}, "split": {"const": "selection"}}}},
+    "points": {"type": "array", "items": {
+      "type": "object",
+      "required": ["id", "group_id", "candidate_id", "model", "suite", "split", "control", "at", "time_basis", "planned", "terminal", "valid", "invalid", "metrics", "eligible", "formal_promotion", "source_kind", "sources", "binding", "receipt_bindings"],
+      "properties": {
+        "split": {"const": "selection"}, "source_kind": {"const": "integrated_selection"},
+        "eligible": {"const": true}, "formal_promotion": {"const": false},
+        "control": {"type": "boolean"}, "at": {"type": "string", "format": "date-time"},
+        "planned": {"type": "integer", "minimum": 1}, "terminal": {"type": "integer", "minimum": 1},
+        "valid": {"type": "integer", "minimum": 1}, "invalid": {"const": 0},
+        "metrics": {"type": "object", "required": ["sr", "spl", "ndtw", "ne"], "properties": {
+          "sr": {"type": "number", "minimum": 0, "maximum": 1},
+          "spl": {"type": ["number", "null"]}, "ndtw": {"type": ["number", "null"]}, "ne": {"type": ["number", "null"]}
+        }},
+        "sources": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/source"}},
+        "binding": {"type": "object", "required": ["comparable_scope_sha256", "evaluation_scope", "candidate_sources", "freeze_sha256", "collection_sha256", "equivalence_basis"]},
+        "receipt_bindings": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["trial_id", "receipt_sha256", "event_id"]}}
+      }
+    }}
+  },
+  "$defs": {"source": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}}
+}

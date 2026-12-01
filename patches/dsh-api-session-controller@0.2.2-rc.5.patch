@@ -1,0 +1,32 @@
+diff --git a/lib/index.js b/lib/index.js
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -1884,7 +1884,7 @@
+ 				sessionId: addressId(request.address),
+ 				projection: request.address.kind === "subagent"
+ 			}, signal, (observation) => {
+-				validateObservationAddress(request.address, observation);
++				validateObservationAddress(request.address, observation, this.ctx.agents.get(addressId(request.address)) !== void 0);
+ 				return history(observation, spec);
+ 			});
+ 		} catch (error) {
+@@ -2052,8 +2052,8 @@
+ * @param address - caller-supplied Session address.
+ * @param observation - borrowed read; subagent addresses require projections.
+ */
+-function validateObservationAddress(address, observation) {
+-	if (observation.header.cwd === void 0) rejectNotFound(address);
++function validateObservationAddress(address, observation, live) {
++	if (observation.header.cwd === void 0 && !live) rejectNotFound(address);
+ 	validateAddress(address, observation.header, observation.inheritedEventCount, observation.projections);
+ }
+ /**
+@@ -2595,7 +2595,7 @@
+ 				if (remoteErrorOf(error)?.code === "session/not-found") rejectNotFound(request.address);
+ 				throw error;
+ 			}), false);
+-			validateObservationAddress(request.address, observation);
++			validateObservationAddress(request.address, observation, this.ctx.agents.get(addressId(request.address)) !== void 0);
+ 			let opening = {
+ 				type: "snapshot",
+ 				header: { ...observation.header },

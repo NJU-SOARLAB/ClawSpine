@@ -1,0 +1,30 @@
+{
+  "name": "clawspine-evolution-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node src/server.mjs",
+    "test": "node scripts/test-dashboard.mjs",
+    "test:run": "node scripts/test-run.mjs",
+    "monitor": "node scripts/dashboard-monitor.mjs",
+    "test:browser:fixture": "node scripts/dashboard-fixture-check.mjs",
+    "test:full": "node scripts/test-dashboard.mjs --full"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@xyflow/react": "12.11.6",
+    "esbuild": "^0.25.12",
+    "node": "^24.21.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}

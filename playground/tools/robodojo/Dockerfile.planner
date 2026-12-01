@@ -1,0 +1,13 @@
+# Repair the original smoke image without replacing its historical tag or Torch.
+# A separate namespace overlay avoids pip --upgrade replacing all of cuda/ and
+# accidentally deleting cuda.core or cuda.bindings from the original target.
+ARG BASE_IMAGE=clawspine/robodojo:isaac5.1-ee67a1468510
+FROM ${BASE_IMAGE}
+USER root
+RUN /isaac-sim/python.sh -m pip install --no-cache-dir --no-deps --target /opt/robodojo-planner-deps cuda-pathfinder==1.4.2
+ENV PYTHONPATH=/opt/robodojo-planner-deps:${PYTHONPATH}
+COPY cuda_layout.py /opt/robodojo-cuda-layout.py
+RUN /isaac-sim/python.sh /opt/robodojo-cuda-layout.py
+ENV CUDA_HOME=/opt/robodojo-cuda
+ENV LD_LIBRARY_PATH=/opt/robodojo-cuda/lib64:${LD_LIBRARY_PATH}
+RUN /isaac-sim/python.sh -c "from importlib.metadata import version; from cuda.core import Device, LaunchConfig; from cuda.pathfinder import find_nvidia_header_directory, load_nvidia_dynamic_lib; assert version('cuda-pathfinder') == '1.4.2'; assert find_nvidia_header_directory('nvrtc'); assert find_nvidia_header_directory('cudart'); load_nvidia_dynamic_lib('nvrtc'); load_nvidia_dynamic_lib('cudart')"

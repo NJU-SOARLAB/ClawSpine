@@ -1,0 +1,29 @@
+# ClawSpine warmup configuration — Unitree G1 Humanoid
+protocol_version: "1.0"
+robot_id: "g1-unit-01"
+
+capabilities:
+  resources:
+    - chassis      # Legs / locomotion
+    - left_arm     # 7-DOF left arm
+    - right_arm    # 7-DOF right arm
+    - waist        # 3-DOF waist
+    - left_hand    # Dexterous hand (Dex3)
+    - right_hand   # Dexterous hand (Dex3)
+  sensors:
+    - imu          # IMUState: quaternion, gyroscope, accelerometer, rpy
+    - joint_state  # 29-DOF motor states (unitree_hg/LowState)
+    - hand_state   # Hand motor states + pressure sensors
+    - bms          # Battery management: SOC, current, cell voltages
+    - mainboard    # Fan states, temperatures
+    - camera_rgb   # 1280x736 RGB camera, 30Hz
+    - camera_depth # 224x128 Depth camera, 30Hz
+  actuators:
+    - 29dof_motors     # G1 29-DOF: 12 leg + 3 waist + 14 arm joints
+    - left_dex3_hand   # Dexterous gripper (left)
+    - right_dex3_hand  # Dexterous gripper (right)
+  constraints:
+    max_speed_ms: 1.5          # Max walking speed
+    max_payload_kg: 3.0        # Max arm payload
+    num_joints: 29             # Total motor count
+    control_freq_hz: 500       # Low-level control frequency

@@ -1,0 +1,97 @@
+{
+  "composition": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/accepted-composition.json",
+    "sha256": "5d86193e9dc3238a8abb0c8508b044a75cdee583b65e6bee2d46c70440635f87"
+  },
+  "source_overlay": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/control-source-overlay.tgz",
+    "sha256": "d0166e5d0f77390f1715de13c7f267a7e56c418418a1410bcab356ae5bc2d024"
+  },
+  "schema": "navigation.accepted-package.v2",
+  "deployment_recipe": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/default-deployment-v2/recipe.json",
+    "sha256": "d03c451383968c9e1ab83651bdacf13478080bd64041a84de09dd67ab6474472"
+  },
+  "native_tree": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/private/habitat/input-reliability-a60/native-tree-input.json",
+    "sha256": "3c98dcf1010dd177ecba15b2712a9fc23f386e042cef348ffdd24f80789e2aa4"
+  },
+  "preparation_templates": {
+    "prepare.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/prepare.py",
+      "sha256": "80aefb59243027ec87d2bd450402fdd6828ba15d457ddd4655cf39833a39b34b"
+    },
+    "build_jobs.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/build_jobs.py",
+      "sha256": "b33e22eb8eddb40f1a84838931e04cd98df289cc353c01ea3aab3786d717134c"
+    },
+    "worker.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/worker.py",
+      "sha256": "25c498e0cae132d504b3c3571be232441ce80d53a0fae5bc8ea33b3e5312e4d3"
+    },
+    "durable_supervisor.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/durable_supervisor.py",
+      "sha256": "64d392a6983618f9e80e88acd0de8668250bac7c5257c168a9fec3777081409d"
+    },
+    "collector-package.json": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collector-package.json",
+      "sha256": "93fb23610f2b55d461e224ae074a0d7b9d8895de81c70592ecfbb633abd68397"
+    },
+    "collector-composition.json": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collector-composition.json",
+      "sha256": "248a093b81fda3a923fa50b41153f624277ce8b695b37f767cbfc321bdc5408a"
+    },
+    "collector-export_diagnostic.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collector-export_diagnostic.py",
+      "sha256": "27c9d6959dd7f971f86b34491e89040d843240fdf8692278550c69ef4ae3a8d6"
+    },
+    "collector-source-overlay.tgz": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collector-source-overlay.tgz",
+      "sha256": "de64ffe806c3d86fbeba8fb23c7d6221e4253d2b6719c3b125a401e8518d5bca"
+    },
+    "collector-startup_runtime.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collector-startup_runtime.py",
+      "sha256": "76c39dd72f9075466d94189595553d4faa742105b6ebf015ddb1742f8080eb1c"
+    },
+    "memory-tree.json": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/memory-tree.json",
+      "sha256": "487af671a15405955490286de29fec0116a4c1bb9355e2bf2720412e6e56b3bf"
+    },
+    "memory-base.tgz": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/memory-base.tgz",
+      "sha256": "39cd39ba7bbedaae58a80803b02265b719a4f72d8cde9c76531e2b58effede9c"
+    },
+    "memory_delivery_check.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/memory_delivery_check.py",
+      "sha256": "920e2171235ff817ab9c64a037aea5440edc72643c205f22667a5057b96f14c1"
+    },
+    "pool-binding.json": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/pool-binding.json",
+      "sha256": "71e0b8ee5e9af6560409b3f7ab80d9a4e6860193a9e3e16b5b845aa57d7ebffc"
+    },
+    "preflight.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/preflight.py",
+      "sha256": "0be0012f3354f10e9f1271842ca788281646d5bedc2bcac34821ee5101aac032"
+    },
+    "publish.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/publish.py",
+      "sha256": "40cea49d6660863061eab074bf2e502b6f222efb2089f65a42935a4978bf6941"
+    },
+    "submit.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/submit.py",
+      "sha256": "645f2245bf3c125cbaf2654612d2d6f73bf757c2e02fddcb44c914600c6b2c1c"
+    },
+    "check_budget.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/check_budget.py",
+      "sha256": "7959b9d3938bfb5ca4c0e061c29ddeaeab572d81cd01e152fa179fafa7a39494"
+    },
+    "collect.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/collect.py",
+      "sha256": "905e8e42197e200a197e907713be6195dca1cc4c6e7bd0cabbd752fc7cb15a54"
+    },
+    "job_status.py": {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/endpoint-confirmation-a61/job_status.py",
+      "sha256": "8c6f591056bc849424ae7422839167ca71afebb4d2db3908645cce71c42bfef5"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "clawspine.scene-authoring-request.v1",
+  "scene": "galileo_g1_locomanip_pick_and_place",
+  "seed": 42,
+  "probeSteps": 25,
+  "views": [
+    {"id": "workstations", "eye": [-0.5, -4, 1.5], "target": [0.2, -0.7, 0]},
+    {"id": "side", "eye": [-0.7, -0.9, 1.0], "target": [0.5, -0.1, -0.1]},
+    {"id": "top-oblique", "eye": [-0.4, -1.5, 1.6], "target": [-0.3, -1.5, -0.3]}
+  ],
+  "spatialQueries": [
+    {"id": "approach-shelf", "from": [-1.5, 0.18, 0], "to": [0, 0.18, 0]},
+    {"id": "carry-to-table", "from": [0, 0.18, 0], "to": [-0.25, -1.2, 0]}
+  ]
+}

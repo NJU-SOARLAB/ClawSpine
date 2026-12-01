@@ -1,0 +1,30 @@
+{
+  "schema": "clawspine.og-body-source.v1",
+  "transport": {
+    "source": "/home/user/develop/ClawSpineDev/ClawSpinePlayground/tools/vla_isaac/vla_isaac/unified_transport.py",
+    "sha256": "75185b298f573d18ba07318ab49398b7b5d068802605c7da328a32e96e029c96",
+    "copied": "og_unified_transport.py",
+    "change": "byte-identical"
+  },
+  "navigation": {
+    "source": "/home/user/develop/ClawSpineDev/ClawSpinePlayground/tools/vla_isaac/docker/serve_unified_scene.py",
+    "sourceSha256": "5df8f9b155b01d47c1a86cc564e9ba075e7cef10e7458aac86a1abaaf67a2836",
+    "copied": "og_native_navigation.py",
+    "extractionSha256": "b772d7919edf401b1861289c4dbc5df8cd649eaa3c8fd2e3ce07278916f1cbd8",
+    "selectedNames": [
+      "NAVIGATION_HEADING_TOLERANCE_RAD",
+      "NAVIGATION_MIN_WALK_SPEED_MPS",
+      "NAVIGATION_POSITION_TOLERANCE_M",
+      "NAVIGATION_STOP_DISTANCE_M",
+      "NAVIGATION_STOP_HEADING_RAD",
+      "angle_error",
+      "navigation_command",
+      "navigation_stop_measurement",
+      "navigation_stop_outcome",
+      "vector",
+      "world_translation_direction",
+      "yaw_of"
+    ],
+    "change": "selected pure functions/constants are source-identical; no algorithm changes"
+  }
+}

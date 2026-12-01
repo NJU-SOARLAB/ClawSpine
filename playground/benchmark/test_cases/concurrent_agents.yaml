@@ -1,0 +1,48 @@
+name: multi_agent_concurrent_operations
+category: concurrency
+description: >
+  Tests concurrent tool execution across multiple agents. P1 executes a
+  chassis-exclusive move_to while P2 simultaneously executes a non-exclusive
+  get_pose (perception). Verifies that perception runs in parallel with motion.
+setup:
+  robot_type: any
+  required_tools: [move_to, get_pose]
+  initial_conditions:
+    position: [0, 0, 0]
+steps:
+  # P1 starts movement (exclusive chassis)
+  - action: tool_call
+    tool: move_to
+    args: {x: 3.0, y: 3.0}
+    agent_id: task
+    priority: 1
+    timeout_s: 30
+  # Immediately P2 queries pose (no exclusive resource)
+  - action: tool_call
+    tool: get_pose
+    agent_id: maintenance
+    priority: 2
+    timeout_s: 5
+  # P2 tries to move (should be rejected — chassis locked by P1)
+  - action: tool_call
+    tool: move_to
+    args: {x: 1.0, y: 1.0}
+    agent_id: maintenance
+    priority: 2
+    timeout_s: 5
+metrics:
+  - name: perception_parallel
+    type: boolean
+    expected: true
+  - name: p2_move_rejected
+    type: boolean
+    expected: true
+  - name: p2_rejection_code
+    type: value_match
+    expected: "RESOURCE_LOCKED"
+  - name: concurrent_latency_overhead
+    type: latency
+    max_acceptable_s: 0.05
+    unit: seconds
+tags: [concurrency, multi-agent, resource-lock]
+repeat: 3

@@ -1,0 +1,243 @@
+{
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "evidence_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "work_remaining": {
+      "type": "boolean"
+    },
+    "next_review_minutes": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 90
+    },
+    "needs_user": {
+      "type": "boolean"
+    },
+    "blocker": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_task_kind": {
+      "type": "string",
+      "enum": [
+        "development",
+        "repair",
+        "science",
+        "analysis",
+        "coordination"
+      ]
+    },
+    "research_decision": {
+      "type": "object",
+      "properties": {
+        "cycle_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "systemic_diagnosis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "pipeline_leverage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "selected_mechanism": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "implementation_scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "alternatives": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "properties": {
+              "mechanism": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "support": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "counterevidence": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "expected_information_gain": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "cost_tradeoff": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "disposition": {
+                "type": "string",
+                "enum": [
+                  "selected",
+                  "deferred",
+                  "rejected"
+                ]
+              }
+            },
+            "required": [
+              "mechanism",
+              "support",
+              "counterevidence",
+              "expected_information_gain",
+              "cost_tradeoff",
+              "disposition"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "findings": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "problem": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "open",
+                  "selected",
+                  "deferred"
+                ]
+              },
+              "evidence_paths": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 12,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "next_validation": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "disposition_reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              }
+            },
+            "required": [
+              "id",
+              "problem",
+              "status",
+              "evidence_paths",
+              "next_validation",
+              "disposition_reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "evidence_paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string"
+          }
+        },
+        "validation_plan": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "falsification": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "stop_rule": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "implementation_budget_gpu_hours": {
+          "type": "number",
+          "minimum": 0
+        },
+        "implementation_budget_trials": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "cycle_id",
+        "systemic_diagnosis",
+        "pipeline_leverage",
+        "selected_mechanism",
+        "implementation_scope",
+        "alternatives",
+        "findings",
+        "evidence_paths",
+        "validation_plan",
+        "falsification",
+        "stop_rule",
+        "implementation_budget_gpu_hours",
+        "implementation_budget_trials"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "summary",
+    "evidence_paths",
+    "next_actions",
+    "work_remaining",
+    "next_review_minutes",
+    "needs_user",
+    "blocker",
+    "next_task_kind",
+    "research_decision"
+  ],
+  "additionalProperties": false
+}

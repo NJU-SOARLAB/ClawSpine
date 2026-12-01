@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="770" viewBox="0 0 1360 770">
+<rect x="0" y="0" width="1360" height="770" rx="24" fill="#f8fafc"/>
+<text x="60" y="52" font-family="Noto Sans CJK SC" font-size="28" font-weight="700" fill="#172538">并发分层：任务多排队，资源按需使用</text>
+<rect x="42" y="258" width="1276" height="314" rx="24" fill="#eaf2fb" stroke="#b2c9df" stroke-width="2"/>
+<text x="680" y="296" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#264d72">SOARLAB-RSI-Infra</text>
+<text x="985" y="294" font-family="Noto Sans CJK SC" font-size="17" fill="#527393">调度、取消、容量与事实记录</text>
+<rect x="70" y="100" width="280" height="116" rx="18" fill="#eeeafa" stroke="#a897cb" stroke-width="2"/>
+<path d="M98 136H120M109 136V157M99 157H120M99 157V169M120 157V169" fill="none" stroke="#70569b" stroke-width="3"/>
+<circle cx="109" cy="130" r="5" fill="#70569b"/><circle cx="99" cy="172" r="5" fill="#70569b"/><circle cx="120" cy="172" r="5" fill="#70569b"/>
+<text x="140" y="142" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#40315e">树搜索／其他策略</text>
+<text x="94" y="198" font-family="Noto Sans CJK SC" font-size="19" fill="#665779">决定假设、测量与增测范围</text>
+<rect x="520" y="100" width="300" height="116" rx="18" fill="#e4f3ef" stroke="#8dbfb3" stroke-width="2"/>
+<circle cx="552" cy="138" r="12" fill="#398976"/>
+<path d="M546 138L551 143L559 133" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+<text x="576" y="146" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#24574b">执行事件与结果</text>
+<text x="547" y="187" font-family="Noto Sans CJK SC" font-size="19" fill="#4d766b">逐题回传 · 不负责算法选优</text>
+<rect x="1040" y="100" width="250" height="116" rx="18" fill="#f0f3f7" stroke="#a6b4c5" stroke-width="2"/>
+<rect x="1067" y="128" width="29" height="24" rx="3" fill="none" stroke="#647b93" stroke-width="2"/>
+<path d="M1073 146V139M1081 146V133M1089 146V137" fill="none" stroke="#647b93" stroke-width="3"/>
+<text x="1110" y="146" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#354a60">Dashboard</text>
+<text x="1065" y="187" font-family="Noto Sans CJK SC" font-size="19" fill="#607286">容量、队列与执行事实</text>
+<path d="M520 157H363" fill="none" stroke="#398976" stroke-width="3"/><polygon points="350,157 364,150 364,164" fill="#398976"/>
+<text x="399" y="140" font-family="Noto Sans CJK SC" font-size="17" fill="#398976">反馈</text>
+<path d="M820 157H1027" fill="none" stroke="#647b93" stroke-width="3"/><polygon points="1040,157 1026,150 1026,164" fill="#647b93"/>
+<text x="898" y="140" font-family="Noto Sans CJK SC" font-size="17" fill="#647b93">只读投影</text>
+<path d="M210 216V325" fill="none" stroke="#70569b" stroke-width="3"/><polygon points="210,336 203,322 217,322" fill="#70569b"/>
+<text x="225" y="245" font-family="Noto Sans CJK SC" font-size="17" fill="#70569b">已决定的任务</text>
+<rect x="70" y="338" width="255" height="107" rx="17" fill="#ffffff" stroke="#8aafcf" stroke-width="2"/>
+<path d="M92 361H113M92 369H113M92 377H113" fill="none" stroke="#3f739e" stroke-width="3"/>
+<text x="126" y="379" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#244e73">不透明任务队列</text>
+<text x="94" y="420" font-family="Noto Sans CJK SC" font-size="19" fill="#58758d">可登记 1000 条描述符</text>
+<rect x="415" y="338" width="255" height="107" rx="17" fill="#ffffff" stroke="#8aafcf" stroke-width="2"/>
+<circle cx="442" cy="366" r="5" fill="#3f739e"/><circle cx="455" cy="366" r="5" fill="#3f739e"/><circle cx="442" cy="379" r="5" fill="#3f739e"/><circle cx="455" cy="379" r="5" fill="#3f739e"/>
+<text x="473" y="379" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#244e73">逻辑 active 窗口 A</text>
+<text x="435" y="420" font-family="Noto Sans CJK SC" font-size="17" fill="#58758d">CPU 快照 S 保留独立状态</text>
+<rect x="755" y="338" width="215" height="107" rx="17" fill="#ffffff" stroke="#8aafcf" stroke-width="2"/>
+<rect x="780" y="358" width="25" height="25" rx="3" fill="#eaf2fb" stroke="#3f739e" stroke-width="2"/>
+<path d="M785 353V358M793 353V358M801 353V358M785 383V388M793 383V388M801 383V388" stroke="#3f739e" stroke-width="2"/>
+<text x="818" y="379" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#244e73">GPU 短阶段</text>
+<text x="786" y="420" font-family="Noto Sans CJK SC" font-size="19" fill="#58758d">step 与画面读回</text>
+<rect x="1050" y="338" width="235" height="107" rx="17" fill="#fff2de" stroke="#d5b174" stroke-width="2"/>
+<path d="M1074 379C1065 370 1073 360 1082 363C1085 349 1104 352 1105 365C1118 364 1121 380 1107 382H1080" fill="none" stroke="#a77732" stroke-width="2"/>
+<text x="1128" y="379" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#795321">云端 API</text>
+<text x="1074" y="420" font-family="Noto Sans CJK SC" font-size="19" fill="#96703a">独立控制在途请求</text>
+<path d="M325 391H401M670 391H741M970 391H1036" fill="none" stroke="#3f739e" stroke-width="3"/>
+<polygon points="415,391 401,384 401,398" fill="#3f739e"/><polygon points="755,391 741,384 741,398" fill="#3f739e"/><polygon points="1050,391 1036,384 1036,398" fill="#3f739e"/>
+<path d="M1168 445V520H542V459" fill="none" stroke="#a77732" stroke-width="3"/>
+<polygon points="542,445 535,459 549,459" fill="#a77732"/>
+<text x="713" y="506" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#96703a">响应返回，继续同一任务</text>
+<text x="705" y="550" font-family="Noto Sans CJK SC" font-size="18" fill="#527393">等待 API 时让出 GPU 执行许可</text>
+<path d="M542 338V229" fill="none" stroke="#398976" stroke-width="3"/><polygon points="542,216 535,230 549,230" fill="#398976"/>
+<text x="558" y="245" font-family="Noto Sans CJK SC" font-size="17" fill="#398976">执行事实</text>
+<rect x="70" y="620" width="290" height="110" rx="18" fill="#e8edf3" stroke="#a6b4c5" stroke-width="2"/>
+<path d="M96 648H120V661H96ZM96 668H120V681H96Z" fill="none" stroke="#647b93" stroke-width="2"/>
+<circle cx="115" cy="654" r="2" fill="#647b93"/><circle cx="115" cy="674" r="2" fill="#647b93"/>
+<text x="139" y="663" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#354a60">md_ai_kit</text>
+<text x="96" y="706" font-family="Noto Sans CJK SC" font-size="19" fill="#607286">只申请、管理和释放物理 GPU</text>
+<path d="M360 676H450V459" fill="none" stroke="#647b93" stroke-width="3" stroke-dasharray="8 6"/><polygon points="450,445 443,459 457,459" fill="#647b93"/>
+<text x="478" y="662" font-family="Noto Sans CJK SC" font-size="20" fill="#354a60">物理 lane R：每卡 2 个；逻辑窗口 A 与 R 独立</text>
+<text x="478" y="702" font-family="Noto Sans CJK SC" font-size="18" fill="#607286">CPU 快照 S：按任务保存；模型等待期间归还物理 lane</text>
+<text x="478" y="744" font-family="Noto Sans CJK SC" font-size="17" fill="#92713e">planned：priority/weight、跨 worker 的 TPM/RPM 准入</text>
+</svg>

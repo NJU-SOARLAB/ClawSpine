@@ -1,0 +1,86 @@
+{
+  "schema": "navigation.final-closeout-snapshot.v1",
+  "at": "2026-09-20T18:29:10.277745+00:00",
+  "status": "SNAPSHOT_RECORDED",
+  "scope": "Bounded public snapshot before immutable deadline; not a new experiment, audit loop, measured scientific result or claim that the deadline has passed.",
+  "deadline": "2026-09-20T18:30:02.152112+00:00",
+  "scientific_report": "reports/final-report.json",
+  "scientific_outcome_unchanged": "inconclusive",
+  "sources": [
+    {
+      "source": "control/jobs.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/control__jobs.json",
+      "sha256": "6708a5c1310951d4b614f4eaad2a5ac2efe6ee798e1e78941b3207902a2f9f1d"
+    },
+    {
+      "source": "reports/watchdog.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/reports__watchdog.json",
+      "sha256": "954f6b458ed5985da15c945164cf8f9d0674fa43644880d5f22d2e113535d722"
+    },
+    {
+      "source": "run.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/run.json",
+      "sha256": "f52d395f3cd5f974cce8fcb74c97aa7661d07b0b4e92be9c722d5fc204dbc975"
+    },
+    {
+      "source": "reports/final-artifact.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/reports__final-artifact.json",
+      "sha256": "9679e096dae30c7b7523f006d1b628f0da9d645a493dd2319bbad6c1b49d5ddf"
+    },
+    {
+      "source": "control/final-artifact/freeze.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/control__final-artifact__freeze.json",
+      "sha256": "c97336f699be948f25ea75ed791d1c70b61f0a9c5f82a05a2c0b626c8ac3812c"
+    },
+    {
+      "source": "reports/final-report.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/reports__final-report.json",
+      "sha256": "1759ce5bab380ebd6768d027b32a93f538dfe4076cbd1eb87d36b6355444b97c"
+    },
+    {
+      "source": "control/reviews/review-20260920T163100Z-53c22a/result.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/control__reviews__review-20260920T163100Z-53c22a__result.json",
+      "sha256": "9c2eb5650340e023b0cd48b1dc5affd47449ad4e020fbe40dea34fddd1a038cb"
+    },
+    {
+      "source": "control/reviews/review-20260920T163100Z-53c22a/completion.json",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/control__reviews__review-20260920T163100Z-53c22a__completion.json",
+      "sha256": "238c0935e1ecaa9fc5cc918c8cbc43c828fd7fdb24b1543b16450a31be292e1e"
+    },
+    {
+      "source": "public_local_api/usage",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/usage.json",
+      "sha256": "ed7379cf8f2f47b33f5be9ac6f50482e81ebc4b9bd435aefe7bd59df16b867df"
+    },
+    {
+      "source": "public_local_api/expenses",
+      "snapshot_path": "control/final-artifact/report-20260920T163100Z/closing-sources/expenses.json",
+      "sha256": "2caf237d37dfd7ff6eb7671922fe804420ffb0c11c1e727b23c01f0ed04131b8"
+    }
+  ],
+  "issues": [],
+  "jobs_registered": 386,
+  "active_registered_job_ids": [],
+  "freeze_hash_unchanged": true,
+  "final_review_result_matches_completion": true,
+  "usage": {
+    "requests": 34702,
+    "requests_with_usage": 34493,
+    "coverage": 0.9939772923750793,
+    "known_total_tokens": 3058936958,
+    "cost_known_cny": null
+  },
+  "usage_snapshot_id": "snapshot-8e55abb61e1410f38899",
+  "usage_generated_at": "2026-09-20T18:28:54.382Z",
+  "reference_expense": {
+    "status": "partial_estimate",
+    "selected_subtotal_cny": 1313.0542631439566,
+    "as_of": "2026-09-18T18:58:23.706Z"
+  },
+  "actual_gpu_hours": null,
+  "actual_cash": null,
+  "new_model_native_embedding_calls": 0,
+  "holdout_content_read": false,
+  "new_review_requested": false,
+  "deadline_owner": "existing deterministic supervisor/watchdog"
+}

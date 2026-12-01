@@ -1,0 +1,40 @@
+.usage-pane .usage-intro{line-height:1.85;background:#eaf4f0;color:#466e60}
+.usage-pane .usage-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:22px}
+.usage-pane .usage-summary article{padding:18px;border:1px solid #e2e8ed;border-radius:8px;background:#fff;min-width:0}
+.usage-pane .usage-summary h3{font-size:11px;color:#708591}
+.usage-pane .usage-summary strong{display:block;font-size:22px;color:#395e6c;overflow-wrap:anywhere}
+.usage-pane .usage-summary small{display:block;font-size:10px;color:#8296a3;line-height:1.8;margin-top:7px}
+.usage-pane .usage-summary p{font-size:10px;color:#8296a3;line-height:1.8;margin-bottom:0}
+.usage-pane .section-head{flex-wrap:wrap}
+.usage-pane .usage-matrix{min-width:1140px}
+.usage-pane .usage-matrix.cost-view{min-width:900px}
+.usage-pane .usage-matrix td{white-space:nowrap;vertical-align:top}
+.usage-pane .usage-matrix td:first-child{min-width:210px;max-width:320px;white-space:normal;overflow-wrap:anywhere}
+.usage-pane .usage-provider-id{font-family:monospace}
+.usage-pane .usage-row-detail{white-space:normal;min-width:0;padding:8px 3px}
+.usage-pane .usage-metadata{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.usage-pane .usage-metadata span{font-size:10px;color:#8a9eaa}
+.usage-pane .usage-metadata strong{font-size:11px;line-height:1.8;overflow-wrap:anywhere;white-space:normal}
+.usage-pane .usage-field-coverage{display:flex;flex-wrap:wrap;gap:10px;color:#718996;font-size:10px;margin:16px 0}
+.usage-pane .usage-scenarios h4{font-size:12px;margin:20px 0 9px}
+.usage-pane .usage-scenarios table{min-width:580px}
+.usage-pane .usage-scenarios td,.usage-pane .usage-scenarios th{padding:10px}
+.usage-pane .usage-rollups>summary{cursor:pointer;font-size:13px;color:#446d78}
+.usage-pane .usage-rollups h4{font-size:12px;margin:22px 0 10px}
+.usage-pane .usage-sources li{font-size:11px;line-height:1.9;color:#748e9d;margin:7px 0}
+.usage-pane .usage-sources a{color:#388570;text-decoration:underline}
+.usage-pane .usage-sources code{overflow-wrap:anywhere}
+.usage-pane .usage-source-check{font-size:10px;margin-left:8px;color:#8ca0a9}
+.usage-pane .usage-version{overflow-wrap:anywhere}
+.usage-pane .usage-account-state{font-size:11px;line-height:1.9;color:#728b97}
+.usage-pane .filters{flex-wrap:wrap}
+.usage-pane .links{margin:16px 0}
+.usage-pane .usage-empty-catalog{font-size:11px;color:#7f96a0}
+@media(max-width:1100px){.usage-pane .usage-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){.usage-pane .usage-summary{gap:10px}
+.usage-pane .usage-summary article{padding:14px}
+.usage-pane .usage-summary strong{font-size:18px}
+.usage-pane .usage-metadata{grid-template-columns:1fr}
+.usage-pane .usage-scenarios table{min-width:500px}
+}

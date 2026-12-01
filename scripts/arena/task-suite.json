@@ -1,0 +1,77 @@
+{
+  "schema": "clawspine.arena-task-suite.v1",
+  "suiteId": "g1-galileo-mobile-manipulation-20260911-v1",
+  "scope": "Ten scene-conditioned trials of one pretrained mobile box-transfer task family; not ten distinct manipulation skills.",
+  "environment": "galileo_g1_locomanip_pick_and_place",
+  "measurementProfile": "box-and-bin-support-sleep-disabled",
+  "requiredSuccesses": 7,
+  "plannedTrials": 10,
+  "retryPolicy": "One scored admission per case; preserve every failed attempt. Development rehearsals are separate and never substitute scored trials.",
+  "variationConvention": "World-axis offsets after the official seeded reset, applied only before admission. No reset, pose override, attachment, or gravity override during an admitted episode.",
+  "acceptance": {
+    "actualNativeDshUserMessage": true,
+    "actualMissionAndManipulationLlmRequests": true,
+    "actualCoreAdmission": true,
+    "actualVlaQueries": true,
+    "graspVerified": true,
+    "transportVerified": true,
+    "placementVerified": true,
+    "releaseVerified": true,
+    "stopped": true,
+    "resourcesReleased": true,
+    "sameEpisodeAndInvocationIdentities": true,
+    "videoViews": ["dsh", "first-person", "third-person"]
+  },
+  "tasks": [
+    {
+      "taskId": "arena-task-01", "seed": 42, "scenario": "baseline",
+      "offsets": {},
+      "instruction": "请先查看当前场景，把货架上的棕色箱子搬到旁边桌子的蓝色筐里，放稳后松手并停止。只执行这一次搬运，按真实执行结果告诉我是否完成。"
+    },
+    {
+      "taskId": "arena-task-02", "seed": 43, "scenario": "source-x-minus-2cm",
+      "offsets": {"objectPositionM": [-0.02, 0, 0]},
+      "instruction": "箱子的位置有些变化。观察现在的棕色箱子和蓝色筐，把箱子从货架搬进蓝筐，放下、松手并停住；不要沿用上次的位置。"
+    },
+    {
+      "taskId": "arena-task-03", "seed": 44, "scenario": "source-x-plus-2cm",
+      "offsets": {"objectPositionM": [0.02, 0, 0]},
+      "instruction": "Look at the current scene, pick up the brown box from the shelf, carry it to the blue bin on the adjacent table, release it inside the bin, and stop. Perform one transfer only and report the measured outcome."
+    },
+    {
+      "taskId": "arena-task-04", "seed": 45, "scenario": "source-y-minus-2cm",
+      "offsets": {"objectPositionM": [0, -0.02, 0]},
+      "instruction": "请帮我收好货架上的棕色箱子：先确认它的实际位置，再把它搬到桌上蓝色收纳筐中。完成后双手离开箱子，机器人停住。"
+    },
+    {
+      "taskId": "arena-task-05", "seed": 46, "scenario": "source-y-plus-2cm",
+      "offsets": {"objectPositionM": [0, 0.02, 0]},
+      "instruction": "根据当前相机和物体状态，把棕色箱子搬离货架并放进蓝色筐。只做一次完整搬运，确认松手和停止后再汇报。"
+    },
+    {
+      "taskId": "arena-task-06", "seed": 47, "scenario": "source-yaw-minus-5deg",
+      "offsets": {"objectYawDegrees": -5},
+      "instruction": "The brown box is slightly rotated. Inspect it as it is now, transfer it from the shelf into the blue bin, let go, and remain stopped. Do not claim completion unless the physical execution confirms it."
+    },
+    {
+      "taskId": "arena-task-07", "seed": 48, "scenario": "source-yaw-plus-5deg",
+      "offsets": {"objectYawDegrees": 5},
+      "instruction": "先看看棕色箱子现在的朝向，把它从货架搬进蓝色收纳筐，不要把放在筐边当作完成。放稳、松手后停住。"
+    },
+    {
+      "taskId": "arena-task-08", "seed": 49, "scenario": "destination-y-minus-3cm",
+      "offsets": {"destinationPositionM": [0, -0.03, 0]},
+      "instruction": "蓝色筐的位置稍有变化。重新查看当前场景，将货架上的棕色箱子搬到蓝筐的实际位置并放入其中，然后松手停止。"
+    },
+    {
+      "taskId": "arena-task-09", "seed": 50, "scenario": "destination-y-plus-3cm",
+      "offsets": {"destinationPositionM": [0, 0.03, 0]},
+      "instruction": "Please use the blue bin's current location, not a remembered position. Move the brown box from the shelf into that bin, release it, and stop after this single transfer."
+    },
+    {
+      "taskId": "arena-task-10", "seed": 51, "scenario": "robot-initial-yaw-plus-3deg",
+      "offsets": {"robotYawDegrees": 3},
+      "instruction": "从机器人当前站位和朝向开始，观察货架上的棕色箱子与桌上的蓝筐，完成一次把箱子搬入蓝筐的任务。放稳松手并停止后，如实报告结果。"
+    }
+  ]
+}

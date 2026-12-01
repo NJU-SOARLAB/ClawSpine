@@ -1,0 +1,6 @@
+piper_sdk==0.6.2
+python-can==4.6.1
+python-can-candle==1.2.4 ; sys_platform == 'darwin'
+
+numpy>=1.26
+Pillow>=10

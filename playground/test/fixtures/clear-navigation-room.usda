@@ -1,0 +1,180 @@
+#usda 1.0
+(
+    defaultPrim = "ClearNavigationRoom"
+    metersPerUnit = 1
+    upAxis = "Z"
+    doc = "Temporary static navigation test room. Ground top is z=0; no obstacles inside the 10.8m x 10.8m inner room. Uses the importing simulation's existing physics scene."
+)
+
+def Xform "ClearNavigationRoom"
+{
+    # Self-contained neutral lighting; no external textures or asset paths.
+    def DomeLight "RoomLight"
+    {
+        float inputs:intensity = 750
+        color3f inputs:color = (1, 1, 1)
+    }
+    def Scope "Looks"
+    {
+        def Material "Floor"
+        {
+            token outputs:surface.connect = </ClearNavigationRoom/Looks/Floor/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.51, 0.54)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+        def Material "Wall"
+        {
+            token outputs:surface.connect = </ClearNavigationRoom/Looks/Wall/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.79, 0.82, 0.86)
+                float inputs:roughness = 0.85
+                token outputs:surface
+            }
+        }
+        def Material "Blue"
+        {
+            token outputs:surface.connect = </ClearNavigationRoom/Looks/Blue/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.08, 0.28, 0.65)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+        def Material "Orange"
+        {
+            token outputs:surface.connect = </ClearNavigationRoom/Looks/Orange/Surface.outputs:surface>
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.88, 0.31, 0.08)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+        def Material "Contact" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+        )
+        {
+            float physics:staticFriction = 0.9
+            float physics:dynamicFriction = 0.8
+            float physics:restitution = 0
+            token physxMaterial:frictionCombineMode = "average"
+            token physxMaterial:restitutionCombineMode = "min"
+        }
+    }
+
+    # Cube size is 2; scale denotes its half-extents. Floor is 12m x 12m
+    # x 0.2m with its top exactly at z=0. Static collisions need no RigidBodyAPI.
+    def Cube "Ground" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (0, 0, -0.1)
+        double3 xformOp:scale = (6, 6, 0.1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        bool physics:collisionEnabled = true
+        float physxCollision:contactOffset = 0.02
+        float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.48, 0.51, 0.54)]
+        rel material:binding = </ClearNavigationRoom/Looks/Floor>
+        rel material:binding:physics = </ClearNavigationRoom/Looks/Contact>
+    }
+
+    # Walls are 0.2m thick and 2.5m high. Inner faces are x/y=+/-5.4m:
+    # the origin has an obstacle-free radius of 5.4m in every direction.
+    def Cube "WallPositiveX" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (5.5, 0, 1.25)
+        double3 xformOp:scale = (0.1, 5.6, 1.25)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        bool physics:collisionEnabled = true
+        float physxCollision:contactOffset = 0.02
+        float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.79, 0.82, 0.86)]
+        rel material:binding = </ClearNavigationRoom/Looks/Wall>
+        rel material:binding:physics = </ClearNavigationRoom/Looks/Contact>
+    }
+    def Cube "WallNegativeX" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (-5.5, 0, 1.25)
+        double3 xformOp:scale = (0.1, 5.6, 1.25)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        bool physics:collisionEnabled = true
+        float physxCollision:contactOffset = 0.02
+        float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.79, 0.82, 0.86)]
+        rel material:binding = </ClearNavigationRoom/Looks/Wall>
+        rel material:binding:physics = </ClearNavigationRoom/Looks/Contact>
+    }
+    def Cube "WallPositiveY" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (0, 5.5, 1.25)
+        double3 xformOp:scale = (5.6, 0.1, 1.25)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        bool physics:collisionEnabled = true
+        float physxCollision:contactOffset = 0.02
+        float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.08, 0.28, 0.65)]
+        rel material:binding = </ClearNavigationRoom/Looks/Blue>
+        rel material:binding:physics = </ClearNavigationRoom/Looks/Contact>
+    }
+    def Cube "WallNegativeY" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (0, -5.5, 1.25)
+        double3 xformOp:scale = (5.6, 0.1, 1.25)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        bool physics:collisionEnabled = true
+        float physxCollision:contactOffset = 0.02
+        float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.79, 0.82, 0.86)]
+        rel material:binding = </ClearNavigationRoom/Looks/Wall>
+        rel material:binding:physics = </ClearNavigationRoom/Looks/Contact>
+    }
+
+    # Flush distant color panels are visual landmarks, not freestanding
+    # obstacles. Their nearest face is x=5.37m; nothing is added near spawn.
+    def Cube "FarBluePanel" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (5.385, 2, 1.25)
+        double3 xformOp:scale = (0.015, 0.65, 0.55)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.08, 0.28, 0.65)]
+        rel material:binding = </ClearNavigationRoom/Looks/Blue>
+    }
+    def Cube "FarOrangePanel" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 2
+        double3 xformOp:translate = (5.385, -2, 1.25)
+        double3 xformOp:scale = (0.015, 0.65, 0.55)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.88, 0.31, 0.08)]
+        rel material:binding = </ClearNavigationRoom/Looks/Orange>
+    }
+}

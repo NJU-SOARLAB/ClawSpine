@@ -1,0 +1,114 @@
+{
+  "agent_access": {
+    "direct_filesystem": false,
+    "direct_memory": false,
+    "direct_package": false,
+    "direct_source": false,
+    "invoke_declared_tools": true
+  },
+  "answering_tools": [
+    {
+      "name": "search_objects",
+      "description": "Find object instances using a decomposed natural-language query. Supply target as the sought object with its own appearance attributes, excluding landmark objects and relational clauses; query retains the full referring description. For a simple category search, use the same text in both fields. Returns metric positions, first/last observation times, up to twelve crops and four linked scene views for verification. Target appearance drives retrieval while the full description contributes softly; this avoids retrieving a landmark in place of the target. offset retrieves more candidates.",
+      "entrypoint": "tools/atlas.py:search_objects",
+      "input_schema": "schemas/objects.json",
+      "output_schema": "schemas/output.json",
+      "runtime_models": [
+        {
+          "role": "embedder",
+          "resource": "tongyi-embedding-vision-flash-2026-03-06",
+          "operation": "embed_text",
+          "input_field": "query"
+        },
+        {
+          "role": "farm_vl_embedder",
+          "resource": "tongyi-embedding-vision-flash-2026-03-06",
+          "operation": "embed_text",
+          "input_field": "target",
+          "execution": "tool"
+        },
+        {
+          "role": "farm_parser",
+          "resource": "instance_language",
+          "operation": "generate_text",
+          "input_field": "query",
+          "execution": "tool"
+        }
+      ]
+    },
+    {
+      "name": "search_views",
+      "description": "Find scene images by arbitrary language including activities, attributes, rooms, landmarks, or relations. Useful for open-ended visual questions and when object detection misses. Returns images with timestamps, camera positions, and detected-object boxes and positions. Camera coordinates locate the observer. Query describes the visual evidence sought.",
+      "entrypoint": "tools/atlas.py:search_views",
+      "input_schema": "schemas/views.json",
+      "output_schema": "schemas/output.json",
+      "runtime_models": [
+        {
+          "role": "embedder",
+          "resource": "tongyi-embedding-vision-flash-2026-03-06",
+          "operation": "embed_text",
+          "input_field": "query"
+        }
+      ]
+    },
+    {
+      "name": "inspect_evidence",
+      "description": "Inspect returned entity IDs or frame IDs. Shows full scene context with object boxes and grounded 3D positions, temporal intervals, and geometric neighbors. Use to verify relational references, ambiguous object candidates, or visual details. All IDs must come from previous results.",
+      "entrypoint": "tools/atlas.py:inspect_evidence",
+      "input_schema": "schemas/inspect.json",
+      "output_schema": "schemas/output.json"
+    },
+    {
+      "name": "search_timeline",
+      "description": "Retrieve temporal evidence for when, how long ago, or how long questions. Returns explicit chronological intervals, elapsed times, sampling uncertainty and representative images. Use object_visibility for a specific object in view; place_or_event for room/area dwell, entry, exit, or events. For duration between distinct events, retrieve each event separately and compare its boundary times. This is preferable to inferring duration from a spatial search result or a scene timestamp.",
+      "entrypoint": "tools/atlas.py:search_timeline",
+      "input_schema": "schemas/timeline.json",
+      "output_schema": "schemas/output.json",
+      "runtime_models": [
+        {
+          "role": "embedder",
+          "resource": "tongyi-embedding-vision-flash-2026-03-06",
+          "operation": "embed_text",
+          "input_field": "query"
+        },
+        {
+          "role": "farm_vl_embedder",
+          "resource": "tongyi-embedding-vision-flash-2026-03-06",
+          "operation": "embed_text",
+          "input_field": "target"
+        }
+      ]
+    }
+  ],
+  "fixed_api": {
+    "track1_object_location": {
+      "entrypoint": null,
+      "reason": "No deterministic fixed API is exported; tool_llm uses the representation-neutral answering tools below.",
+      "status": "invalid"
+    },
+    "track2_scanrefer": {
+      "entrypoint": null,
+      "reason": "No deterministic fixed API is exported; tool_llm uses the representation-neutral answering tools below.",
+      "status": "invalid"
+    },
+    "track3_openeqa": {
+      "entrypoint": null,
+      "reason": "No deterministic fixed API is exported; tool_llm uses the representation-neutral answering tools below.",
+      "status": "invalid"
+    },
+    "track4_temporal": {
+      "entrypoint": null,
+      "reason": "No deterministic fixed API is exported; tool_llm uses the representation-neutral answering tools below.",
+      "status": "invalid"
+    },
+    "track5-navqa": {
+      "entrypoint": null,
+      "reason": "No deterministic fixed API is exported; tool_llm uses the representation-neutral answering tools below.",
+      "status": "invalid"
+    }
+  },
+  "schema_version": "0.2",
+  "answering_system_prompt": {
+    "path": "prompts/reasoner.md"
+  }
+}

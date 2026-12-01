@@ -1,0 +1,23 @@
+{
+  "protocol_version": "2.0",
+  "type": "event",
+  "message_id": "msg_event_001",
+  "timestamp_ms": 1786766400400,
+  "session_id": "session_001",
+  "payload": {
+    "event_id": "evt_001",
+    "run_id": "run_001",
+    "source": {
+      "kind": "robot",
+      "id": "robot-g1-01",
+      "component": "navigation"
+    },
+    "timestamp_ms": 1786766400399,
+    "name": "navigation.completed",
+    "severity": "info",
+    "data": {
+      "task_id": "req_001",
+      "summary": "destination reached"
+    }
+  }
+}

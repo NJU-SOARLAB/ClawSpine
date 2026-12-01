@@ -1,0 +1,838 @@
+{
+  "schema": "navigation.final-report.v1",
+  "at": "2026-09-20T16:34:53.503727+00:00",
+  "review_id": "review-20260920T163100Z-53c22a",
+  "report_status": "FINAL_WINDOW_REPORT_COMPLETE",
+  "experiment_outcome": "inconclusive",
+  "scientific_goal_achieved": false,
+  "deadline_reached_at_report": false,
+  "evidence_cutoff": "2026-09-20T16:31:53.028Z",
+  "deadline": "2026-09-20T18:30:02.152112+00:00",
+  "run_id": "navigation-20260917T183002Z",
+  "report_scope": "Final scientific/factual report as of source cutoff. Existing deterministic deadline guard remains responsible for run termination; no claim that18:30has elapsed.",
+  "final_artifact": {
+    "status": "FROZEN",
+    "frozen_at": "2026-09-20T14:23:43.952329+00:00",
+    "receipt": {
+      "path": "control/final-artifact/freeze.json",
+      "sha256": "c97336f699be948f25ea75ed791d1c70b61f0a9c5f82a05a2c0b626c8ac3812c"
+    },
+    "dedicated_report": "reports/final-artifact.json",
+    "verified_files_previous_freeze": 18,
+    "large_packages_rehashed_this_review": false,
+    "retention": "Retain deployed control and experimental candidate separately; no new selection or default promotion.",
+    "promotion": false
+  },
+  "benchmark": {
+    "checkpoint_id": "benchmark-g007-43abfbf5fd2e",
+    "decision": "inconclusive",
+    "counts": {
+      "unrun": 111,
+      "invalid": 8,
+      "valid": 1,
+      "unavailable": 32
+    },
+    "planned": 152,
+    "scheduled_r2r": 32,
+    "scheduled_finished": 9,
+    "scheduled_unfinished": 23,
+    "deferred": 88,
+    "native_http200_requests": 572,
+    "by_model_requests": {
+      "qwen3.8-flash": 323,
+      "deepseek-v4.1-flash": 249
+    },
+    "only_valid_result": "Qwen control timeout; success0/SPL0",
+    "full_comparable": false,
+    "gain_established": false,
+    "original_B0_denominator": 228,
+    "original_G1_denominator": 48,
+    "all_checkpoint_dispositions": [
+      {
+        "checkpoint_id": "benchmark-g001-510613dc93fb",
+        "status": "incomplete",
+        "reserved_gpu_hours": 0,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g001-510613dc93fb/decision.json",
+          "sha256": "f8d42b920798c8670f19626cbed14acd6779d5901cc0115e1069324f5774c3ec"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g002-a565a966a81c",
+        "status": "incomplete",
+        "reserved_gpu_hours": 40,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/decision.json",
+          "sha256": "97c92b2dfc5f19721e7c0a119d83e436478bb09e488a6cdb1ba174384644b9db"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g003-e9693c2c41fa",
+        "status": "incomplete",
+        "reserved_gpu_hours": 40,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g003-e9693c2c41fa/decision.json",
+          "sha256": "8a19ff00215e17b022b58abfc2494833ab6d5219ffb646f52dd6aec1f6358220"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g004-6e6b44216dea",
+        "status": "incomplete",
+        "reserved_gpu_hours": 40,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g004-6e6b44216dea/decision.json",
+          "sha256": "ed2f819746b4ee0a0db984ce5ffc8510c4dd124c874f97cdb0eb37390b5248b1"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g005-b48b83d7d170",
+        "status": "incomplete",
+        "reserved_gpu_hours": 40,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g005-b48b83d7d170/decision.json",
+          "sha256": "094083b3ea871553996720db2d428a7b16ead754bf4ba0fc536c2322a5518747"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g006-926a05e388fc",
+        "status": "incomplete",
+        "reserved_gpu_hours": 16,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g006-926a05e388fc/decision.json",
+          "sha256": "b7b86d4298e40126f9348da385ed9b776194233b2b98551540cd2c1c6888ec24"
+        }
+      },
+      {
+        "checkpoint_id": "benchmark-g007-43abfbf5fd2e",
+        "status": "incomplete",
+        "reserved_gpu_hours": 16,
+        "decision": {
+          "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/decision.json",
+          "sha256": "0f387c9b942c0455616fd0d1cac3889861056a07e730c359dbff20ee4c55b414"
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "actual_services_ready": 54280,
+    "prepared_runtime_full_setup": 54250,
+    "exact_pre_actor_postverify_pass": 54347,
+    "post_actor_integrity_recovered": false,
+    "post_actor_cause": "UNKNOWN; exact exit/timing/exception discarded in original8failed records",
+    "new_audit_findings": [
+      {
+        "id": "lost_failure_detail",
+        "status": "established",
+        "evidence": "All8 invalid logs zero bytes; sole valid has18-byte verified:true. Frozen handler catches without recording exception/exit/timing. No exact cause can be recovered from these artifacts."
+      },
+      {
+        "id": "actor_signal_inheritance",
+        "status": "direct_explanation_contradicted",
+        "evidence": "Postverify constructs new AbortSignal.timeout(10000), not hard.signal/startup signal. Independent total hardKill remains a distinct control but these9 all saved finished receipts."
+      },
+      {
+        "id": "universally_bad_template",
+        "status": "not_supported",
+        "evidence": "Lane3 uses one sealed cache for sequential valid Qwen then invalid DeepSeek; same prepared source and initial seal. No per-trial before/after seal inventory retained; cannot rule out subsequent metadata change."
+      },
+      {
+        "id": "eight_lane_contention_sufficient",
+        "status": "not_established",
+        "evidence": "Failures also include short102s/219s trial lifetimes and the late lane3 failure after all other recorded trial intervals ended. Local/global NAS and CPU contention telemetry absent. Receipt duration is not verifier duration."
+      },
+      {
+        "id": "post_actor_state_mutation",
+        "status": "plausible_unmeasured",
+        "evidence": "Prepared guard checks file set/inode/ctime/mode/UID/GID and seal/environment identity, but before/after identities and exception missing. A hash/schema failure cannot be inferred from generic integrity_failure."
+      },
+      {
+        "id": "fresh_baseline",
+        "status": "established_scoped",
+        "evidence": "54347 same deployed verifier/setup/prepared/baseline sources; plain10s PASS3.875s before any actor/service activity. Different job/cache and no concurrent native lanes; not post-actor qualification."
+      }
+    ],
+    "prospective_logger": "Nine CPU tests passed including early spawn failure, timeout, preaborted signal, private bounded output and descendant termination. Added monotonic elapsed and timeout limit. Not deployed/worker-qualified."
+  },
+  "research_retention": [
+    {
+      "cycle_id": "systematic-self-evolution-20260920",
+      "recorded_outcome": "improved",
+      "measured_change": "Improved the executable decision-to-preparation and result-to-retention workflow: mismatched decision/source bindings, false acceptance, changed task/evaluation rules, conflicting deployment settings, unrelated retention subjects and contradictory preparation modes are rejected. Replay preserved three qualified no-benefit comparisons and one invalid comparison. New navigation comparison: 2/2 executed rows qualified; reference and challenger both success 0, SPL 0. Thus navigation outcome is no_gain, with no default promotion. Two additional predeclared Qwen rows remain UNRUN because their full…",
+      "actual_scope": "Extended prepare_future_pair.py with explicit prospective source-pair preparation, decision and artifact verification, deterministic fresh-task selection, and retention consumption. Kept the accepted-default path intact. Replayed four retained comparisons, then executed one matched DeepSeek comparison using A60 core versus cumulative A69 feedback with identical A65-derived prompts and A70 passive capture. Consumed the resulting no-benefit disposition through the actual preparation entry point and verified that routine inheritance was blocked before namespace creation.",
+      "sources": {
+        "decision_path": {
+          "path": "control/reviews/review-20260919T165456Z-0f8cae/accepted-research-decision.json",
+          "sha256": "8c06cd4222cb0ba5d40733fa0d5dae164456f076fb2484c1e1c27300b670d631"
+        },
+        "implementation_receipt": {
+          "path": "control/reviews/review-20260919T171522Z-6bc104/implementation-receipt.json",
+          "sha256": "2c67a3a4c344a05e9df1f75d7287efda7714d564c46e2629de5962c218930ba1"
+        }
+      },
+      "default_promotion_from_this_report": false
+    },
+    {
+      "cycle_id": "spatial-rsi-transfer-20260920",
+      "recorded_outcome": "improved",
+      "measured_change": "Engineering: retained RGB replay recovered 58/58 observations versus 43/58 for pose-gated retention, including all 15 lost-pose observations versus zero. Guided-recall utility: candidate 4/4 versus reference 2/4; lost-pose questions 2/2 versus 0/2; tracked controls 2/2 in both arms. Candidate used 4 model calls and 5 tool calls versus 5 and 7, with 82,651 versus 103,445 provider-reported total tokens. These are results from one matched DeepSeek pair, not a general efficiency or navigation claim. User context and current image were identical; native system text differed only by the per-instanc…",
+      "actual_scope": "The hash-bound socket repair was deployed and exercised in a distinct registered attempt, with frozen questions, recorded context, evaluator and model settings preserved. Both native instances completed and all eight question outcomes were scored. The engineering recovery and scoped guided-recall improvement passed; broader navigation and cross-model utility remain unestablished.",
+      "sources": {
+        "decision_path": {
+          "path": "control/reviews/review-20260919T180229Z-421252/accepted-research-decision.json",
+          "sha256": "172ca9f693cca41d5762a3675c4aac3913d405d52a923798894c07af1c53fac5"
+        },
+        "implementation_receipt": {
+          "path": "control/reviews/review-20260919T193948Z-3a2db0/implementation-receipt.json",
+          "sha256": "fecd317fc1df4c249164d2b274492e1af5fcc5344c69e39bae14c4d3bef8ebe3"
+        }
+      },
+      "default_promotion_from_this_report": false
+    },
+    {
+      "cycle_id": "research-9064b7edf878746c",
+      "recorded_outcome": "inconclusive_validation_unmeasured",
+      "scientific_decision": {
+        "scientific_outcome": "inconclusive",
+        "disposition": "STOP_CURRENT_CYCLE_VALIDATION_UNMEASURED",
+        "candidate_status": "EXPERIMENTAL_UNVALIDATED_DORMANT",
+        "task_utility": "UNMEASURED",
+        "operational_state_to_preserve": "needs_attention",
+        "registration_status": "BLOCKED_MISSING_APPLICABLE_INTERFACE",
+        "automatic_follow_on": false,
+        "new_scientific_specification": null,
+        "new_paid_execution_authorized": false,
+        "rationale": "The original stop rule explicitly allows an inconclusive outcome. Both current validation attempts failed without a qualified ranking/answer comparison. Existing execution allowances are exhausted, and this task grants no third attempt. Continuing audits or bootstrap repair cannot be counted as task gain. Stop this bounded validation without scientifically rejecting an untested retrieval hypothesis or closing scheduler state to trigger a new cycle."
+      },
+      "retention": {
+        "cycle_id": "research-9064b7edf878746c",
+        "disposition": "EXPERIMENTAL_UNVALIDATED_DORMANT",
+        "scientific_outcome": "inconclusive",
+        "default_promotion": false,
+        "routine_parent": false,
+        "cross_model_promotion": false,
+        "execution_authorized": false,
+        "retained_cpu_artifacts": [
+          {
+            "path": "control/habitat/content-search-9064b7/source/content_index.py",
+            "sha256": "a84b1d33ba3d4a0658260d1a7d4bbad675aaeb9dca65f38f2a310d8ef073c666"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/source/embedding_budget.py",
+            "sha256": "e720d3f6226f23be48354c93da10f37d0e3dc09ae240d418da4746e491ad5c69"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/test_content_index.py",
+            "sha256": "8a9d8db62b26aa0bc8190999272ab08635553d252a831092603795b8a0313a29"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/test_bootstrap_composition.py",
+            "sha256": "9cce563739f9b5c97b6afd80a5bdbff03cccd6086cf4ce249f88c0cb4b91d176"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/source-versions.json",
+            "sha256": "55a7ae0f4b94343c84900dce6d37e1b359aebf73256e2f3c26a6aab3795100ee"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/repair-v2/worker.py",
+            "sha256": "b02d607c7bbf91dd85acb40ec682f13deadf7c1a49f15d6e008cc16d33072c17"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/repair-v2/repair-binding.json",
+            "sha256": "15179ebf10a5c5934e023a6e99df6d4e3d370ee05157e99a30dc531dbe27700c"
+          },
+          {
+            "path": "control/habitat/content-search-9064b7/retained-replay-software-validation.json",
+            "sha256": "09cf4c1600c6580d8a7710772e8fcea031d7ad45fcf93e14c1fc2f1bd68eec21"
+          }
+        ],
+        "unchanged_authorities": [
+          {
+            "path": "control/habitat/content-search-9064b7/retention.json",
+            "sha256": "94b71bf17b704a06231bd73746483eea3b5ac8a9bf77b94d19a491339e57ee58"
+          },
+          {
+            "path": "control/habitat/spatial-rsi-transfer-20260920-recovery-r2/retention.json",
+            "sha256": "5ac7e3f52cd452efe7dffcb56f8b6529345f76598d1f9e5d110a16386b0cbdc2"
+          },
+          {
+            "path": "control/habitat/systematic-self-evolution-20260920/retention.json",
+            "sha256": "4fd9a46964989c62f1dcaa8eb676ebc6573355b3c3ec7f2d42856d80ce305bbe"
+          }
+        ],
+        "negative_knowledge": [
+          "Declared dependency overlay must be part of executable composition; CPU import repair is not worker acceptance.",
+          "Displayed YAML wrapping did not establish the53921 failure cause; corrected cause remains UNKNOWN.",
+          "Absent worker artifacts establish no recorded semantic outcomes, not proof of zero actual provider calls.",
+          "Earlier guided recall and prior navigation no_gain remain separate component/task scopes."
+        ],
+        "binding": {
+          "path": "control/reviews/review-20260920T043153Z-477713/science/scientific-disposition.json",
+          "sha256": "4a92d2b31d002adf8cda07720a653d079c4b3649c9816da71f8605f5a31c2f4a"
+        },
+        "application": "Append-only disposition; historical retention authorities remain unchanged; promotion flags remain false."
+      },
+      "sources": {
+        "authorization": {
+          "path": "control/reviews/review-20260920T050251Z-b9bf05/oversight-task.json",
+          "sha256": "01ffc6a20a5e9cef1c3f278760e91ab0bb7e04b796aeedd18c8e498cd6b51023"
+        },
+        "execution": {
+          "path": "control/reviews/review-20260920T050251Z-b9bf05/execution.json",
+          "sha256": "0bcb1cab54c1a4f2d1decc0b45537f7cf50bfbce4790afd96d2cd69ded4bbda1"
+        },
+        "science_task": {
+          "path": "control/reviews/review-20260920T043153Z-477713/oversight-task.json",
+          "sha256": "1a08fc2d6a05107438faf0fc6b2e6b8a3f3a6ac02f1152748e1dcc1b2df6dc02"
+        },
+        "completion": {
+          "path": "control/reviews/review-20260920T043153Z-477713/completion.json",
+          "sha256": "39783d144d0386d5c94a929c8af018533366e776409ad1ca66db6c340b2902ba"
+        },
+        "result": {
+          "path": "control/reviews/review-20260920T043153Z-477713/result.json",
+          "sha256": "645271918569fd4e7ed1f860a3241aa643f52c69e879b6ddd58f569cf7ba1ced"
+        },
+        "disposition": {
+          "path": "control/reviews/review-20260920T043153Z-477713/science/scientific-disposition.json",
+          "sha256": "4a92d2b31d002adf8cda07720a653d079c4b3649c9816da71f8605f5a31c2f4a"
+        },
+        "retention": {
+          "path": "control/reviews/review-20260920T043153Z-477713/science/retention-decision.json",
+          "sha256": "6b63a123a9b47ed15438f4cdb6cf826b0adf1b79d8c5d08ec4860937a81b2d36"
+        },
+        "handoff": {
+          "path": "control/reviews/review-20260920T043153Z-477713/science/engineering-handoff.json",
+          "sha256": "d01fca1260cc06ef5ce44a2006166dc500bc93d9b11a8031d1694667f28a76bb"
+        },
+        "decision": {
+          "path": "control/reviews/review-20260920T023344Z-826a6e/repair/accepted-research-decision.json",
+          "sha256": "be4947b9b5e2887fa390127fc4b5d55a159e6ac0fa43b05c56142e4092e320b0"
+        },
+        "engineering_correction": {
+          "path": "control/reviews/review-20260920T040259Z-d937fd/repair/accepted-engineering-correction.json",
+          "sha256": "2b4042bcd146b2b9614a7cdb078bbf338ede24101b742e98323eb6f2cdf152fb"
+        }
+      },
+      "default_promotion_from_this_report": false
+    }
+  ],
+  "unresolved_findings": [
+    {
+      "id": "SSE-02-feedback-utility",
+      "retained_status": "open",
+      "problem": "Guided recall utility is established only for one small DeepSeek comparison; spontaneous use and navigation utility remain unresolved.",
+      "next_validation": "Require correct answers supported by actually retrieved source images in the new cue-based task. If rankings are good but native answers do not improve, retain that counterevidence against an indexing-only explanation.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/planned-outcomes.json",
+        "control/habitat/content-search-9064b7/terminal-receipt.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "SSE-04-context-and-memory-causality",
+      "retained_status": "open",
+      "problem": "The parent contradicted summary sufficiency for two guided questions, but did not establish long-session transfer or whether retrieval choice is the next limiting factor.",
+      "next_validation": "Keep context identical in the selected comparison and test index persistence after reopen. Report this as recorded-context evidence, not a new native long-session compaction result.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/test_content_index.py",
+        "control/habitat/content-search-9064b7/repair-v2/software-validation.txt",
+        "control/habitat/content-search-9064b7/planned-outcomes.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "SSE-05-information-cost",
+      "retained_status": "open",
+      "problem": "One guided pair used fewer calls, but general discovery efficiency is unproven and bootstrap failures consumed substantial reserved budget.",
+      "next_validation": "Report index-build, embedding, native calls/tokens, known and unknown costs, all failed attempts, and which explanation the result distinguishes. Equal correctness with lower cost is an efficiency observation, not a semantic gain.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/terminal-receipt.json",
+        "control/habitat/content-search-9064b7/test_bootstrap_composition.py",
+        "control/habitat/content-search-9064b7/repair-v2/repair-binding.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "SRT-01-pose-gated-experience-loss",
+      "retained_status": "open",
+      "problem": "Visual retention and guided use are addressed within the parent scope, while authenticated action context and broader geometric integration remain incomplete.",
+      "next_validation": "A future action-dependent proposal must bind actual acknowledgements into authenticated provenance; no inference from commands or fabricated pose is permitted.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/retained-replay-software-validation.json",
+        "control/habitat/content-search-9064b7/retention.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "SRT-02-route-completion-counterevidence",
+      "retained_status": "deferred",
+      "problem": "Earlier goal-radius entry without successful completion remains an independent failure; recall correctness does not demonstrate endpoint recognition or STOP.",
+      "next_validation": "Before a future completion-policy proposal, inspect a bounded actor-visible endpoint window and distinguish recognition, instruction interpretation and stopping; keep evaluator ground truth outer-only.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/execution-freeze.json",
+        "control/habitat/content-search-9064b7/retention.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "SRT-03-cue-to-evidence-selection",
+      "retained_status": "open",
+      "problem": "The validated native recall result depended on task-supplied sequence identifiers; locating relevant experience from a natural cue remains untested.",
+      "next_validation": "Compare temporal recall with content search on identical retained prefixes and new questions without sequence-number hints. Measure supporting-image rank, actual actor retrieval and grounded correctness separately.",
+      "evidence_paths": [
+        "control/habitat/content-search-9064b7/source/content_index.py",
+        "control/habitat/content-search-9064b7/retained-replay-software-validation.json",
+        "control/habitat/content-search-9064b7/failure-diagnosis.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-01-execution-context",
+      "retained_status": "selected",
+      "problem": "Coding-oriented static context is present at the first native mission request; causal task harm is unmeasured.",
+      "next_validation": "Compare actual pinned-SDK assembly on the same retained prefix, then actual loaded profile and matched navigation outcomes if CPU admission passes.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/sdk-replay.json",
+        "control/habitat/task-execution-profile-rur/cpu-profile-validation.json",
+        "control/habitat/task-execution-profile-rur/admission.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-02-depth-effective-use",
+      "retained_status": "deferred",
+      "problem": "Calibrated depth delivery is not proof of local geometric interpretation or useful action selection.",
+      "next_validation": "If selected-profile task utility is absent, a future decision should examine one retained depth/action failure window before authorizing an affordance module. No such experiment is authorized here.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/sdk-replay.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-03-memory-transfer",
+      "retained_status": "deferred",
+      "problem": "Pose-independent guided recall improved one DeepSeek pair, but spontaneous use, content ranking and navigation transfer remain unresolved.",
+      "next_validation": "Preserve scoped recall and replay diagnostics; a later distinct task must measure actual query/ranking/use before transfer claims. Do not revive stopped attempts.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/cpu-profile-validation.json",
+        "control/habitat/task-execution-profile-rur/retention.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-04-selection-inheritance",
+      "retained_status": "open",
+      "problem": "Feedback compliance and an evaluator-near endpoint did not yield primary success/SPL gain in recent DeepSeek navigation; broad bundle inheritance would hide counterevidence.",
+      "next_validation": "Run existing retention/preparation negative controls with the new descriptor and retain the fresh matched primary metrics, including both failures and missing rows.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/preparation-regression.json",
+        "control/habitat/task-execution-profile-rur/implementation-manifest.json",
+        "control/habitat/task-execution-profile-rur/retention.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-05-parent-unmeasured",
+      "retained_status": "deferred",
+      "problem": "Stopped content-search validation remains inconclusive:16UNRUN,53921 precise cause/import crossing/actual calls UNKNOWN, recorded calls0;0.5GPUh reservations retained.",
+      "next_validation": "No parent retry. Carry its disposition, unknown costs and incomplete original positive clause unchanged into the next implementation accounting; this cycle uses its own complete prospective criteria.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/retention.json"
+      ],
+      "execution_authorized_by_final_report": false
+    },
+    {
+      "id": "RUR-06-information-cost",
+      "retained_status": "selected",
+      "problem": "Static token estimates, compaction counts and engineering fixes have not established general task benefit per cost.",
+      "next_validation": "Record CPU preparation/replay time, provider-reported input/output/cached tokens when available, calls, compactions, valid actions and allocated GPU time alongside success/SPL; mark unavailable billing unknown.",
+      "evidence_paths": [
+        "control/habitat/task-execution-profile-rur/sdk-replay.json",
+        "control/habitat/task-execution-profile-rur/admission.json"
+      ],
+      "execution_authorized_by_final_report": false
+    }
+  ],
+  "missing_work": [
+    {
+      "id": "complete_selection",
+      "status": "incomplete",
+      "detail": "No complete contemporaneous control/candidate coverage;76selection+76control=152planned. Only1valid row; cannot keep/revert/no_gain from incomplete benchmark.",
+      "disposition": "Preserve incomplete/inconclusive, no promotion."
+    },
+    {
+      "id": "post_actor_integrity",
+      "status": "unmeasured_cause",
+      "detail": "Eightinvalid records discarded verifier exception/exit/timing.54347pre-actor10sPASS cannot qualify post-actor execution. ProspectiveloggerCPUtests are not real recovery.",
+      "disposition": "Historical missing evidence not recoverable. No repeat UNKNOWN diagnosis or unchanged retry."
+    },
+    {
+      "id": "full_holdout",
+      "status": "not_run",
+      "detail": "63648seconds/17.68hours does not fit final reserve. This review accesses no holdout content and defines no partial subset.",
+      "disposition": "Explicit incomplete sealed evaluation; no holdout-derived tuning."
+    },
+    {
+      "id": "historical_cleanup",
+      "status": "partial",
+      "detail": "9/9socketcleanupCOMPLETE,8bodyreleasedtrue,1false; fullhistoricalscratch/instancecleanupunknown.",
+      "disposition": "Terminaljob status does not fill missing resource-release evidence."
+    },
+    {
+      "id": "actual_cost",
+      "status": "unknown",
+      "detail": "Cash/GPUactualunknown;209publicaccounting units missing usage. Reference estimates and conservative overlappingholds are not spend.",
+      "disposition": "Preserve unknowns; no budget refund."
+    },
+    {
+      "id": "general_self_evolution_utility",
+      "status": "not_established",
+      "detail": "Reusableworkflow improvement and one scopedDeepSeekguidedrecall gain do not establish navigation/generaltransfer gains.",
+      "disposition": "Retain counterevidence, experimentalbranches and model-specificlimits."
+    }
+  ],
+  "cleanup": {
+    "registered_jobs": 386,
+    "job_status_counts": {
+      "FAILED": 92,
+      "SUCCEEDED": 290,
+      "STOPPED": 4
+    },
+    "active_registered_jobs": 0,
+    "g007_jobs": [
+      {
+        "job_id": 54289,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:22:18.508424+00:00",
+        "ended_at": "2026-09-20T13:32:07.466360+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54294,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:24:54.551844+00:00",
+        "ended_at": "2026-09-20T13:35:19.778534+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54295,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:24:55.844229+00:00",
+        "ended_at": "2026-09-20T13:38:35.426994+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54296,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:24:57.067109+00:00",
+        "ended_at": "2026-09-20T13:48:11.420989+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54297,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:24:58.240332+00:00",
+        "ended_at": "2026-09-20T13:38:38.189035+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54298,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:24:59.416019+00:00",
+        "ended_at": "2026-09-20T13:38:40.036186+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54299,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:25:00.645592+00:00",
+        "ended_at": "2026-09-20T13:29:04.649286+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      },
+      {
+        "job_id": 54300,
+        "status": "SUCCEEDED",
+        "gpus": 1,
+        "submitted_at": "2026-09-20T13:25:01.842067+00:00",
+        "ended_at": "2026-09-20T13:32:16.570724+00:00",
+        "deadline": "2026-09-20T15:21:38.118166+00:00",
+        "reserved_gpu_hours": 2
+      }
+    ],
+    "g007_socket_cleanup_complete": 9,
+    "g007_body_release_confirmed": 8,
+    "g007_body_release_unconfirmed": 1,
+    "unconfirmed_trial_ids": [
+      "09f2bbc6cd40b320f18a4e7b70559cd6"
+    ],
+    "historical_private_scratch_cleanup": null,
+    "54347_cleanup": "Complete within that diagnostic scope only; cannot generalize to g007."
+  },
+  "usage": {
+    "snapshot_id": "snapshot-b64694ca40275280867e",
+    "generated_at": "2026-09-20T16:31:53.028Z",
+    "scope": "Known public ledger across rounds and models, not g007-only; historical model/provider identities preserved.",
+    "totals": {
+      "requests": 34669,
+      "requests_with_usage": 34460,
+      "actual_calls_known": 34666,
+      "coverage": 0.9939715596065649,
+      "input_tokens": 3044854286,
+      "output_tokens": 9028085,
+      "cached_tokens": 2760378624,
+      "reasoning_tokens": 1889276,
+      "embedding_tokens": 5781014,
+      "known_total_tokens": 3053882371,
+      "cost_known_cny": null,
+      "cost_coverage": 0
+    },
+    "missing_usage_units": 209,
+    "by_model_provider": [
+      {
+        "model": "qwen3.8-flash",
+        "provider": "bailian_token_plan",
+        "actual_calls_known": 8040,
+        "requests": 8040,
+        "requests_with_usage": 7935,
+        "coverage": 0.9869402985074627,
+        "known_total_tokens": 479401500
+      },
+      {
+        "model": "tongyi-embedding-vision-flash-2026-03-06",
+        "provider": "bailian_embedding_workspace",
+        "actual_calls_known": 3009,
+        "requests": 3009,
+        "requests_with_usage": 3006,
+        "coverage": 0.9990029910269193,
+        "known_total_tokens": 5781014
+      },
+      {
+        "model": "deepseek-v4.1-flash",
+        "provider": "bailian_token_plan",
+        "actual_calls_known": 11637,
+        "requests": 11637,
+        "requests_with_usage": 11536,
+        "coverage": 0.991320787144453,
+        "known_total_tokens": 736319750
+      },
+      {
+        "model": "gpt-6-astra",
+        "provider": "unknown",
+        "actual_calls_known": null,
+        "requests": 2,
+        "requests_with_usage": 2,
+        "coverage": 1,
+        "known_total_tokens": 9640056
+      },
+      {
+        "model": "gpt-6-astra",
+        "provider": "openai_codex_subscription",
+        "actual_calls_known": 4004,
+        "requests": 4004,
+        "requests_with_usage": 4004,
+        "coverage": 1,
+        "known_total_tokens": 745607062
+      },
+      {
+        "model": "gpt-6-astra",
+        "provider": "krill",
+        "actual_calls_known": 7929,
+        "requests": 7930,
+        "requests_with_usage": 7930,
+        "coverage": 1,
+        "known_total_tokens": 1076011534
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "provider": "krill",
+        "actual_calls_known": 10,
+        "requests": 10,
+        "requests_with_usage": 10,
+        "coverage": 1,
+        "known_total_tokens": 370058
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "provider": "krill",
+        "actual_calls_known": 1,
+        "requests": 1,
+        "requests_with_usage": 1,
+        "coverage": 1,
+        "known_total_tokens": 15109
+      },
+      {
+        "model": "gpt-6-astra",
+        "provider": "openai",
+        "actual_calls_known": 36,
+        "requests": 36,
+        "requests_with_usage": 36,
+        "coverage": 1,
+        "known_total_tokens": 736288
+      }
+    ],
+    "subset_rule": "Cached inputs are included in input; reasoning included in output. Do not add subsets twice.",
+    "g007_request_usage_presence": {
+      "qwen": 323,
+      "deepseek": 249,
+      "total_http200": 572,
+      "missing_usage": 0
+    }
+  },
+  "cost": {
+    "actual_cash": null,
+    "actual_gpu_hours": null,
+    "reference_cny": 1310.0628113106231,
+    "reference_status": "partial_estimate",
+    "account_observation_as_of": "2026-09-18T18:58:23.706Z",
+    "reference_not_invoice": true,
+    "unknown_components": [
+      {
+        "id": "krill",
+        "label": "Krill 套餐 · 已消耗额度等效",
+        "reason": "partially_missing_usage",
+        "needed": "缺失请求用量或选定价格依据",
+        "amount_is_partial": true
+      },
+      {
+        "id": "embedding",
+        "label": "外部 Embedding · 百炼 PAYG 替代值",
+        "reason": "partially_missing_usage",
+        "needed": "缺失请求用量或选定价格依据",
+        "amount_is_partial": true
+      },
+      {
+        "id": "gpu",
+        "label": "GPU · 云市场租用等效参考",
+        "reason": "market_rate_hardware_or_duration_missing",
+        "needed": "缺失硬件/运行时长证据或可验证同卡/授权类似卡市场报价",
+        "amount_is_partial": true
+      },
+      {
+        "id": "unattributed",
+        "label": "未归属 Provider 用量",
+        "reason": "provider_account_attribution_missing",
+        "needed": "历史实际provider/账户来源记录",
+        "amount_is_partial": false
+      }
+    ]
+  },
+  "resources": {
+    "job_charge_gpu_hours": 100.63487468753277,
+    "research_hold_gpu_hours": 7.716666666666667,
+    "benchmark_hold_gpu_hours": 192,
+    "available_gpu_hours": 275.6484586458006,
+    "available_gpus": 8,
+    "global_gpu_hours": 576.0,
+    "global_gpus": 8,
+    "deadline": "2026-09-20T18:30:02.152112+00:00",
+    "remaining_seconds": 7039.90416431427,
+    "accounting": "conservative nonrefunding holds; possible overlap retained"
+  },
+  "watchdog_allocation_metric": {
+    "value_gpu_hours": 62.56145670865005,
+    "scope": "Existing watchdog allocation-duration metric; excludes extra benchmark/research reservation holds. Not actual GPU utilization/spend; do not merge with conservative reservation ledger."
+  },
+  "feasibility": {
+    "final_reserve_started": true,
+    "original_full32_latest_start": "2026-09-20T15:22:59.152112+00:00",
+    "complete_block_now_admitted": false,
+    "reason": "Latest start before protected reserve has passed and cause-specific postactor admission never established; remaining arithmetic capacity does not authorize execution.",
+    "full_holdout_feasible": false,
+    "new_experiments_authorized": false
+  },
+  "execution_provenance": {
+    "at": "2026-09-20T16:31:03.886652+00:00",
+    "event_id": "user-final-window-audit-once-20260920T163002Z",
+    "status": "STARTED_VERIFIED",
+    "timer_readback": "control/final-artifact/final-window-20260920T150445Z/scheduler-readback.json",
+    "registered_at": "2026-09-20T16:30:03.844955+00:00",
+    "request_sha256": "c1482a023c03912533fdb36d6abebb45a1140526ac43f194db95d8baa2cb91ba",
+    "route": {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "task_kind": "development"
+    },
+    "active_review_id": "review-20260920T150445Z-32aee5",
+    "consumed_evidence": {
+      "event_id": "user-final-window-audit-once-20260920T163002Z",
+      "consumed_at": "2026-09-20T16:31:00.785476+00:00",
+      "branches": [],
+      "reason": "user-final-window-audit-once-20260920T163002Z Execute distinct final-window zero-GPU audit, at most1200s. Read control/final-artifact/final-window-20260920T150445Z/TASK.md. OriginalSID/Krill/Astrahigh. No experiments/holdout/identical followup. Deadline18:30UTC.",
+      "session_id": "01a0b429-03b5-7e90-9910-952b54f7bb7c"
+    },
+    "review_id": "review-20260920T163100Z-53c22a",
+    "execution": {
+      "path": "control/reviews/review-20260920T163100Z-53c22a/execution.json",
+      "sha256": "e6346f0b173bacc0ea735e5029ba730cac25b2493c125fc4b7288a1ae9223976"
+    },
+    "actual_identity": {
+      "session_id": "01a0b429-03b5-7e90-9910-952b54f7bb7c",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "high",
+      "profile": "krill",
+      "model_provider": "krill"
+    }
+  },
+  "result_binding_correction": {
+    "path": "control/final-artifact/final-window-20260920T150445Z/result-binding-correction.json",
+    "sha256": "18de012453b25e2719564f0ddfd62d6f8a23844ab14110c5b1626f27a42c6004"
+  },
+  "fresh_source_bindings": {
+    "path": "control/final-artifact/report-20260920T163100Z/fresh-source-bindings.json",
+    "sha256": "b450a31a2bfe41f88349a79df192860a6a7c31bac30c70d4b073876ddb9b4e54"
+  },
+  "checks": {
+    "same_deadline": true,
+    "freeze_hash": true,
+    "freeze_state_projection": true,
+    "no_promotion": true,
+    "collection_hash": true,
+    "decision_hash": true,
+    "denominator_152": true,
+    "all_386_jobs_terminal": true,
+    "all_seven_checkpoints_incomplete": true,
+    "572_usage_present": true,
+    "actual_dispatch": true,
+    "usage_expense_same_snapshot": true,
+    "actual_cash_unknown": true,
+    "no_new_registered_jobs": true,
+    "correction_final_result_hash": true,
+    "correction_completion_hash": true,
+    "old_readback_preserved": true
+  },
+  "this_review_activity": {
+    "gpu_jobs_submitted": 0,
+    "native_actor_calls": 0,
+    "model_provider_probes": 0,
+    "embedding_calls": 0,
+    "holdout_content_reads": 0,
+    "external_messages": 0,
+    "frozen_trials_modified": false,
+    "reservations_refunded": false
+  },
+  "closeout": {
+    "next_owner": "existing deterministic supervisor/watchdog",
+    "action": "Enforce immutabledeadline and preserve zeroactivejobs; no repeatedLLMaudit. Optional one final bounded publicaccounting snapshot, no scientific work.",
+    "scientific_reopen_authorized": false,
+    "scheduled_snapshot": {
+      "path": "control/final-artifact/report-20260920T163100Z/closing-snapshot-registration.json",
+      "sha256": "6ae4acad95544e0400142fe692e663e8ab46c70be8a747dee9a2001350e1fa40"
+    },
+    "snapshot_status": "SCHEDULED_NOT_EXECUTED"
+  },
+  "stage_transition": "final-report"
+}

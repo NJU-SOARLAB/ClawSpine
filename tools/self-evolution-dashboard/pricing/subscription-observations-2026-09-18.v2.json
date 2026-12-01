@@ -1,0 +1,43 @@
+{
+  "version": "account-quota-observations-2026-09-18.v2",
+  "recorded_at": "2026-09-18T07:03:11.480085Z",
+  "experiment_t0": "2026-09-17T18:30:02.152112Z",
+  "sources": [
+    {"id":"user_quota_correction_20260918","kind":"user_report","observed_at":"2026-09-18T07:00:23Z","path":"control/maintenance/lineage-quota-correction-20260918T070023Z/task.md","facts":"Current ChatGPT tier20x Pro200 confirmed; Bailian personal Pro weekly use just over70%; actual Bailian monthly payment unspecified."},
+    {"id":"foreground_quota_metadata_20260918","kind":"authorized_local_metadata","path":"control/maintenance/lineage-quota-correction-20260918T070023Z/verified-foreground-quota-metadata.json","facts":"Three exact session_meta identities, actual OpenAI provider settings, weekly primary gauge, reset IDs and nearest T0 readings. No account credential identity observed."}
+  ],
+  "openai": {
+    "account_pool_id": "user-confirmed-openai-current-pro",
+    "source_session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "account_identity": "user_confirmed_current_foreground_account_no_credential_id",
+    "tier": "20x Pro",
+    "monthly_usd": 200,
+    "tier_confirmed_at": "2026-09-18T07:00:23Z",
+    "current_pool_first_observed_at": "2026-09-18T00:30:44.082Z",
+    "same_window_reset_aliases": [1790296222,1790296244,1790296245],
+    "reset_alias_basis": "One exact foreground logical SID and provider: initial 0% reset222 then0% reset244 within21s; later reset245 differs1s and overlaps reset244 monotone observations. Treat as one nonadditive observed window family; preserve every exact epoch, do not infer another allowance.",
+    "prior_pool_boundary": "Old reset1789970241 was due2026-09-21 yet a new zero gauge/window appeared2026-09-18. Account or entitlement transition is not proven; old/current windows are not a verified ordinary sequential reset or shared allowance history.",
+    "source_ids": ["user_quota_correction_20260918","foreground_quota_metadata_20260918"]
+  },
+  "bailian": {
+    "account_pool_id": "user-reported-bailian-personal-pro-primary",
+    "provider": "bailian_token_plan",
+    "account_identity": "user_reported_personal_primary_pool_no_credential_id",
+    "observed_at": "2026-09-18T07:00:23Z",
+    "observation_time_precision": "request_time_approximation",
+    "used_percent": null,
+    "reference_percent": 70,
+    "precision": "approximate_lower_anchor_just_over_70",
+    "reported_text": "personal Pro weekly usage just over70%",
+    "weekly_quota_credits": 40000,
+    "regular_monthly_cny": 600,
+    "promotional_monthly_cny": 499,
+    "actual_monthly_payment_cny": null,
+    "resets_at": null,
+    "source_ids": ["user_quota_correction_20260918","token_plan_personal","token_plan_personal_faq"],
+    "read_only_account_api_status": "no_supported_already_authorized_usage_query_verified; no quota probes, auth changes or credential reads",
+    "projection_policy": "Dated account reference only. No live quota extrapolation from tokens or API value; refresh by authorized account observation. Backup pools require a separate pool id and observation."
+  },
+  "stale_after_minutes": 15,
+  "supersedes": "Selected v1 base_capacity and200Credits/CNY are unsupported API-value-to-quota conversions; retained only as explicitly unselected comparisons. Raw tokens, ledgers, historical catalogs and snapshots remain immutable."
+}

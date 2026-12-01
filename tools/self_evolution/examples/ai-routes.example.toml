@@ -1,0 +1,58 @@
+# Copy outside the repository, populate existing keys, then chmod 600.
+# This is an example, never a live credential source.
+schema = "clawspine.ai-routes.v1"
+
+[controller_heartbeat]
+enabled = true
+interval_seconds = 1800
+
+[routes.controller]
+provider = "krill"
+profile = "krill"
+model = "gpt-6-sol"
+reasoning_effort = "high"
+
+[routes.recovery]
+provider = "bailian-token-plan"
+profile = "bailian-recovery"
+model = "qwen3.8-max"
+reasoning_effort = "high"
+
+[routes.research]
+provider = "krill"
+profile = "krill"
+model = "gpt-6-sol"
+reasoning_effort = "low"
+
+[routes.navigation]
+provider = "bailian-token-plan"
+model = "qwen3.8-flash"
+enable_thinking = false
+
+[providers.bailian-token-plan]
+base_url = "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"
+priority = ["key-2", "key-1"]
+keys = [
+  { id = "key-2", api_key = "REPLACE_WITH_SECOND_EXISTING_KEY" },
+  { id = "key-1", api_key = "REPLACE_WITH_FIRST_EXISTING_KEY" },
+]
+
+# Availability is per model. Keep real evidence when marking a key unavailable.
+# Frozen navigation jobs retain their own model and startup credential binding.
+[selection.bailian-token-plan."qwen3.8-flash"]
+active_key_id = "key-1"
+
+[selection.bailian-token-plan."qwen3.8-flash".unavailable.key-2]
+reason = "insufficient_quota"
+
+[selection.bailian-token-plan."qwen3.8-max"]
+active_key_id = "key-2"
+
+[integrity_monitor]
+enabled = true
+interval_seconds = 1800
+timeout_seconds = 1200
+require_activity = false
+node = "node"
+accepted_models = ["gpt-6-astra", "gpt-6-sol"]
+min_match_probability = 0.8

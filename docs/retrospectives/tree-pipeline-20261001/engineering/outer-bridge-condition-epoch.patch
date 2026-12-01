@@ -1,0 +1,1350 @@
+diff --git a/docs/README.md b/docs/README.md
+--- a/docs/README.md
++++ b/docs/README.md
+@@ -12,6 +12,7 @@
+ 
+ | Guide | Use it for |
+ | --- | --- |
++| [Outer model bridge and epoch preparation, 2026-10-01](benchmarks/reports/2026-10-01-local-model-bridge-condition-epoch.txt) | Independent CPU/real Unix infrastructure repair; scientific admission and native model deployment remain blocked |
+ | [Getting started](guides/getting-started.md) | Prerequisites, one-command simulation launch, models and day-to-day operation |
+ | [Playground sources](guides/playground.md) | Unified repository layout, external assets and migration |
+ | [Native root and network access](demos/native-dsh-startup.md) | Robot discovery, native session binding, LAN/Tailscale trust and dated smoke evidence |
+diff --git a/docs/benchmarks/reports/2026-10-01-local-model-bridge-condition-epoch.txt b/docs/benchmarks/reports/2026-10-01-local-model-bridge-condition-epoch.txt
+new file mode 100644
+--- /dev/null
++++ b/docs/benchmarks/reports/2026-10-01-local-model-bridge-condition-epoch.txt
+@@ -0,0 +1,198 @@
++Engineering handoff: outer bridge and condition-epoch preparation, 2026-10-01
++
++Scope and release status
++This is an independent full source checkout based on the actually loaded
++navigation/runtime-revisions/c22d7847683e39694002-25b6c2bc, incorporating the
++reviewed local-model-bridge-outer-r8 overlay. The 13 files named in the adaptive
++coverage publication report have been merged from published runtime
++a4f53e7cfe95a16fb9b1-25b6c2bc, including ordinary-model and SIGTERM fixes.
++The delivered patch is based on that newer published runtime; c22 provenance
++and pre-merge files are retained beside the source. It is infrastructure repair, not
++a navigation candidate or a research proposal. No production Store/config,
++candidate, task, measurement, binding, selection seal or deployment was changed.
++The canceled ea1 task is not resumed. DEV6 geometry on/off and research ad72
++remain outside this repair. No GPU, native detection or scored run was executed.
++Deadline: 2026-10-01T11:15:23Z. CPU integration is reviewable; production release
++and scientific admission are blocked pending the owner checks described below.
++
++Protocol and lifecycle
++The sidecar factory admits exactly the landmark-grounding detector/cuda plugin
++using unix-model-v1. Reminder-only paths do not start a model. The NAS launcher
++path is fixed and candidate config cannot choose an executable. Both reviewed
++r6 workers have SHA256 b56bd1bde2bbbfa4b634755648ca0f58ae6e551b93dc12631409494ed482eed7.
++Both the factory and production service pin this exact hash; the service reads
++once, verifies before execution, then executes those same bytes. No production
++CLI or environment bypass permits arbitrary Python. The worker retains pinned
++offline model revision a2bb814dd30d776dcf7e30523b00659f4f141c71 and weights SHA256
++1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3.
++
++SO_PEERCRED must match the actor UID. The existing trial jail uses GID=UID;
++the socket has mode 0660 and that group. Only public image bytes/base64, their
++hash and dimensions, short conservative phrases, request/session/unit/sequence
++identities enter requests. The worker receives only those submitted bytes and
++phrases. No private body, receipts, route, navigation score or credentials are
++model inputs. Sessions bind once, sequence is monotone, image hashes are checked,
++four unique image/phrase combinations are allowed, and identical cached images
++cannot change dimensions. Public clients additionally enforce observation/action
++freshness. Outputs are bounded box/confidence/timing data, not navigation scores.
++Unexpected worker output/errors latch a failed service; no automatic retry.
++
++The host environment is an allowlist with offline flags and per-lane
++CUDA_VISIBLE_DEVICES from NAVIGATION_GPU_UUID. It excludes cloud credentials.
++Warmup stays asynchronous within the frozen 120-second startup contract.
++Actor shutdown precedes backend finalization. Each owned process group receives
++TERM then bounded KILL, including children whose leader already exited; shared
++groups are not killed. Start diagnostics retain first bytes plus a bounded tail.
++Preflight failures survive cleanup failures. The lifecycle probe's trial reports
++infra_failure/released=false because native preflight did not start; the separate
++fixture processes were released. These two facts must not be conflated.
++
++Independent structured engineering worker
++The new explicit spec flag structured_engineering=true requires category
++engineering, an explicit configured model and a final response file. It cannot
++mix native_research/native_controller/read_only_side/conversation/resume/fork/
++tree proposal paths. The new published ordinary-worker behavior also honors explicit configured
++models; omitted models retain category defaults. The independent engineering
++contract is opt-in. Published ordinary/native-research behavior is preserved. Its result contract has
++no navigation evaluations/candidate/research proposals and uses
++research_review={summary:工程结果...,findings:[],proposals:[],memory:{status:not_used}}.
++No new worker task was submitted and no LLM was called. Provider refusals and
++the ban on automatic LLM retries remain in force.
++
++Actual CPU evidence and limits
++Evidence lives beside this source checkout in evidence/cpu-receipt.json and its
++immutable prior logs. New structured engineering tests: 5. Epoch tests: 7.
++Model-service tests: 12. Factory checks: 9. Independent fresh trial-worker
++preflight assertions: 6, with zero socket exchanges or lifecycle assertions.
++Before the maintenance interruption, real Python AF_UNIX/SO_PEERCRED checks: 6;
++real Node clients from both r6 references: 20 exchanges; lifecycle: 10;
++trial-worker: 6. Those successes remain historical evidence, not fresh passes.
++Earlier native worker contracts: 32 CPU tests, not native detection. Both
++reference Node suites: 20 each; reference Python: 4; GPU binding: 3 CPU tests.
++Selected self-evolution modules after publication merge: 82 passing tests. Architecture,
++DSH compatibility, documentation and secrets checks passed.
++
++CPU Unix fixtures create a temporary COPY of the service with the fixture worker
++hash substituted; production service pinning is not weakened. No model weights
++are loaded. Test reference candidate directories are unregistered copies.
++The first unexpected failure was the probe harness treating a deliberate ENOENT
++spawn as a rejected once(close) promise. It was repaired; its original bytes and
++SHA remain in real_clients_and_trial_worker.prior-1.log and the CPU receipt.
++Other prior failed probes remain archived and are not rewritten as passes.
++Fresh Unix bind and localhost TCP listen now return EPERM. Fresh lifecycle
++capture observes a child exiting 0 with empty first/tail capture; the precise
++cause is unresolved and no workaround weakens production capture. A direct
++native-trial diagnostic has 10/13 passes: two TCP EPERM failures and one empty
++child-stderr assertion. The latest published route/signal tests have 3/4 passes;
++their SIGTERM test cannot read process stat. The identical SIGTERM test fails
++against the unchanged newer published revision, preserving its original fix.
++Fresh native/transport/lifecycle acceptance therefore remains blocked. See
++release-gates.json for the historical logs, fresh failure logs and SHA256 values.
++
++Legacy worker regression: 33/34 passed. The failed assertion expects /proc start
++ticks; this host's process namespace yields None. The unchanged loaded runtime
++fails the identical case (baseline_worker_namespace.log), so this remains an
++environment compatibility gate, not a claimed full legacy pass. Full
++self-evolution was interrupted while waiting on the bwrap environment and is
++incomplete. pnpm@11.7.0 check is blocked by read-only external pnpm SQLite store
++while corepack tries to install pnpm. No dependency store was changed to bypass
++that restriction. The checkout uses pre-existing dependency symlinks only for
++local CPU verification; portable source archives exclude node_modules.
++
++Actual local chroot attempt as UID 1001 returned PermissionError errno 1. The
++fixed NAS launcher is absent on this host. trial-worker's first native preflight
++failure is LOCAL_MODEL_RUNTIME_UNAVAILABLE. NAS Python inside the actual native
++actor is unverified. External DINO8GPU success is user-supplied context, not a
++measurement made by this repair. GPU/native model/bridge scoring awaits owner.
++
++Condition boundary and explicit API
++The existing global baseline_candidate_id, executor runtime_foundation,
++pipeline_shortlist/selection seal and measurement joins are not epoch-isolated.
++candidate_scope freezes common_runtime/source/executor/cohorts; binding_for
++compares with the current global condition. Replacing the global foundation
++would invalidate old bindings and cannot be treated as independent lineage.
++
++The added condition-epoch API is intentionally PREPARATION ONLY:
++  python -m tools.self_evolution --root ISOLATED_RUN condition-epoch prepare
++    --id EPOCH --source-sha256 COMMON_NAVIGATION_SOURCE_HASH
++    --runtime-revisions EXACT_SCOPE_MAPPING_JSON --baseline-id FRESH_B0
++    --control-id FRESH_R
++  python -m tools.self_evolution --root ISOLATED_RUN condition-epoch list
++  python -m tools.self_evolution --root ISOLATED_RUN condition-epoch inspect --id EPOCH
++Use a temporary/new isolated run copy for review now; no such write was made to
++the live run. COMMON_NAVIGATION_SOURCE_HASH is the existing tree_campaign common
++navigation source identity, not the full package hash supplied with this handoff.
++Mapping keys must exactly match existing required scopes. Preparation only
++proposes runtime identities, inherits all other frozen condition snapshots and
++does not rewrite executor runtime_foundation. Records are exclusively published,
++checksummed and serialized against duplicate IDs/foundations. Store admission
++with an epoch and API activate/enqueue fail with
++CONDITION_EPOCH_ADMISSION_UNSUPPORTED. No Store/SQLite is opened by these CLI
++commands. Legacy commands retain the newer published model routing and their original
++condition snapshots.
++
++Seven gaps must be implemented together before genuine same-run admission:
++epoch-bound candidate capture; epoch-bound task dispatch; immutable measurement
++joins; epoch baseline gate; epoch selection seal; shared-run GPU admission;
++isolated runtime-foundation executor. Preparation provides no evidence that
++those gates already exist. It creates no candidate/task/measurement/selection.
++Temporary-run tests verify preservation of closed/dormant candidates, historical
++tasks/measurements/sealed selection, config/SQLite bytes and old cloud queue
++independence. There is no permission to reopen historical versions or copy scores.
++
++Minimal owner bridge-probe plan (no scientific admission)
++1. Verify package/patch/manifest hashes and apply the patch to a NEW complete
++   checkout of a4f53e7cfe95a16fb9b1-25b6c2bc. Install pinned dependencies in a writable
++   isolated location; repeat portable pnpm check and the process-namespace case.
++   Do not substitute this checkout for the currently loaded runtime.
++2. Freeze/verify the launcher bytes, interpreter, dependency versions, model
++   revision and weights on the intended host. This checkout pins the launcher
++   path, but cannot attest its absent host contents. Verify lane UUID assignment,
++   GPU admission and GID=UID, real peer credentials, socket path <108 bytes,
++   ownership/mode, and chroot socket accessibility. No generic host hook.
++3. In a dedicated unregistered engineering harness, start only the pinned outer
++   service and a disposable actor jail; submit a known public RGB byte sample
++   with session/unit/seq/hash and allowed phrases. Record actual warmup, first
++   failure, device UUID, latency/memory and process release. No private simulator
++   fields, live task/binding/config, cloud LLM calls or evaluator scoring.
++4. Stop at any protocol/device/native/resource failure; no automatic LLM retry.
++   This CPU handoff does not establish production readiness. Only after
++   all release gates pass may owner use the standard immutable foundation and
++   native-tools deployment APIs, never a partial overlay or old binding rewrite.
++
++Same-run scientific migration plan, conditional on implementing all seven gaps
++1. Represent existing lineage as immutable legacy epoch without rewriting its
++   rows or source. All existing cloud tasks retain their captured executor and
++   continue independently; old closed/dormant and canceled ea1 stay historical.
++2. Publish a new complete content-addressed foundation and isolated evaluator
++   executor through existing publication APIs. Create an explicitly activated
++   new epoch only after snapshot/queue/measurement/selection isolation tests pass.
++   No direct config/SQLite edit. New epoch applies only to freshly registered
++   source clones and their newly captured bindings. Preparation is insufficient.
++3. Fresh B0 must satisfy the existing baseline-first DEV coverage and sealed
++   baseline-selection obligation before fresh R DEV or other candidates DEV.
++   A sealed baseline obligation is not permission to open general selection.
++   Fresh R selection is only legal within the frozen shortlist. All fixed
++   cohorts/unit identities stay unchanged; no duplicate old-condition tasks and
++   no repeat units to inflate coverage. Old B0/R remain historical evidence only.
++4. Only then schedule detector and reminder/control arms in the new condition,
++   preserving geometry domains, frozen 120s startup, cloud DeepSeek, sensors,
++   success predicate and original fixed DEV/selection cohorts. Selection stays
++   sealed except the pipeline's legally frozen shortlist operation. No scored
++   tasks were registered by this repair.
++5. Aggregate both epochs under the same user cap of 64 GPUs. Assign actual GPU
++   UUIDs by admitted lane; retain the 8-card/32-per-card reference without treating
++   it as measured model-worker capacity. Determine safe model concurrency from
++   actual memory/cost before admission. Preserve provider refusals/no LLM retries.
++If this isolation cannot be implemented without changing the frozen evaluator
++boundary, remain engineering-only and report that limit; do not force migration.
++
++Compatibility risks
++Linux SO_PEERCRED, UID/GID/socket permissions and native chroot need target-host
++verification. Fixed absolute NAS launcher/runtime and strict worker hash bind
++this bridge to the reviewed run/model; variants require a reviewed new pin.
++Worker errors fail closed, no silent fallback to cloud or another model. Startup
++remains 120s and can fail if warmup exceeds it. GPU model memory may reduce lane
++concurrency; the reference 32/card is not an acceptance result. Epoch API cannot
++yet admit scientific work. Full portable acceptance and native detection remain
++release gates. No global scheduler/evaluator rewrite is included in this patch.
+diff --git a/playground/benchmark/navigation/habitat/local-model-runtime.mjs b/playground/benchmark/navigation/habitat/local-model-runtime.mjs
+new file mode 100644
+--- /dev/null
++++ b/playground/benchmark/navigation/habitat/local-model-runtime.mjs
+@@ -0,0 +1,27 @@
++/** Fixed model-only sidecar. No candidate-controlled executable or host path. */
++import {join} from 'node:path';
++import {existsSync,readFileSync} from 'node:fs';
++import {createHash} from 'node:crypto';
++const RUNTIME='/data/nas_ray/home/user/ClawSpineEvolution/runs/tree-pipeline-deepseek-12h-20260930-r2/navigation/module-runtime/landmark-r6';
++const ENTRY='modules/landmark-grounding/worker.py';
++export const PINNED_WORKER_SHA256='b56bd1bde2bbbfa4b634755648ca0f58ae6e551b93dc12631409494ed482eed7';
++export function localModelServiceArguments(manifest,setup,{here,out,environment,checkFiles=true}){
++ const requests=(manifest?.plugins??[]).filter(p=>p.config?.transport==='unix-model-v1' && p.config?.mode==='detector');
++ if(!requests.length)return null;
++ if(requests.length!==1 || requests[0].id!=='landmark-grounding' || requests[0].config?.device!=='cuda')throw Error('LOCAL_MODEL_DECLARATION_INVALID');
++ const worker=join(setup.jail,'public/candidate',ENTRY),expected=manifest.files?.[ENTRY];
++ if(!/^[a-f0-9]{64}$/.test(expected??''))throw Error('LOCAL_MODEL_WORKER_NOT_FROZEN');
++ if(expected!==PINNED_WORKER_SHA256)throw Error('LOCAL_MODEL_WORKER_NOT_PINNED');
++ if(checkFiles && createHash('sha256').update(readFileSync(worker)).digest('hex')!==expected)throw Error('LOCAL_MODEL_WORKER_CHANGED');
++ const uuid=environment.NAVIGATION_GPU_UUID;
++ if(!/^GPU-[0-9a-fA-F-]+$/.test(uuid??''))throw Error('LOCAL_MODEL_GPU_BINDING_REQUIRED');
++ const command=join(RUNTIME,'python-worker-isolated.sh');
++ if(checkFiles && !existsSync(command))throw Error('LOCAL_MODEL_RUNTIME_UNAVAILABLE');
++ const socket=join(setup.jail,'bridge/landmark-model.sock');
++ if(Buffer.byteLength(socket)>=108)throw Error('LOCAL_MODEL_SOCKET_PATH_TOO_LONG');
++ // Do not pass network model credentials or private backend paths to this process.
++ const env={PATH:environment.PATH??'/usr/bin:/bin',CUDA_VISIBLE_DEVICES:uuid,
++  HF_HUB_OFFLINE:'1',TRANSFORMERS_OFFLINE:'1',PYTHONDONTWRITEBYTECODE:'1',TOKENIZERS_PARALLELISM:'false'};
++ return {command,socket,env,args:[join(here,'local-model-service.py'),'--socket',socket,'--worker',worker,
++  '--unit-id',setup.unit_id,'--actor-uid',String(setup.uid),'--audit',join(out,'local-model-cost.jsonl')]};
++}
+diff --git a/playground/benchmark/navigation/habitat/local-model-service.py b/playground/benchmark/navigation/habitat/local-model-service.py
+new file mode 100644
+--- /dev/null
++++ b/playground/benchmark/navigation/habitat/local-model-service.py
+@@ -0,0 +1,225 @@
++"""Opt-in model-only service: actor-supplied image bytes, no simulator interfaces."""
++import argparse
++import base64
++import hashlib
++import importlib.util
++import json
++import math
++import os
++import re
++import resource
++import socket
++import struct
++import threading
++import time
++from pathlib import Path
++PINNED_WORKER_SHA256 = 'b56bd1bde2bbbfa4b634755648ca0f58ae6e551b93dc12631409494ed482eed7'
++
++MAX_LINE = 23_000_000
++REVISION = 'a2bb814dd30d776dcf7e30523b00659f4f141c71'
++FIELDS = {'request_id', 'image_base64', 'image_sha256', 'width', 'height', 'phrases',
++          'session_id', 'unit_id', 'observation_sequence'}
++
++class ModelService:
++    def __init__(self, worker, unit_id, actor_uid, audit_path):
++        self.worker, self.unit_id, self.actor_uid = worker, unit_id, actor_uid
++        self.audit_path = audit_path
++        self.status = 'warming'
++        self.initialization_ms = None
++        self.session_id = None
++        self.sequence = -1
++        self.sequence_hash = None
++        self.first_failure = None
++        self.combinations = set()
++        self.cache = {}
++        self.dimensions = {}
++        self.lock = threading.Lock()
++        threading.Thread(target=self.warmup, daemon=True).start()
++
++    def audit(self, event, **values):
++        # No image bytes, instruction text, queries, host paths or private state.
++        with open(self.audit_path, 'a') as stream:
++            stream.write(json.dumps({'event': event, 'at': time.time(), **values}) + '\n')
++
++    def warmup(self):
++        started = time.monotonic()
++        try:
++            self.worker.load()
++            status = 'ready'
++        except Exception as exc:
++            status = 'failed'
++            self.first_failure = type(exc).__name__
++        self.initialization_ms = (time.monotonic() - started) * 1000
++        self.audit('initialization', status=status, first_failure=self.first_failure, elapsed_ms=self.initialization_ms, peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
++        self.status = status
++
++    def request(self, req, peer_uid):
++        identity = {key: req.get(key) for key in ('request_id', 'session_id', 'unit_id', 'observation_sequence', 'image_sha256')}
++        def unknown(code):
++            return {**identity, 'status': 'unknown', 'results': [], 'model_revision': REVISION, 'error_code': code}
++        def protocol_failure():
++            self.first_failure = self.first_failure or 'worker_protocol_mismatch'
++            self.status = 'failed'
++            self.audit('worker_failure', first_failure=self.first_failure)
++            return unknown('worker_protocol_mismatch')
++        if peer_uid != self.actor_uid:
++            return unknown('actor_identity_mismatch')
++        if req.get('operation') == 'status':
++            if set(req) != {'request_id', 'operation'}:
++                return unknown('status_model_only_required')
++            return {'request_id': req.get('request_id'), 'status': self.status, 'model_revision': REVISION,
++                    'timing_ms': {'initialization': self.initialization_ms}}
++        if set(req) != FIELDS:
++            return unknown('invalid_request_fields')
++        if type(req['request_id']) is not int or not 0 <= req['request_id'] <= 2**53-1:
++            return unknown('invalid_request_id')
++        if self.status != 'ready':
++            return unknown('model_' + self.status)
++        if not self.lock.acquire(blocking=False):
++            return unknown('model_busy')
++        try:
++            if req['unit_id'] != self.unit_id or not isinstance(req['session_id'], str) or not 1 <= len(req['session_id']) <= 160:
++                return unknown('scope_mismatch')
++            if self.session_id is not None and self.session_id != req['session_id']:
++                return unknown('session_mismatch')
++            seq = req['observation_sequence']
++            if type(seq) is not int or seq < 0 or seq < self.sequence:
++                return unknown('stale_observation')
++            phrases = req['phrases']
++            if not isinstance(phrases, list) or not 1 <= len(phrases) <= 3 or any(not isinstance(p, str) or len(p) > 96 or not re.fullmatch(r'[a-z]+(?: [a-z]+){0,5}', p) for p in phrases):
++                return unknown('invalid_phrases')
++            if any(type(req[x]) is not int or not 1 <= req[x] <= 8192 for x in ('width', 'height')) or req['width'] * req['height'] > 16_000_000:
++                return unknown('invalid_dimensions')
++            if not isinstance(req['image_base64'], str) or len(req['image_base64']) > 22_000_000:
++                return unknown('invalid_image_size')
++            try:
++                data = base64.b64decode(req['image_base64'], validate=True)
++            except (ValueError, TypeError):
++                return unknown('invalid_image_encoding')
++            if not data or len(data) > 16_000_000 or hashlib.sha256(data).hexdigest() != req['image_sha256']:
++                return unknown('image_hash_or_size_mismatch')
++            dims = (req['width'], req['height'])
++            if req['image_sha256'] in self.dimensions and self.dimensions[req['image_sha256']] != dims:
++                return unknown('cached_dimension_mismatch')
++            if seq == self.sequence and req['image_sha256'] != self.sequence_hash:
++                return unknown('observation_hash_changed')
++            requested = {(req['image_sha256'], p) for p in phrases}
++            if len(self.combinations | requested) > 4:
++                return unknown('sparse_budget_exhausted')
++            self.session_id, self.sequence = req['session_id'], seq
++            self.sequence_hash = req['image_sha256']
++            self.combinations |= requested
++            payload = {k: req[k] for k in FIELDS - {'session_id', 'unit_id', 'observation_sequence'}}
++            missing = [p for p in phrases if (req['image_sha256'], p) not in self.cache]
++            if missing:
++                payload['phrases'] = missing
++                try:
++                    result = self.worker.request(payload)
++                except Exception as exc:
++                    self.first_failure = self.first_failure or type(exc).__name__
++                    self.status = 'failed'  # No service-side model retry.
++                    self.audit('worker_failure', first_failure=self.first_failure)
++                    return unknown('worker_failed')
++                if not isinstance(result, dict) or result.get('model_revision') != REVISION:
++                    return protocol_failure()
++                if result.get('error_code'):
++                    # Worker exceptions can contain host paths or private prose.
++                    self.first_failure = self.first_failure or 'worker_model_error'
++                    self.status = 'failed'
++                    self.audit('worker_failure', first_failure=self.first_failure)
++                    return unknown('worker_model_error')
++                if not result.get('error_code'):
++                    rows = result.get('results', [])
++                    if not isinstance(rows, list) or len(rows) != len(missing) or not all(isinstance(row, dict) for row in rows) or [row.get('phrase') for row in rows] != missing:
++                        return protocol_failure()
++                    clean = []
++                    for row in rows:
++                        boxes = row.get('boxes')
++                        if not isinstance(boxes, list) or len(boxes) > 3:
++                            return protocol_failure()
++                        for box in boxes:
++                            if not isinstance(box, dict) or not isinstance(box.get('xyxy'), list) or len(box['xyxy']) != 4:
++                                return protocol_failure()
++                            values = [*box['xyxy'], box.get('score')]
++                            if any(type(v) not in (int, float) or not math.isfinite(v) for v in values):
++                                return protocol_failure()
++                            x1, y1, x2, y2 = box['xyxy']
++                            if not (0 <= x1 < x2 <= req['width'] and 0 <= y1 < y2 <= req['height'] and 0 <= box['score'] <= 1):
++                                return protocol_failure()
++                        clean.append({'phrase': row['phrase'], 'boxes': [{'xyxy': b['xyxy'], 'score': b['score']} for b in boxes]})
++                    self.dimensions[req['image_sha256']] = dims
++                    for row in clean:
++                        self.cache[(req['image_sha256'], row['phrase'])] = row
++                timing = result.get('timing_ms', {})
++                timing = {k: v for k, v in timing.items() if k in {'initialization', 'preprocess', 'inference', 'postprocess', 'total'} and type(v) in (int, float) and math.isfinite(v) and v >= 0} if isinstance(timing, dict) else {}
++                result = {'request_id': req['request_id'], 'model_revision': REVISION,
++                          'width': req['width'], 'height': req['height'], 'timing_ms': timing}
++            else:
++                result = {'request_id':req['request_id'], 'model_revision':REVISION,
++                          'width':req['width'], 'height':req['height'], 'results':[],
++                          'timing_ms':{'inference':0}, 'cache_hit':True}
++            if not result.get('error_code'):
++                result['results'] = [self.cache[(req['image_sha256'], p)] for p in phrases]
++            result.update(identity)
++            self.audit('inference', observation_sequence=seq, image_sha256=req['image_sha256'],
++                       query_count=len(phrases), error_code=result.get('error_code'),
++                       timing_ms=result.get('timing_ms'),
++                       peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
++            return result
++        finally:
++            self.lock.release()
++
++
++def serve(path, service, actor_gid):
++    server = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
++    server.bind(path)
++    os.chown(path, os.getuid(), actor_gid)
++    os.chmod(path, 0o660)
++    server.listen(4)
++    while True:
++        conn, _ = server.accept()
++        conn.settimeout(50)
++        try:
++            _, peer_uid, _ = struct.unpack('3i', conn.getsockopt(socket.SOL_SOCKET, socket.SO_PEERCRED, 12))
++            with conn.makefile('rb') as stream:
++                line = stream.readline(MAX_LINE + 1)
++            if len(line) > MAX_LINE or not line.endswith(b'\n'):
++                raise ValueError('bounded_request_required')
++            request = json.loads(line)
++            if not isinstance(request, dict):
++                raise ValueError('request_object_required')
++            reply = service.request(request, peer_uid)
++            conn.sendall((json.dumps(reply) + '\n').encode())
++        except (ValueError, TypeError, KeyError, OSError):
++            try:
++                conn.sendall(b'{"status":"unknown","error_code":"invalid_transport"}\n')
++            except OSError:
++                pass
++        finally:
++            conn.close()
++
++
++def main():
++    p = argparse.ArgumentParser()
++    p.add_argument('--socket', required=True)
++    p.add_argument('--worker', required=True)
++    p.add_argument('--unit-id', required=True)
++    p.add_argument('--actor-uid', type=int, required=True)
++    p.add_argument('--audit', required=True)
++    args = p.parse_args()
++    os.umask(0o077)
++    # Read once, hash before executing, and execute those same bytes. A frozen
++    # candidate manifest alone does not authorize candidate code on the host.
++    worker_bytes = Path(args.worker).read_bytes()
++    if hashlib.sha256(worker_bytes).hexdigest() != PINNED_WORKER_SHA256:
++        raise ValueError('LOCAL_MODEL_WORKER_NOT_PINNED')
++    spec = importlib.util.spec_from_file_location('pinned_detector_worker', args.worker)
++    module = importlib.util.module_from_spec(spec)
++    exec(compile(worker_bytes, str(args.worker), 'exec'), module.__dict__)
++    if module.REVISION != REVISION:
++        raise ValueError('model_revision_mismatch')
++    service = ModelService(module.Worker('cuda'), args.unit_id, args.actor_uid, args.audit)
++    serve(args.socket, service, args.actor_uid)
++
++if __name__ == '__main__':
++    main()
+diff --git a/playground/benchmark/navigation/habitat/tests/local-model-runtime.test.mjs b/playground/benchmark/navigation/habitat/tests/local-model-runtime.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/playground/benchmark/navigation/habitat/tests/local-model-runtime.test.mjs
+@@ -0,0 +1,17 @@
++import assert from 'node:assert/strict';
++import {localModelServiceArguments,PINNED_WORKER_SHA256} from '../local-model-runtime.mjs';
++const config={mode:'detector',device:'cuda',transport:'unix-model-v1'};
++const manifest={plugins:[{id:'landmark-grounding',config}],files:{'modules/landmark-grounding/worker.py':PINNED_WORKER_SHA256}};
++const setup={jail:'/tmp/t/j',unit_id:'public-unit',uid:61001};
++const options={here:'/outer/source',out:'/tmp/t/o',environment:{NAVIGATION_GPU_UUID:'GPU-abcd',PATH:'/bin',DEEPSEEK_API_KEY:'private',HABITAT_PRIVATE_CONFIG:'/private/x'},checkFiles:false};
++assert.equal(localModelServiceArguments(null,setup,options),null);
++assert.equal(localModelServiceArguments({plugins:[{id:'landmark-grounding',config:{...config,mode:'reminder_only'}}]},setup,options),null);
++const value=localModelServiceArguments(manifest,setup,options);
++assert.equal(value.socket,'/tmp/t/j/bridge/landmark-model.sock');
++assert.equal(value.env.CUDA_VISIBLE_DEVICES,'GPU-abcd');
++assert.equal(value.env.DEEPSEEK_API_KEY,undefined);assert.equal(value.env.HABITAT_PRIVATE_CONFIG,undefined);
++assert.throws(()=>localModelServiceArguments(manifest,setup,{...options,environment:{}}),/GPU_BINDING/);
++assert.throws(()=>localModelServiceArguments({...manifest,files:{}},setup,options),/NOT_FROZEN/);
++assert.throws(()=>localModelServiceArguments({...manifest,plugins:[{id:'other',config}]},setup,options),/DECLARATION/);
++assert.throws(()=>localModelServiceArguments({...manifest,files:{'modules/landmark-grounding/worker.py':'a'.repeat(64)}},setup,options),/NOT_PINNED/);
++console.log(JSON.stringify({passed:9,transport:'unix-model-v1',gpu_execution:false}));
+diff --git a/playground/benchmark/navigation/habitat/tests/socket-service-integration.py b/playground/benchmark/navigation/habitat/tests/socket-service-integration.py
+new file mode 100644
+--- /dev/null
++++ b/playground/benchmark/navigation/habitat/tests/socket-service-integration.py
+@@ -0,0 +1,55 @@
++"""Actual Unix socket CPU transport and teardown; fixture-only, no ML imports."""
++import base64
++import hashlib
++import json
++import os
++from pathlib import Path
++import socket
++import subprocess
++import sys
++import tempfile
++import time
++
++with tempfile.TemporaryDirectory(prefix='lms-') as d:
++    root=Path(d); worker=root/'worker.py'
++    worker.write_text('''REVISION="a2bb814dd30d776dcf7e30523b00659f4f141c71"
++class Worker:
++ def __init__(self,device):pass
++ def load(self):pass
++ def request(self,req):
++  return {"request_id":req["request_id"],"model_revision":REVISION,"width":req["width"],"height":req["height"],"results":[{"phrase":p,"boxes":[]} for p in req["phrases"]]}
++''')
++    path=root/'model.sock'
++    service=Path(__file__).parents[1]/'local-model-service.py'
++    # CPU fixture uses a temporary service copy with a fixture hash. Production
++    # has no command-line/env option to relax its reviewed worker pin.
++    fixture_service=root/'fixture-service.py'
++    fixture_service.write_text(service.read_text().replace(
++      "b56bd1bde2bbbfa4b634755648ca0f58ae6e551b93dc12631409494ed482eed7",
++      hashlib.sha256(worker.read_bytes()).hexdigest()))
++    service=fixture_service
++    child=subprocess.Popen([sys.executable,str(service),'--socket',str(path),'--worker',str(worker),
++      '--unit-id','unit','--actor-uid',str(os.getuid()),'--audit',str(root/'cost.jsonl')],stdout=subprocess.PIPE,stderr=subprocess.PIPE)
++    def exchange(req):
++        with socket.socket(socket.AF_UNIX) as c:
++            c.settimeout(2);c.connect(str(path));c.sendall((json.dumps(req)+'\n').encode())
++            with c.makefile('rb') as f:return json.loads(f.readline())
++    try:
++        for _ in range(100):
++            if path.exists():break
++            if child.poll() is not None:raise RuntimeError(child.stderr.read().decode())
++            time.sleep(.02)
++        assert exchange({'operation':'status','request_id':1})['status']=='ready'
++        data=b'caller public bytes'
++        req={'request_id':2,'session_id':'s','unit_id':'unit','observation_sequence':1,
++          'image_base64':base64.b64encode(data).decode(),'image_sha256':hashlib.sha256(data).hexdigest(),
++          'width':1,'height':1,'phrases':['door']}
++        reply=exchange(req);assert reply['session_id']=='s' and reply['results']==[{'phrase':'door','boxes':[]}]
++        assert exchange({**req,'request_id':3})['cache_hit'] is True
++        assert exchange({**req,'unit_id':'private-other'})['error_code']=='scope_mismatch'
++        assert exchange({**req,'path':'/private'})['error_code']=='invalid_request_fields'
++        assert 'caller public bytes' not in (root/'cost.jsonl').read_text()
++    finally:
++        child.terminate();child.wait(timeout=3)
++    assert child.poll() is not None
++    print(json.dumps({'passed':6,'socket_transport':'real_AF_UNIX_SO_PEERCRED','process_released':True,'gpu_execution':False}))
+diff --git a/playground/benchmark/navigation/habitat/tests/test_local_model_service.py b/playground/benchmark/navigation/habitat/tests/test_local_model_service.py
+new file mode 100644
+--- /dev/null
++++ b/playground/benchmark/navigation/habitat/tests/test_local_model_service.py
+@@ -0,0 +1,132 @@
++import base64
++import hashlib
++import importlib.util
++import json
++import os
++from pathlib import Path
++import tempfile
++import time
++import unittest
++from unittest.mock import patch
++
++spec = importlib.util.spec_from_file_location('service', Path(__file__).parents[1] / 'local-model-service.py')
++m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
++
++class FakeWorker:
++    def load(self): pass
++    def request(self, req):
++        return {'request_id':req['request_id'], 'model_revision':m.REVISION, 'results':[{'phrase':p,'boxes':[]} for p in req['phrases']], 'timing_ms':{'inference':1}}
++
++class ServiceTests(unittest.TestCase):
++    def setUp(self):
++        self.tmp = tempfile.TemporaryDirectory()
++        self.service = m.ModelService(FakeWorker(), 'unit', 1234, str(Path(self.tmp.name)/'audit'))
++        for _ in range(100):
++            if self.service.status != 'warming': break
++            time.sleep(.001)
++        data=b'public-test-image'
++        self.req = {'request_id':1, 'image_base64':base64.b64encode(data).decode(),
++          'image_sha256':hashlib.sha256(data).hexdigest(),'width':1,'height':1,'phrases':['door'],
++          'session_id':'session','unit_id':'unit','observation_sequence':4}
++    def tearDown(self): self.tmp.cleanup()
++    def request(self, **changes): return self.service.request({**self.req, **changes},1234)
++    def test_binding_and_monotone(self):
++        reply=self.request(); self.assertEqual(reply['session_id'],'session')
++        self.assertNotIn('error_code',reply)
++        self.assertEqual(self.request(session_id='other')['error_code'],'session_mismatch')
++        self.assertEqual(self.request(unit_id='other')['error_code'],'scope_mismatch')
++        self.assertEqual(self.request(observation_sequence=3)['error_code'],'stale_observation')
++    def test_peer_and_host_path_rejection(self):
++        self.assertEqual(self.service.request(self.req,999)['error_code'],'actor_identity_mismatch')
++        self.assertEqual(self.request(path='/private/receipt')['error_code'],'invalid_request_fields')
++        self.assertEqual(self.service.request({'request_id':2,'operation':'status','image_base64':'x'},1234)['error_code'],'status_model_only_required')
++    def test_hash_validation_does_not_bind_or_spend(self):
++        self.assertEqual(self.request(image_sha256='0'*64)['error_code'],'image_hash_or_size_mismatch')
++        self.assertIsNone(self.service.session_id)
++        self.assertEqual(len(self.service.combinations),0)
++        self.assertEqual(self.request(image_base64='bad?')['error_code'],'invalid_image_encoding')
++    def test_budget_and_cache_identity(self):
++        self.assertNotIn('error_code',self.request(phrases=['door','chair','table']))
++        self.assertTrue(self.request(phrases=['door'])['cache_hit'])
++        self.assertEqual(self.request(width=2)['error_code'],'cached_dimension_mismatch')
++        self.assertNotIn('error_code',self.request(phrases=['lamp']))
++        self.assertEqual(self.request(phrases=['sofa'])['error_code'],'sparse_budget_exhausted')
++    def test_unknown_startup_and_busy_no_budget(self):
++        self.service.status='warming'
++        self.assertEqual(self.request()['error_code'],'model_warming')
++        self.service.status='ready'; self.service.lock.acquire()
++        try: self.assertEqual(self.request()['error_code'],'model_busy')
++        finally: self.service.lock.release()
++        self.assertEqual(len(self.service.combinations),0)
++    def test_audit_contains_cost_but_no_pixels_or_queries(self):
++        self.request()
++        audit=Path(self.tmp.name,'audit').read_text()
++        self.assertNotIn(self.req['image_base64'],audit)
++        self.assertNotIn('door',audit)
++        self.assertIn('timing_ms',audit)
++
++    def test_same_sequence_cannot_change_image_hash(self):
++        self.request()
++        data=b'new RGB bytes'
++        changes=dict(image_base64=base64.b64encode(data).decode(),image_sha256=hashlib.sha256(data).hexdigest())
++        self.assertEqual(self.request(**changes)['error_code'],'observation_hash_changed')
++        self.assertNotIn('error_code',self.request(observation_sequence=5,**changes))
++
++    def test_worker_output_allowlist_excludes_private_metadata(self):
++        def request(req):
++            return {'model_revision':m.REVISION,'private_body':'PRIVATE','route':'PRIVATE','receipt':'PRIVATE',
++                    'results':[{'phrase':p,'receipt':'PRIVATE','boxes':[{'xyxy':[0,0,1,1],'score':.9,'route':'PRIVATE'}]} for p in req['phrases']],
++                    'timing_ms':{'inference':1,'route':'PRIVATE','total':float('nan')}}
++        self.service.worker.request=request
++        reply=self.request()
++        self.assertNotIn('PRIVATE',json.dumps(reply))
++        self.assertEqual(reply['results'][0]['boxes'][0],{'xyxy':[0,0,1,1],'score':.9})
++        self.assertEqual(reply['timing_ms'],{'inference':1})
++        self.assertNotIn('PRIVATE',Path(self.tmp.name,'audit').read_text())
++
++    def test_worker_exception_first_failure_and_no_automatic_retry(self):
++        calls=[]
++        def request(req):
++            calls.append(req)
++            raise RuntimeError('/private/receipt secret')
++        self.service.worker.request=request
++        self.assertEqual(self.request()['error_code'],'worker_failed')
++        self.assertEqual(self.request()['error_code'],'model_failed')
++        self.assertEqual(len(calls),1)
++        self.assertEqual(self.service.first_failure,'RuntimeError')
++        self.assertNotIn('/private',Path(self.tmp.name,'audit').read_text())
++
++    def test_invalid_worker_boxes_revision_and_prose_rejected(self):
++        for output in ({'model_revision':'other','results':[]},
++                       {'model_revision':m.REVISION,'results':[{'phrase':'door','boxes':[{'xyxy':[0,0,2,1],'score':.9}]}]},
++                       {'model_revision':m.REVISION,'results':[{'phrase':'door','boxes':[{'xyxy':[0,0,1,1],'score':float('nan')}]}]}):
++            self.service.worker.request=lambda req,output=output:output
++            self.assertEqual(self.request()['error_code'],'worker_protocol_mismatch')
++            self.assertEqual(self.request()['error_code'],'model_failed')
++            self.assertEqual(self.service.first_failure,'worker_protocol_mismatch')
++            # Each output case is a separate fixture lifecycle.
++            self.service.status='ready'; self.service.first_failure=None
++        self.service.worker.request=lambda req:{'model_revision':m.REVISION,'error_code':'/private/path secret'}
++        self.assertEqual(self.request()['error_code'],'worker_model_error')
++        self.assertEqual(self.service.first_failure,'worker_model_error')
++
++    def test_request_id_and_extra_private_fields_rejected(self):
++        for value in (True,-1,2**53,'id'):
++            self.assertEqual(self.request(request_id=value)['error_code'],'invalid_request_id')
++        for field in ('body','receipt','route','score','model_credentials'):
++            self.assertEqual(self.request(**{field:'private'})['error_code'],'invalid_request_fields')
++
++    def test_unreviewed_worker_rejected_before_execution(self):
++        root=Path(self.tmp.name); sentinel=root/'executed'
++        worker=root/'worker.py'
++        worker.write_text('from pathlib import Path\nPath('+repr(str(sentinel))+').touch()\n')
++        argv=['service','--worker',str(worker),'--socket',str(root/'s'),
++              '--unit-id','unit','--actor-uid','1234','--audit',str(root/'a')]
++        previous_umask=os.umask(0o077)
++        try:
++            with patch('sys.argv',argv), self.assertRaisesRegex(ValueError,'WORKER_NOT_PINNED'):
++                m.main()
++        finally: os.umask(previous_umask)
++        self.assertFalse(sentinel.exists())
++
++if __name__=='__main__': unittest.main()
+diff --git a/playground/benchmark/navigation/habitat/trial-worker.mjs b/playground/benchmark/navigation/habitat/trial-worker.mjs
+--- a/playground/benchmark/navigation/habitat/trial-worker.mjs
++++ b/playground/benchmark/navigation/habitat/trial-worker.mjs
+@@ -15,6 +15,7 @@
+ import {candidatePlugins} from '../candidate-plugins.mjs';
+ import { createTrialProxy } from './trial-proxy.mjs';
+ import { memoryGatewayArguments } from './memory-runtime.mjs';
++import { localModelServiceArguments } from './local-model-runtime.mjs';
+ import { recoverFinalizedTimeout, verifyModelBinding } from './timeout-finalization.mjs';
+ 
+ const here = dirname(fileURLToPath(import.meta.url)), repo = resolve(here, '../../../..');
+@@ -22,26 +23,41 @@
+   const temporary = `${path}.${process.pid}.tmp`;
+   writeFileSync(temporary, JSON.stringify(data, null, 2) + '\n', { mode: 0o600 }); renameSync(temporary, path);
+ };
+-let ownedProcessGroup = false;
+-async function stop(child, grace = 3000) {
+-  if (!child || child.exitCode !== null || child.signalCode !== null) return;
+-  try { child.sharedGroup ? child.kill('SIGTERM') : process.kill(-child.pid, 'SIGTERM'); } catch {}
+-  await Promise.race([new Promise(r => child.once('exit', r)), delay(grace)]);
+-  if (child.exitCode === null && child.signalCode === null) try { child.sharedGroup ? child.kill('SIGKILL') : process.kill(-child.pid, 'SIGKILL'); } catch {}
+-  await Promise.race([new Promise(r => child.once('exit', r)), delay(1000)]);
+-}
+-function start(command, args, options = {}) {
+-  const child = spawn(command, args, { detached: !ownedProcessGroup, env: process.env, stdio: ['ignore', 'pipe', 'pipe'], ...options });
+-  child.sharedGroup = ownedProcessGroup;
++export async function stopProcess(child, grace = 3000) {
++  if (!child || child.startError || child.cleanupStarted) return;
++  child.cleanupStarted = true;
++  // A detached leader may have exited while descendants still own its group.
++  // Shared groups belong to the outer executor; never signal that entire group.
++  const alive = () => {
++    if (child.sharedGroup) return child.exitCode === null && child.signalCode === null;
++    try { process.kill(-child.pid, 0); return true; } catch (error) { return error.code === 'EPERM'; }
++  };
++  const signal = value => { try { child.sharedGroup ? child.kill(value) : process.kill(-child.pid, value); } catch {} };
++  if (!alive()) return;
++  signal('SIGTERM');
++  const deadline = Date.now() + grace;
++  while (alive() && Date.now() < deadline) await delay(20);
++  if (alive()) signal('SIGKILL');
++  const killDeadline = Date.now() + 1000;
++  while (alive() && Date.now() < killDeadline) await delay(20);
++}
++export function startProcess(command, args, options = {}, sharedGroup = false) {
++  const child = spawn(command, args, { detached: !sharedGroup, env: process.env, stdio: ['ignore', 'pipe', 'pipe'], ...options });
++  child.sharedGroup = sharedGroup;
+   child.captured = '';
+-  child.stdout.on('data', b => { child.captured = (child.captured + b).slice(-32000); });
+-  child.stderr.on('data', b => { child.captured = (child.captured + b).slice(-32000); });
++  child.firstCaptured = '';
++  const capture = b => {
++    child.firstCaptured = (child.firstCaptured + b).slice(0, 32000);
++    child.captured = (child.captured + b).slice(-32000);
++  };
++  child.stdout.on('data', capture);
++  child.stderr.on('data', capture);
+   child.on('error', error => { child.startError = error.code ?? 'PROCESS_START_ERROR'; });
+   return child;
+ }
+-async function command(command, args, signal) {
+-  const child = start(command, args);
+-  const abort = () => { void stop(child); };
++async function runCommand(command, args, signal, sharedGroup) {
++  const child = startProcess(command, args, {}, sharedGroup);
++  const abort = () => { void stopProcess(child); };
+   signal?.addEventListener('abort', abort, { once: true });
+   try {
+     await new Promise((resolve, reject) => {
+@@ -55,14 +71,17 @@
+ export async function runWorker(args, lifecycle = {}) {
+   if (args.length !== 2) throw new Error('Usage: native-trial.mjs PRIVATE_TRIAL_JSON PRIVATE_OUTPUT_DIR');
+   process.umask(0o077);
+-  ownedProcessGroup = lifecycle.ownedProcessGroup === true;
++  const ownedProcessGroup = lifecycle.ownedProcessGroup === true;
++  const start = (command, args, options) => startProcess(command, args, options, ownedProcessGroup);
++  const command = (command, args, signal) => runCommand(command, args, signal, ownedProcessGroup);
++  const stop = stopProcess;
+   const configPath = resolve(args[0]), out = resolve(args[1]), instance = join(out, 'instance'), trial = JSON.parse(readFileSync(configPath));
+   const { totalMs } = (lifecycle.validateLaunch ?? validateLaunch)(trial);
+   if (existsSync(out)) throw new Error('TRIAL_OUTPUT_MUST_BE_NEW');
+   mkdirSync(dirname(out), { recursive: true, mode: 0o700 });
+   mkdirSync(out, { mode: 0o700 });
+   const hard = new AbortController(), children = [];
+-  let admin, client, session, capture, setup, result, receipt = { trial_id: trial.trial_id, unit_id: trial.unit_id,
++  let admin, client, session, capture, setup, result, actorProcess, localModelProcess, receipt = { trial_id: trial.trial_id, unit_id: trial.unit_id,
+     candidate_id: trial.candidate_id, model: trial.model, attempt: trial.attempt, suite: trial.suite,
+     scored: trial.scored, status: 'infra_failure', admitted: false, released: false,
+     started_at: new Date().toISOString(), job_id: process.env.NAVIGATION_SCHEDULER_JOB_ID,
+@@ -81,6 +100,8 @@
+     setup = JSON.parse(readFileSync(join(instance, 'setup.json')));
+     const instructions = readFileSync(setup.prompt_path, 'utf8');
+     if (sha256(instructions) !== setup.prompt_sha256) throw new Error('CANDIDATE_PROMPT_CHANGED');
++    // Fail fixed-runtime/GPU binding before cloud proxy or private services.
++    const localModel = localModelServiceArguments(trial.candidate_manifest, setup, {here, out, environment: process.env});
+     const credential = 'nav-trial-' + randomBytes(24).toString('hex');
+     const modelRoute = navigationRoute(trial.model, trial.model_route);
+     receipt.provider = modelRoute.provider;
+@@ -114,7 +135,13 @@
+       { env: { ...process.env, PYTHONPATH: process.env.HABITAT_EXTRA_PYTHONPATH } }); children.push(bodyProcess);
+     const memoryProcess = start(process.env.MEMORY_PYTHON, memoryGatewayArguments(join(instance, 'memory-config.json')),
+       { env: { ...process.env, PYTHONPATH: process.env.MEMORY_EXTRA_PYTHONPATH, YOLO_CONFIG_DIR: join(out, 'yolo'), MPLCONFIGDIR: join(out, 'matplotlib') } }); children.push(memoryProcess);
+-    while (!existsSync(join(setup.jail, 'bridge/body.sock')) || !existsSync(join(setup.jail, 'bridge/memory.sock'))) {
++    if (localModel) {
++      const modelProcess = localModelProcess = start(localModel.command, localModel.args, {env: localModel.env});
++      children.push(modelProcess);
++      receipt.local_model_service = {kind: 'grounding-dino-tiny-v1', transport: 'unix-model-v1', readiness: 'asynchronous'};
++    }
++    while (!existsSync(join(setup.jail, 'bridge/body.sock')) || !existsSync(join(setup.jail, 'bridge/memory.sock')) ||
++           (localModel && !existsSync(localModel.socket))) {
+       startup.throwIfAborted();
+       if (children.some(c => c.startError || c.exitCode !== null || c.signalCode !== null)) throw new Error('PRIVATE_SERVICE_START_FAILED');
+       await delay(250, undefined, { signal: startup });
+@@ -124,7 +151,7 @@
+     await command(process.env.HABITAT_PYTHON, [...guard, '--profile', 'navigation', '--from-default-profile', 'web', '--dump-config'], startup);
+     const server = http.createServer(); await new Promise(r => server.listen(0, '127.0.0.1', r));
+     const port = server.address().port; await new Promise(r => server.close(r));
+-    const dsh = start(process.env.HABITAT_PYTHON, [...guard, '--profile', 'navigation', '--patch', '/profile/navigation.patch.yml', '--port', String(port), '--no-open']); children.push(dsh);
++    const dsh = actorProcess = start(process.env.HABITAT_PYTHON, [...guard, '--profile', 'navigation', '--patch', '/profile/navigation.patch.yml', '--port', String(port), '--no-open']); children.push(dsh);
+     let url;
+     while (!(url = dshWebUrlFromOutput(dsh.captured))) {
+       startup.throwIfAborted();
+@@ -150,6 +177,7 @@
+     receipt.status = hard.signal.aborted ? 'cancelled' : 'infra_failure';
+     // Error prose can contain private data. Retain only a bounded symbolic class.
+     receipt.error = /^[A-Z_0-9]+$/.test(error.message ?? '') ? error.message : error.name;
++    receipt.first_failure = {code: receipt.error, phase: 'trial_worker'};
+     if(error.navigationFailurePhase==='body_status_poll')receipt.failure_phase=error.navigationFailurePhase;
+   } finally {
+     // Mark our own shutdown before cancelling DSH closes its HTTP connection;
+@@ -158,12 +186,20 @@
+     if (client && session) await client.cancel(session.sessionId).catch(() => {});
+     client?.close();
+     // Stop native actor first; then finalize the private evaluator and services.
+-    if (children.length > 2) await stop(children[2]);
++    await stop(actorProcess);
+     if (admin) try {
+       receipt.body_receipt = await admin.request('finish', { reason: receipt.status === 'timeout' ? 'timeout' : 'native_trial_end' });
+       receipt.admitted = receipt.body_receipt.admitted; receipt.released = receipt.body_receipt.released;
+     } catch { receipt.release_error = 'ADMIN_FINISH_UNAVAILABLE'; }
+-    for (const child of children.slice(0, 2)) await stop(child);
++    for (const child of children) if (child !== actorProcess) await stop(child);
++    if (localModelProcess) {
++      receipt.local_model_service.process_released = localModelProcess.exitCode !== null || localModelProcess.signalCode !== null;
++      receipt.local_model_service.exit_code = localModelProcess.exitCode;
++      receipt.local_model_service.signal = localModelProcess.signalCode;
++      const costs = join(out, 'local-model-cost.jsonl');
++      receipt.local_model_service.costs = existsSync(costs) ? readFileSync(costs, 'utf8').trim().split('\n').filter(Boolean).map(line=>{try{return JSON.parse(line);}catch{return {event:'invalid_cost_receipt'};}}) : [];
++      if (localModelProcess.firstCaptured) writeFileSync(join(out,'local-model-first-error.private.log'), localModelProcess.firstCaptured, {mode:0o600});
++    }
+     if (capture) await capture.close();
+     // Backend may have self-finalized at wall limit and removed the socket.
+     const trace = join(instance, 'body-trace.private.jsonl');
+@@ -183,7 +219,7 @@
+     receipt.prompt_wire_verified = receipt.wire.some(w => w.candidate_instructions_present);
+     if (existsSync(out)) {
+       try { await command(process.env.HABITAT_PYTHON, [lifecycle.setupScript ?? join(here, 'trial_setup.py'), '--verify', configPath], AbortSignal.timeout(10000)); receipt.inputs_unchanged = true; }
+-      catch { receipt.inputs_unchanged = false; receipt.status = 'integrity_failure'; }
++      catch { receipt.inputs_unchanged = false; receipt.status = 'integrity_failure'; receipt.first_failure ??= {code:'INPUT_VERIFICATION_FAILED', phase:'cleanup'}; }
+       if (receipt.status === 'completed' && (!receipt.model_binding_verified || !receipt.prompt_wire_verified || !receipt.released)) receipt.status = 'integrity_failure';
+       receipt.finalization_runtime={version:'terminal-cleanup-model-binding-v1',sha256:sha256(readFileSync(join(here,'timeout-finalization.mjs')))};
+       recoverFinalizedTimeout(receipt,{hardAborted:hard.signal.aborted});
+diff --git a/tools/self_evolution/__main__.py b/tools/self_evolution/__main__.py
+--- a/tools/self_evolution/__main__.py
++++ b/tools/self_evolution/__main__.py
+@@ -38,11 +38,17 @@
+     p = commands.add_parser('report');p.add_argument('--doc', required=True);p.add_argument('--interval-seconds', type=int, default=14400)
+     from .native_tools import parser as native_parser
+     native_parser(commands)
++    from .condition_epoch import parser as epoch_parser
++    epoch_parser(commands)
+     args = parser.parse_args(argv)
+     if args.command == 'init':
+         initialize(args.root, read(args.config));print('Initialized; no work executed');return 0
+     if not (args.root / 'evolution.json').exists():
+         parser.error('Initialize a new v2 run; legacy data is not a writable queue')
++    if args.command == 'condition-epoch':
++        from .condition_epoch import run
++        print(dump(run(args.root, args)))
++        return 0  # No Store, publish(), config rewrite or scheduler activation.
+     if args.command == 'watchdog':
+         print(dump({'deadline_enforced': watchdog(args.root)}));return 0
+     if args.command == 'disable-budgets':
+diff --git a/tools/self_evolution/condition_epoch.py b/tools/self_evolution/condition_epoch.py
+new file mode 100644
+--- /dev/null
++++ b/tools/self_evolution/condition_epoch.py
+@@ -0,0 +1,162 @@
++"""Immutable preparation API, deliberately not a scientific admission API.
++
++The current scheduler/evaluator use one global foundation. A prepared epoch
++must never be interpreted as permission to register, dispatch, or select.
++No Store is opened by this module: legacy SQLite and projections are untouched.
++"""
++from copy import deepcopy
++import fcntl
++from functools import wraps
++import hashlib
++import json
++import os
++from pathlib import Path
++import re
++import tempfile
++
++from .candidate_scope import conditions_snapshot, required_scopes
++
++VERSION = 'condition-epoch-preparation-v1'
++BLOCK = 'CONDITION_EPOCH_ADMISSION_UNSUPPORTED'
++
++
++def encoded(value):
++    return json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()
++
++
++def digest(value):
++    return hashlib.sha256(encoded(value)).hexdigest()
++
++
++def directory(root):
++    return Path(root) / 'condition-epochs'
++
++
++def validate_id(epoch_id):
++    if not isinstance(epoch_id, str) or not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}', epoch_id):
++        raise ValueError('CONDITION_EPOCH_ID_INVALID')
++
++
++def inspect(root, epoch_id):
++    validate_id(epoch_id)
++    record = json.loads((directory(root) / (epoch_id + '.json')).read_text())
++    checksum = record.pop('record_sha256')
++    if digest(record) != checksum or record['epoch_id'] != epoch_id or record['version'] != VERSION:
++        raise ValueError('CONDITION_EPOCH_RECORD_CHANGED')
++    return {**record, 'record_sha256': checksum}
++
++
++def list_epochs(root):
++    return [inspect(root, p.stem) for p in sorted(directory(root).glob('*.json'))]
++
++
++def serialized_prepare(function):
++    @wraps(function)
++    def locked(root, *args, **kwargs):
++        folder = directory(root)
++        folder.mkdir(exist_ok=True, mode=0o700)
++        with (folder / '.prepare.lock').open('a') as stream:
++            fcntl.flock(stream, fcntl.LOCK_EX)
++            return function(root, *args, **kwargs)
++    return locked
++
++
++@serialized_prepare
++def prepare(root, epoch_id, *, common_runtime_sha256, runtime_revisions, baseline_id, control_id):
++    """Capture hashes of inherited frozen conditions plus an explicit foundation.
++
++    Only runtime identities are proposal inputs. The record carries no full
++    config, credentials, cohorts, scores, task IDs or inherited baseline rows.
++    Publication uses exclusive link creation, so an epoch cannot be overwritten.
++    """
++    validate_id(epoch_id)
++    for identifier in (baseline_id, control_id):
++        validate_id(identifier)
++    config = json.loads((Path(root) / 'evolution.json').read_text())
++    scopes = required_scopes(config)
++    if not isinstance(common_runtime_sha256, str) or not re.fullmatch(r'[a-f0-9]{64}', common_runtime_sha256):
++        raise ValueError('CONDITION_EPOCH_SOURCE_HASH_REQUIRED')
++    if common_runtime_sha256 == config['algorithm'].get('common_runtime_sha256'):
++        raise ValueError('CONDITION_EPOCH_NEW_FOUNDATION_REQUIRED')
++    if not isinstance(runtime_revisions, dict) or set(runtime_revisions) != set(scopes) or any(not isinstance(v, str) or not re.fullmatch(r'[a-zA-Z0-9_.-]{1,160}', v) for v in runtime_revisions.values()):
++        raise ValueError('CONDITION_EPOCH_EXACT_RUNTIME_SCOPES_REQUIRED')
++    old_baseline = config['algorithm'].get('baseline_candidate_id')
++    if baseline_id == control_id or old_baseline in (baseline_id, control_id) or any((Path(root) / 'candidates' / c).exists() for c in (baseline_id, control_id)):
++        raise ValueError('CONDITION_EPOCH_FRESH_BASELINE_CONTROL_REQUIRED')
++    inherited = {s: conditions_snapshot(config, s) for s in scopes}
++    proposed = deepcopy(config)
++    proposed['algorithm']['common_runtime_sha256'] = common_runtime_sha256
++    for s in scopes:
++        proposed['search']['scopes'][s]['runtime_revision'] = runtime_revisions[s]
++    target = {s: conditions_snapshot(proposed, s) for s in scopes}
++    # No implicit executor rewrite. Its runtime_foundation may still name the
++    # old revision; activation must reconcile it under an isolated evaluator.
++    identity = digest(target)
++    folder = directory(root)
++    folder.mkdir(exist_ok=True, mode=0o700)
++    for old in list_epochs(root):
++        if old['epoch_id'] == epoch_id or old['conditions_sha256'] == identity:
++            raise ValueError('CONDITION_EPOCH_ALREADY_PREPARED')
++    record = {'version': VERSION, 'epoch_id': epoch_id, 'parent': 'legacy_snapshot',
++              'state': 'prepared_engineering_only', 'admission_enabled': False,
++              'activation_blocker': BLOCK, 'inherited_conditions': inherited,
++              'conditions': target, 'conditions_sha256': identity,
++              'baseline_id': baseline_id, 'control_id': control_id,
++              'baseline_obligations': {'reuse_legacy_measurements': False,
++                  'order': ['new_baseline_dev', 'new_baseline_selection_sealed', 'new_control_dev', 'new_candidates_dev'],
++                  'control_selection': 'only_in_frozen_shortlist', 'selection_opened': False},
++              'required_isolation': ['epoch_bound_candidate_capture', 'epoch_bound_task_dispatch',
++                  'immutable_measurement_join', 'epoch_baseline_gate', 'epoch_selection_seal',
++                  'shared_run_gpu_admission', 'isolated_runtime_foundation_executor']}
++    record['record_sha256'] = digest(record)
++    fd, temporary = tempfile.mkstemp(prefix='.prepare-', dir=folder)
++    try:
++        with os.fdopen(fd, 'wb') as stream:
++            stream.write(encoded(record) + b'\n')
++            stream.flush()
++            os.fsync(stream.fileno())
++        try:
++            os.link(temporary, folder / (epoch_id + '.json'))
++            directory_fd = os.open(folder, os.O_RDONLY | os.O_DIRECTORY)
++            try:
++                os.fsync(directory_fd)
++            finally:
++                os.close(directory_fd)
++        except FileExistsError:
++            raise ValueError('CONDITION_EPOCH_ALREADY_PREPARED') from None
++    finally:
++        os.unlink(temporary)
++    return record
++
++
++def require_admission(epoch_id):
++    if epoch_id is not None:
++        raise ValueError(BLOCK)
++
++
++def parser(commands):
++    p = commands.add_parser('condition-epoch')
++    sub = p.add_subparsers(dest='epoch_command', required=True)
++    sub.add_parser('list')
++    for action in ('inspect', 'activate', 'enqueue'):
++        q = sub.add_parser(action)
++        q.add_argument('--id', required=True)
++    q = sub.add_parser('prepare')
++    q.add_argument('--id', required=True)
++    q.add_argument('--source-sha256', required=True)
++    q.add_argument('--runtime-revisions', required=True, help='JSON file: exact scope to revision mapping')
++    q.add_argument('--baseline-id', required=True)
++    q.add_argument('--control-id', required=True)
++
++
++def run(root, args):
++    if args.epoch_command == 'list':
++        return list_epochs(root)
++    if args.epoch_command == 'prepare':
++        return prepare(root, args.id, common_runtime_sha256=args.source_sha256,
++                       runtime_revisions=json.loads(Path(args.runtime_revisions).read_text()),
++                       baseline_id=args.baseline_id, control_id=args.control_id)
++    record = inspect(root, args.id)
++    if args.epoch_command in {'activate', 'enqueue'}:
++        require_admission(args.id)
++    return record
+diff --git a/tools/self_evolution/store.py b/tools/self_evolution/store.py
+--- a/tools/self_evolution/store.py
++++ b/tools/self_evolution/store.py
+@@ -123,6 +123,9 @@
+ 
+     def enqueue(self, kind, spec, *, scope='', candidate_id=None, dependencies=(),
+                 dedupe_key=None, priority=0, max_attempts=2):
++        from .condition_epoch import require_admission
++        if isinstance(spec, dict):
++            require_admission(spec.get('condition_epoch'))
+         if dedupe_key:
+             old = self.db.execute('SELECT id FROM tasks WHERE dedupe_key=?', (dedupe_key,)).fetchone()
+             if old:return old[0]  # A repeated event must not enqueue an orphan paid smoke.
+@@ -231,6 +234,9 @@
+         this for its fixed CPU diagnostic and native-message specs so the incident
+         reservation and task become durable together, without nested transactions.
+         """
++        from .condition_epoch import require_admission
++        if isinstance(spec, dict):
++            require_admission(spec.get('condition_epoch'))
+         if not self.db.in_transaction:
+             raise ValueError('Task insertion requires an active transaction')
+         if kind not in KINDS or not isinstance(spec, dict) or not 1 <= max_attempts <= 20:
+@@ -248,7 +254,9 @@
+         self.event('task_created', identifier, kind=kind, scope=scope)
+         return identifier
+ 
+-    def add_candidate(self, identifier, artifact, *, scope=None, parent_id=None, proposal='Seed'):
++    def add_candidate(self, identifier, artifact, *, scope=None, parent_id=None, proposal='Seed', condition_epoch=None):
++        from .condition_epoch import require_admission
++        require_admission(condition_epoch)
+         from .candidate_scope import SHARED_SCOPE, is_shared, required_scopes, conditions_snapshot
+         config=json.loads((self.root/'evolution.json').read_text()) if (self.root/'evolution.json').exists() else {}
+         shared=is_shared(config)
+diff --git a/tools/self_evolution/tests/__main__.py b/tools/self_evolution/tests/__main__.py
+--- a/tools/self_evolution/tests/__main__.py
++++ b/tools/self_evolution/tests/__main__.py
+@@ -143,7 +143,7 @@
+     'tree': 'shared_tree candidate_scope algorithm_coverage pipeline tree_campaign tree_missing_recovery tree_unstarted_restoration proposal_visibility capacity_policy',
+     'capacity': 'capacity_policy resource_policy',
+     'recovery': 'recovery smoke_recovery collected_result_recovery remote_reconciliation',
+-    'infra': 'worker scheduler native_deployment publication_handoff infra_revision infra_state resource_policy resource_manifest resource_preflight system_entry',
++    'infra': 'worker structured_engineering scheduler native_deployment publication_handoff infra_revision infra_state resource_policy resource_manifest resource_preflight system_entry condition_epoch',
+     'smoke': 'smoke_adapter smoke_controller smoke_lifecycle smoke_provenance smoke_runtime smoke_worker native_contract integration_review',
+     'adapters': 'native_adapter habitat_adapter habitat_bootstrap habitat_material_repair habitat_render_probe habitat_transport public_depth_evidence',
+     'memory': 'memory memory_accounting',
+diff --git a/tools/self_evolution/tests/test_condition_epoch.py b/tools/self_evolution/tests/test_condition_epoch.py
+new file mode 100644
+--- /dev/null
++++ b/tools/self_evolution/tests/test_condition_epoch.py
+@@ -0,0 +1,109 @@
++"""Temporary-run API contracts; never opens a production store."""
++import contextlib
++from concurrent.futures import ThreadPoolExecutor
++import io
++import json
++from pathlib import Path
++import unittest
++from unittest.mock import patch
++
++from tools.self_evolution import condition_epoch as epoch
++from tools.self_evolution.__main__ import main
++from tools.self_evolution.tests import test_shared_tree
++
++
++class EpochTests(unittest.TestCase):
++    def setUp(self):
++        test_shared_tree.TreeTests.setUp(self)
++        self.arguments = dict(common_runtime_sha256='b'*64, runtime_revisions={'a':'new-r1','b':'new-r1'}, baseline_id='new-B0', control_id='new-R')
++
++    def test_prepare_preserves_all_legacy_rows_and_config_and_bindings(self):
++        from tools.self_evolution import tree_search as tree
++        (self.src / 'prompt.md').write_text('closed historical CPU fixture')
++        self.store.add_candidate('closed-old', self.src, parent_id='B0')
++        (self.src / 'prompt.md').write_text('dormant historical CPU fixture')
++        self.store.add_candidate('dormant-old', self.src, parent_id='B0')
++        tree.set_node(self.store, self.cfg, 'dormant-old', 'dormant', 'CPU historical fixture')
++        # Only this temporary fixture creates historical terminal rows directly.
++        self.store.db.execute("UPDATE candidates SET status='closed' WHERE id='closed-old'")
++        test_shared_tree.TreeTests.result(self, 'B0', 'a', 'a0', success=True)
++        test_shared_tree.TreeTests.result(self, 'closed-old', 'a', 'a1', success=False)
++        self.store.set_meta('pipeline_shortlist', {'sealed': True, 'candidate_ids': ['B0']})
++        before = list(self.store.db.iterdump())
++        config = (self.root/'evolution.json').read_bytes()
++        record = epoch.prepare(self.root, 'engineering-r1', **self.arguments)
++        self.assertEqual(list(self.store.db.iterdump()), before)
++        self.assertEqual((self.root/'evolution.json').read_bytes(), config)
++        self.assertFalse(record['admission_enabled'])
++        for scope in ('a','b'):
++            old, new = record['inherited_conditions'][scope], record['conditions'][scope]
++            for key in old.keys() - {'common_runtime_sha256','runtime_revision'}:
++                self.assertEqual(old[key],new[key])
++        self.assertFalse(record['baseline_obligations']['reuse_legacy_measurements'])
++        self.assertFalse(record['baseline_obligations']['selection_opened'])
++
++    def test_api_rejects_activation_registration_and_dispatch_without_any_rows(self):
++        record = epoch.prepare(self.root, 'r1', **self.arguments)
++        before = list(self.store.db.iterdump())
++        from argparse import Namespace
++        for action in ('activate','enqueue'):
++            with self.assertRaisesRegex(ValueError, epoch.BLOCK):
++                epoch.run(self.root, Namespace(epoch_command=action,id='r1'))
++        with self.assertRaisesRegex(ValueError, epoch.BLOCK):
++            self.store.add_candidate('new', self.src, condition_epoch='r1')
++        spec={'kind':'command','argv':['true'],'condition_epoch':'r1'}
++        with self.assertRaisesRegex(ValueError, epoch.BLOCK):
++            self.store.enqueue('research',spec)
++        with self.store.transaction():
++            with self.assertRaisesRegex(ValueError, epoch.BLOCK):
++                self.store._enqueue_record('research',spec,dedupe_key='bypass')
++        self.assertEqual(list(self.store.db.iterdump()),before)
++        self.assertEqual(epoch.inspect(self.root,'r1'),record)
++
++    def test_immutable_and_no_duplicate_foundation(self):
++        epoch.prepare(self.root,'r1',**self.arguments)
++        with self.assertRaisesRegex(ValueError,'ALREADY_PREPARED'):
++            epoch.prepare(self.root,'r1',**self.arguments)
++        with self.assertRaisesRegex(ValueError,'ALREADY_PREPARED'):
++            epoch.prepare(self.root,'alias',**self.arguments)
++        path=self.root/'condition-epochs/r1.json'
++        data=json.loads(path.read_text());data['admission_enabled']=True;path.write_text(json.dumps(data))
++        with self.assertRaisesRegex(ValueError,'RECORD_CHANGED'):
++            epoch.inspect(self.root,'r1')
++
++    def test_fresh_baseline_and_exact_scopes_and_id_required(self):
++        for values in ({'baseline_id':'B0'}, {'control_id':'new-B0'}, {'runtime_revisions':{'a':'r1'}}, {'runtime_revisions':None}, {'common_runtime_sha256':123}, {'common_runtime_sha256':'not-a-hash'}):
++            with self.assertRaises(ValueError):
++                epoch.prepare(self.root,'r1',**{**self.arguments,**values})
++        with self.assertRaisesRegex(ValueError,'ID_INVALID'):
++            epoch.inspect(self.root,'../escape')
++
++    def test_cli_never_opens_store_or_publishes_or_changes_global_config(self):
++        revisions=self.root/'revisions.json';revisions.write_text(json.dumps(self.arguments['runtime_revisions']))
++        config=(self.root/'evolution.json').read_bytes()
++        with patch('tools.self_evolution.__main__.Store',side_effect=AssertionError('Store must not open')), patch('tools.self_evolution.__main__.publish',side_effect=AssertionError('No projection rewrite')), contextlib.redirect_stdout(io.StringIO()):
++            self.assertEqual(main(['--root',str(self.root),'condition-epoch','prepare','--id','r1','--source-sha256','b'*64,'--runtime-revisions',str(revisions),'--baseline-id','new-B0','--control-id','new-R']),0)
++            self.assertEqual(main(['--root',str(self.root),'condition-epoch','inspect','--id','r1']),0)
++            self.assertEqual(main(['--root',str(self.root),'condition-epoch','list']),0)
++        self.assertEqual((self.root/'evolution.json').read_bytes(),config)
++
++    def test_concurrent_aliases_only_publish_one_foundation(self):
++        def prepare(i):
++            try:return epoch.prepare(self.root,'r'+str(i),**self.arguments)['epoch_id']
++            except ValueError:return None
++        with ThreadPoolExecutor(max_workers=4) as pool:
++            results=list(pool.map(prepare,range(4)))
++        self.assertEqual(sum(x is not None for x in results),1)
++        self.assertEqual(len(epoch.list_epochs(self.root)),1)
++
++    def test_old_cloud_queue_independent(self):
++        task=self.store.enqueue('research',{'kind':'command','argv':['true'],'gpus':0,'timeout_seconds':5},max_attempts=1)
++        before=list(self.store.db.iterdump())
++        epoch.prepare(self.root,'r1',**self.arguments)
++        self.assertEqual(list(self.store.db.iterdump()),before)
++        claimed=self.store.claim('cpu-fixture',self.cfg['limits'])
++        self.assertEqual(claimed['id'],task)
++        self.assertNotIn('condition_epoch',claimed['spec'])
++
++if __name__ == '__main__':
++    unittest.main()
+diff --git a/tools/self_evolution/tests/test_structured_engineering.py b/tools/self_evolution/tests/test_structured_engineering.py
+new file mode 100644
+--- /dev/null
++++ b/tools/self_evolution/tests/test_structured_engineering.py
+@@ -0,0 +1,61 @@
++"""Command/result CPU checks. No CLI execution, model, provider or live store."""
++from pathlib import Path
++import tempfile
++import unittest
++from tools.self_evolution.worker import Execution, MODEL_ROUTES, _validate_engineering_result
++
++
++class StructuredEngineeringTests(unittest.TestCase):
++    def command(self, **changes):
++        with tempfile.TemporaryDirectory() as d:
++            spec = {'kind': 'codex', 'category': 'engineering', 'prompt': 'CPU repair',
++                    'structured_engineering': True, 'model': 'configured-owner-model', **changes}
++            execution = Execution(spec, d)
++            execution._result_file = Path(d) / 'result.json'
++            argv = execution._command()
++            return argv, execution
++
++    def test_explicit_model_independent_final_response(self):
++        argv, execution = self.command()
++        self.assertEqual(argv[argv.index('-m') + 1], 'configured-owner-model')
++        self.assertIn('--output-last-message', argv)
++        self.assertNotIn('resume', argv)
++        self.assertNotIn('fork', argv)
++        self.assertIn('do not register a navigation candidate', execution._prompt)
++        self.assertIn('do not use tools to write a result file', execution._prompt)
++
++    def test_published_ordinary_model_routes_preserved(self):
++        for category, (model, _) in MODEL_ROUTES.items():
++            argv, _ = self.command(structured_engineering=False, category=category)
++            self.assertEqual(argv[argv.index('-m') + 1], 'configured-owner-model')
++            with tempfile.TemporaryDirectory() as d:
++                execution = Execution({'kind':'codex','category':category,'prompt':'CPU repair'}, d)
++                execution._result_file = Path(d) / 'result.json'
++                defaults = execution._command()
++                self.assertEqual(defaults[defaults.index('-m') + 1], model)
++            self.assertNotIn('--output-last-message', argv)
++
++    def test_native_research_legacy_override_unchanged(self):
++        argv, _ = self.command(structured_engineering=False, native_research=True)
++        self.assertEqual(argv[argv.index('-m') + 1], 'configured-owner-model')
++        self.assertIn('--output-last-message', argv)
++
++    def test_conflicting_paths_rejected(self):
++        for key in ('conversation', 'native_controller', 'native_research', 'read_only_side',
++                    'tree_proposal_id', 'resume_session_id', 'fork_session_id'):
++            with self.subTest(key=key), self.assertRaises(ValueError):
++                self.command(**{key: True})
++        for changes in ({'category':'proposal'}, {'model':None}, {'model':' '},
++                        {'structured_engineering':'true'}, {'final_response_file':False}):
++            with self.subTest(changes=changes), self.assertRaises(ValueError):
++                self.command(**changes)
++
++    def test_result_scope_rejected(self):
++        value = {'outcome':'completed', 'evaluations':[], 'usage':[], 'artifacts':{}, 'release':{},
++                 'research_review':{'summary':'工程结果 CPU', 'findings':[], 'proposals':[],
++                                    'memory':{'status':'not_used'}}}
++        self.assertIs(_validate_engineering_result(value), value)
++        for changes in ({'candidate':{}}, {'evaluations':[{}]}, {'research_review':{}},
++                        {'research_review':{**value['research_review'],'proposals':[{}]}}):
++            with self.subTest(changes=changes), self.assertRaises(ValueError):
++                _validate_engineering_result({**value, **changes})
+diff --git a/tools/self_evolution/worker.py b/tools/self_evolution/worker.py
+--- a/tools/self_evolution/worker.py
++++ b/tools/self_evolution/worker.py
+@@ -56,6 +56,16 @@
+         item = value.get("failure")
+         if not isinstance(item, dict) or not item.get("code") or not item.get("message"):
+             raise ValueError("non-completed result requires failure.code and failure.message")
++    return value
++
++
++def _validate_engineering_result(value: dict) -> dict:
++    review = value.get('research_review')
++    if ('candidate' in value or value.get('evaluations') != [] or
++        not isinstance(review, dict) or not isinstance(review.get('summary'), str) or
++        not review['summary'].startswith('工程结果') or review.get('findings') != [] or
++        review.get('proposals') != [] or review.get('memory') != {'status': 'not_used'}):
++        raise ValueError('Structured engineering result must stay within infrastructure scope')
+     return value
+ 
+ 
+@@ -150,6 +160,16 @@
+         if self.spec.get("kind") == "codex":
+             codex_binary = self.spec.get('codex_binary') or os.environ.get('CLAWSPINE_CODEX_BINARY') or 'codex'
+             category = self.spec.get("category", "engineering")
++            structured_engineering = self.spec.get('structured_engineering', False)
++            if type(structured_engineering) is not bool:
++                raise ValueError('structured_engineering must be a boolean')
++            if structured_engineering:
++                if category != 'engineering' or any(self.spec.get(k) for k in (
++                    'conversation', 'native_controller', 'read_only_side', 'native_research',
++                    'tree_proposal_id', 'resume_session_id', 'fork_session_id')):
++                    raise ValueError('Structured engineering requires an independent engineering worker')
++                if not isinstance(self.spec.get('model'), str) or not self.spec['model'].strip():
++                    raise ValueError('Structured engineering requires an explicit configured model')
+             if category not in MODEL_ROUTES:raise ValueError('Unsupported Codex category')
+             model, effort = MODEL_ROUTES[category]
+             model = self.spec.get('model', model)
+@@ -169,11 +189,13 @@
+                 raise ValueError("Codex execution requires a nonempty prompt")
+             if self.spec.get('native_research') and any(self.spec.get(k) for k in ('conversation','native_controller','read_only_side')):
+                 raise ValueError('Native research must be an independent structured-result worker')
+-            final_response_file = self.spec.get("final_response_file", bool(self.spec.get('native_research')))
++            final_response_file = self.spec.get("final_response_file", structured_engineering or bool(self.spec.get('native_research')))
+             if type(final_response_file) is not bool:
+                 raise ValueError("final_response_file must be a boolean")
+             if self.spec.get('native_research') and not final_response_file:
+                 raise ValueError('Native research requires a CLI final response file')
++            if structured_engineering and not final_response_file:
++                raise ValueError('Structured engineering requires a CLI final response file')
+             contract = (
+                 ("\n\nReturn the machine-readable result as your final response, a JSON object only, "
+                  "without Markdown fences. The CLI saves this response; do not use tools to write "
+@@ -196,6 +218,17 @@
+                     'failure: {code,message,retryable} when unsuccessful, evaluations: [], usage: [], artifacts: {}, release: {}} '
+                     'and the top-level research_review object specified in the task prompt. '
+                     'Cite actual evidence and deliver the requested plan. Preserve the first failure and stay within this research scope.'
++                )
++            if structured_engineering:
++                contract = (
++                    '\n\nReturn the machine-readable result as your final response, a JSON object only, '
++                    'without Markdown fences. The CLI saves this response; do not use tools to write a result file. '
++                    'Use {outcome: completed|infra_error|external_blocked|task_failure, '
++                    'failure: {code,message,retryable} when unsuccessful, evaluations: [], usage: [], artifacts: {}, release: {}}. '
++                    'Include research_review={summary:工程结果,findings:[],proposals:[],memory:{status:not_used}}. '
++                    'This is infrastructure repair: do not register a navigation candidate or return top-level candidate. '
++                    'Cite actual evidence and deliver the requested plan. Preserve the first failure. '
++                    'Do not retry LLM/provider failures automatically. Work only within this engineering scope.'
+                 )
+             self._prompt = prompt + contract
+             if self.spec.get("conversation") or self.spec.get('native_controller'):
+@@ -564,6 +597,8 @@
+                     child = {"outcome": "completed", "response": response}
+                 else:
+                     child = _validate_result(json.loads(self._result_file.read_text()))
++                    if self.spec.get('structured_engineering'):
++                        _validate_engineering_result(child)
+             except (OSError, ValueError, TypeError) as exc:
+                 result_error = failure("INVALID_RESULT", str(exc))
+         elif self.spec.get("kind") in {"codex", "evaluate"} or self.spec.get("require_result", True):

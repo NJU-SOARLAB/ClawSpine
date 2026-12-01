@@ -1,0 +1,39 @@
+name: basic_navigation_accuracy
+category: navigation
+description: >
+  Measures navigation accuracy by commanding the robot to move to a target
+  position and measuring the final position error.
+setup:
+  robot_type: any
+  required_tools: [move_to, get_pose]
+  initial_conditions:
+    position: [0, 0, 0]
+steps:
+  - action: tool_call
+    tool: get_pose
+    agent_id: task
+    priority: 1
+    timeout_s: 5
+  - action: tool_call
+    tool: move_to
+    args: {x: 5.0, y: 5.0}
+    agent_id: task
+    priority: 1
+    timeout_s: 30
+  - action: tool_call
+    tool: get_pose
+    agent_id: task
+    priority: 1
+    timeout_s: 5
+metrics:
+  - name: position_error
+    type: euclidean_distance
+    expected: {x: 5.0, y: 5.0}
+    tolerance: 0.2
+    unit: meters
+  - name: navigation_time
+    type: duration
+    max_acceptable_s: 15
+    unit: seconds
+tags: [navigation, accuracy, basic]
+repeat: 3

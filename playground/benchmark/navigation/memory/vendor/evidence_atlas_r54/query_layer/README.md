@@ -1,0 +1,6 @@
+# Evidence Atlas
+A portable semantic memory with object-level geometric hypotheses and a searchable scene-observation bank. Use search_objects for grounded entities, search_views for visual context, and inspect_evidence for linked images, timestamps, and geometric neighbors. All learned query calls use the evaluator-injected cloud multimodal embedding role; no model servers are loaded by tools. See schema.md for units, provenance and limitations.
+
+Spatial object retrieval compares up to two causal appearance views per object, exposing the crop with the stronger target match. An alternate view is selected during construction by camera angle and visible box area, and its descriptor uses the same declared Qwen embedding model. Each crop and description retains independent source-frame provenance. Temporal retrieval preserves the primary-view representation.
+
+Query-only relational binding uses the existing instance_language parser and tongyi-embedding-vision-flash-2026-03-06 services through declared tool-managed roles. No query checkpoint is loaded. Near/closest/farthest use metric distance ordering; directions require a causal shared view. Anchors remain open-vocabulary hypotheses, and bounded preferences never remove semantic candidates. Original temporal/view/inspection tools keep their evaluator-managed embedding contracts.

@@ -1,0 +1,8 @@
+{
+  "type": "heartbeat",
+  "message_id": "msg_invalid_001",
+  "timestamp_ms": 1786766410000,
+  "payload": {
+    "heartbeat_id": "hb_invalid"
+  }
+}

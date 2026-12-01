@@ -1,0 +1,31 @@
+{
+  "schema": "benchmark.exact-runtime.v1",
+  "component_recipe": {
+    "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/runtime-recipe.json",
+    "sha256": "775cc3b6cfceb5cd27b9a7f5d50a2fd1acab797b982af773affc92f53b6af39a"
+  },
+  "source_publication": {
+    "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/source-publication.json",
+    "sha256": "35be802a30f71a54045919229d4fb677a01bf22a6cba5e9f65a9b48418b0114a"
+  },
+  "worker_recipe_sha256": "c5a94df5d6720d2aae981c6c924aa385265387de08b66ac7b9ca386a98b31732",
+  "renderer_concurrency": "exclusive",
+  "worker_file_checker": {
+    "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/verify_worker_bindings.py",
+    "sha256": "00a33d349c4ec8c462229d4628702b6e2dd4ba52ca399ad84c9beef1eda1e56b"
+  },
+  "worker_admission": "UNMEASURED; check in registered allocation before native execution",
+  "outer_repair": {
+    "path": "control/benchmark-checkpoints/service-registry-20260920T131200Z/repair-evidence.json",
+    "sha256": "0ab2f9375d039d3bdd87ddca7fb86210d95dbcfd6b504a91a084a5e59da910d9"
+  },
+  "outer_sources": {
+    "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/outer-repair.tar",
+    "sha256": "3d0c6c49cf24a3d88573e6d803297f964139adab71469bb2ff74db59943f43af"
+  },
+  "models": [
+    "qwen3.8-flash",
+    "deepseek-v4.1-flash"
+  ],
+  "generation_and_embedding": "unchanged A60 source"
+}

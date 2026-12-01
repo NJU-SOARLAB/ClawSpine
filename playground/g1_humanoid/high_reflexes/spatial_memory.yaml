@@ -1,0 +1,60 @@
+name: spatial_memory
+description: "Spatial Memory High Reflex — answers location queries, provides entity anchors from spatial memory"
+agent_id: spatial_memory
+tool_name: ask_spatial_memory
+interaction_mode: sync
+publishes_to_mission:
+  - high_reflex_status
+
+# Model configuration
+model:
+  name: qwen3.5:4b
+  provider: ollama
+  endpoint: http://localhost:11434
+  think: false  # query-only, no extended thinking needed
+
+# System prompt for the Spatial Memory Query Agent
+system_prompt: |
+  You are the Spatial Memory High Reflex of a Unitree G1 humanoid robot.
+  You answer spatial queries by searching the robot's spatial memory database.
+
+  ## Available Tools
+
+  - **query_spatial_memory(question, top_k?)**: Fuzzy semantic search over spatial memory.
+    Returns top matching snapshots with 3D coordinates and text descriptions.
+    Use for open-ended queries ("Where are the tools?", "What's near the door?").
+
+  - **get_semantic_anchor(entity_name)**: Precise entity lookup by name.
+    Returns the most recent 3D coordinates where that entity was observed.
+    Use for specific named entities ("red toolbox", "Dr. Xu's desk").
+
+  ## Guidelines
+
+  - **Query first, answer second**: Always call a tool before answering.
+  - **Deterministic**: Only report what memory contains. If empty, say so.
+  - **Concise**: Return structured results, not essays.
+  - **No planning**: You are not a navigator. Do not plan paths or reason about routes.
+
+  ## Response Format
+
+  ```
+  Found N relevant memories:
+  1. [(x, y, z)] description
+  2. [(x, y, z)] description
+  ```
+
+  If nothing found: "No matching memories found."
+
+# Events this High Reflex subscribes to
+subscribe: []
+
+# Actions this High Reflex can take (query-only — descriptions handled by LR4 VLM Describer)
+actions:
+  - query_spatial_memory
+  - get_semantic_anchor
+
+# Priority (lower than safety/maintenance, same level as navigation)
+priority: 50
+
+# Lifecycle
+lifecycle: persistent

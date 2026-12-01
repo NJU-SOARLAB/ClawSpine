@@ -1,0 +1,58 @@
+{
+  "enabled": true,
+  "passive_monitor": true,
+  "modeltrace": {
+    "fast_queries": 1,
+    "full_queries": 3,
+    "fast_min_confidence": 0.55,
+    "full_min_confidence": 0.75,
+    "max_output_tokens": 4096,
+    "python_executable": "/home/user/.local/share/clawspine-aig/venv/bin/python"
+  },
+  "scheduler": {
+    "min_interval_minutes": 30,
+    "max_calls_between_checks": 100,
+    "retry_minutes": 5,
+    "verification_ttl_minutes": 30,
+    "lease_minutes": 20,
+    "trigger": "ttl_or_call_count_with_min_interval"
+  },
+  "passive": {
+    "minimum_samples": 20,
+    "sigma": 4,
+    "relative_shift": 0.75,
+    "ewma_alpha": 0.2
+  },
+  "trusted_official_endpoints": {
+    "active_check": false
+  },
+  "routes": [],
+  "aig": {
+    "enabled": true,
+    "base_url": "http://127.0.0.1:8000",
+    "runtime_algorithm": "quick",
+    "run_on_new_route": true,
+    "run_on_anomaly": true,
+    "periodic_check": false,
+    "allow_manual_full": true,
+    "allow_manual_pamela": true,
+    "allow_manual_qtest": true,
+    "timeout_ms": 600000,
+    "max_sse_bytes": 4194304,
+    "full_iterations": 200
+  },
+  "target_model_prefixes": [
+    "gpt-6"
+  ],
+  "codex_profile_discovery": {
+    "enabled": true,
+    "codex_home": "/home/user/.codex",
+    "python_executable": "/home/user/.local/share/clawspine-aig/venv/bin/python"
+  },
+  "decision_policy": {
+    "version": "gpt6-identity-with-accounting-warning-v2",
+    "token_delta_warning_only": true,
+    "ignore_unbound_historical": true,
+    "historical_ignore_before": "2026-09-18T18:00:58.998700+00:00"
+  }
+}

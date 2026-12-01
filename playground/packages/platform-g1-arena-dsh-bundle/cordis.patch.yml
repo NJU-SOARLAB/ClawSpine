@@ -1,0 +1,34 @@
+# Opt-in only. The deployment must supply private token/claims paths and the
+# current backend URL. Never enable the legacy G1 ROS platform concurrently.
+- id: clawspine-dsh-adapter
+  disabled: true
+
+- id: clawspine-dsh-domain-tools
+  disabled: false
+  config:
+    enableManipulation: true
+    proxyTimeoutMs: 600000
+
+- id: clawspine-mission-agent
+  config:
+    enableManipulation: true
+    manipulationOnly: true
+
+- id: clawspine-mission-operator
+  disabled: false
+  config:
+    maxMissionDurationMs: 900000
+
+- insert:
+    - id: clawspine-hr-manipulation
+      name: '@clawspine/hr-manipulation'
+
+    - id: clawspine-platform-g1-arena-dsh
+      name: '@clawspine/platform-g1-arena-dsh'
+      disabled: true
+      config:
+        robotId: g1-arena
+        baseURL: http://127.0.0.1:28559
+        episodeTimeoutMs: 600000
+        safetyReviewTimeoutMs: 30000
+        agents: [mission-agent, hr-safeguard, hr-maintenance, hr-manipulation, mission-operator]

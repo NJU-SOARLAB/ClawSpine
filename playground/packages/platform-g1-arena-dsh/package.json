@@ -1,0 +1,51 @@
+{
+  "name": "@clawspine/platform-g1-arena-dsh",
+  "version": "0.1.0",
+  "description": "Opt-in authenticated Arena G1 native DSH platform with Core-owned VLA admission and measured receipt finalization",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./unified": {
+      "types": "./dist/unified.d.ts",
+      "import": "./dist/unified.js"
+    },
+    "./native": {
+      "types": "./dist/native.d.ts",
+      "import": "./dist/native.js"
+    },
+    "./body-adapter": {
+      "types": "./dist/body-adapter.d.ts",
+      "import": "./dist/body-adapter.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@clawspine/core": "^0.1.0",
+    "@clawspine/dsh-runtime": "^0.1.0",
+    "@clawspine/hr-manipulation": "^0.1.0",
+    "@clawspine/platform-g1-dsh": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "license": "LGPL-3.0-or-later"
+}

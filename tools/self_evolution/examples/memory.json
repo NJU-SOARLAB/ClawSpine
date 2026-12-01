@@ -1,0 +1,9 @@
+{
+  "base_url": "http://127.0.0.1:8888",
+  "state_dir": "/absolute/run/memory-state/client",
+  "provider_usage_journal": "/absolute/run/memory-state/provider-usage.jsonl",
+  "banks": {"engineering": "clawspine-engineering", "research-dev": "clawspine-research-dev"},
+  "timeout_seconds": 90,
+  "source": {"run_id": "agent-native-20260926", "source_revision": "SET_DEPLOYED_REVISION"},
+  "fallback_paths": ["/absolute/run/state.sqlite", "/absolute/run/controller-handoff.md", "/absolute/source/docs/self-evolution"]
+}

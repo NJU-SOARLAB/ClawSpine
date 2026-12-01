@@ -1,0 +1,69 @@
+{
+  "at": "2026-09-21T13:26:23.029569+00:00",
+  "scope": "implemented v2 controller/task queue/reusable worker/shared projection; HGM inspired selection",
+  "tests": {
+    "self_evolution": {
+      "passed": 85,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/self-evolution-tests-final.log"
+    },
+    "dashboard": {
+      "passed": 306,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/self-evolution-dashboard-final.log"
+    },
+    "pnpm_check": {
+      "status": "passed",
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/self-evolution-pnpm-check.log"
+    },
+    "demo": {
+      "synthetic": true,
+      "tasks": 18,
+      "candidates": 4,
+      "scopes": 2,
+      "complete_comparisons": true,
+      "path": "/home/user/develop/ClawSpineConsolidation/20260921/self-evolution-v2-demo-a2"
+    }
+  },
+  "deployment": {
+    "dashboard_port": 8895,
+    "archive_only": true,
+    "read_only": true,
+    "migration_receipt": "/home/user/develop/ClawSpineConsolidation/20260921/self-evolution-migration/deployment.json"
+  },
+  "hgm_reference_commit": "013872d95da978483f5b540e531db063d23890da",
+  "source_files": {
+    "tools/self_evolution/__init__.py": "1dd75b896764946a52c0eae5b412faa4c49d900f0a7b84821b0db9b747ebce25",
+    "tools/self_evolution/worker.py": "7756df813181f718c67f029eee3b62ac1cb8b54d43220f7e15aea8bbba02a68b",
+    "tools/self_evolution/report.py": "a49c2e3f48e6c04d778ce94bfc0cea0c02e7bc8ed494fcf28f5ebc08c5892039",
+    "tools/self_evolution/project.py": "1120d72e141c9a5194528d62039812c66f83fdd9b16391dc7cf227cbd5151d61",
+    "tools/self_evolution/proposal.md": "eb18b0b5ed062cacbc90c354146ebd476a3886d5a28f2b5a54747ba7e2de916b",
+    "tools/self_evolution/scheduler.py": "98e7da6e66ae5800c2ae5d662a95f9588b62ab99aec617592179dcb85b9ed403",
+    "tools/self_evolution/controller.py": "81789f6deb8c3c2d9d01f7c23b04c762e6a6a0ea8f8ba878f3a9ad005c8012b7",
+    "tools/self_evolution/__main__.py": "523d4c2ecef9e3c7eeacb5a1b9ed5435144ffee3c85bbc6e5f6c67495ca4bcf1",
+    "tools/self_evolution/demo.py": "c2a2784ad890cd3eec6e7dcd11a1f47fa57f0f66c0eed2ea81a2eeb0188664da",
+    "tools/self_evolution/search.py": "8b20fe33fca3ccd8ea283c00d55ba98da6686bd8bea631a9f5835c8ea48c5707",
+    "tools/self_evolution/README.md": "ba0b1178314a1ab61129b75d29899cc7d41ac3dab1f8d76eaa809895432b11d0",
+    "tools/self_evolution/store.py": "c8261c1bd478e12b167871ed67863172178a844802ceec9fc70a17b260514878",
+    "tools/self_evolution/native_adapter.py": "03a3a020bd24d28a2e61f7a807de678e387402c9eba995f8f54f324c24a02791",
+    "tools/self_evolution/examples/mock_trial.py": "600a8182d47da8ec784b045ce6839fd1e11c478b79bc8a10514b27244b1fb65f",
+    "tools/self_evolution/examples/contract_actor.py": "db7ca23a6fd056f2b980e1973daa2b90a518a1b5b9dc4f3486d68b9c6bb89556",
+    "tools/self_evolution/tests/test_integration_review.py": "7c793ff84c535fbcf992c6c8ac5f62d30f80e973b82af6864d4efe29ebb168fa",
+    "tools/self_evolution/tests/test_controller.py": "81ed97c8708c1a2b775031fa1953888b450179be9665124017f3b74e6ed5ac60",
+    "tools/self_evolution/tests/test_worker.py": "cb2bc7ba65aa94bcd2723f625557ae4c700c0dd2d71727602f5571b197db4b37",
+    "tools/self_evolution/tests/test_scheduler.py": "a142185f394472ff260d2d77258b5849c6a50faa0bfbdd005978cb615dd3d214",
+    "tools/self_evolution/tests/test_search.py": "54378445d2e4aa83d8ec498e12eb39a0770bc066b596fc163a61c4ee0771ebb3",
+    "tools/self_evolution/tests/test_report.py": "fc0e278faa5572ece60dbcbe1ce33a2a7a3429be852b1fc75f15732b7a032309",
+    "tools/self_evolution/tests/test_native_adapter.py": "5d7dc89d895c12133de203bb92c80f53dd87d2fb82a1e16a655112ffc7f219e5"
+  },
+  "live_paid_model_calls": 0,
+  "gpu_jobs_submitted": 0,
+  "historical_trial_outcomes_modified": false,
+  "git_commit_created": false,
+  "limitations": [
+    "CPU and synthetic/fake-scheduler validation; no new real GPU navigation acceptance",
+    "Requires configured native DSH driver and independent evaluator for each runtime",
+    "HGM search gains not measured; selection/holdout remain separate",
+    "Token cap checks observed usage boundaries and may overshoot one in-flight call"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "provider-bindings-2026-09-18-v1",
+  "checked_at": "2026-09-18",
+  "basis": "Retained run-local provider bindings and source usage publisher contracts; billing label alone does not identify provider. No account owner or invoice inferred.",
+  "models": [
+    "qwen3.8-flash",
+    "deepseek-v4.1-flash"
+  ],
+  "native_source_ids": [
+    "ovon-native-a1-usage",
+    "habitat-native",
+    "native-provider-smoke",
+    "g1-semantic-native-a5-usage",
+    "g1-semantic-native-a3-usage",
+    "prompt-authoring-a3-usage",
+    "local-baseline",
+    "g1-native",
+    "action-feedback-m1-usage",
+    "g1-semantic-native-a6-usage"
+  ],
+  "generation_endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "embedding_endpoint": "https://ws-ti1x6kpmds87lygs.cn-beijing.maas.aliyuncs.com/api/v1/services/embeddings/multimodal-embedding/multimodal-embedding",
+  "embedding_model": "tongyi-embedding-vision-flash-2026-03-06",
+  "sources": [
+    {
+      "path": "control/memory/providers.py",
+      "sha256": "18b1f2995d8e3040fe6a16421cae326fe728017f749250f3743bd3aa2406ba08"
+    },
+    {
+      "path": "control/habitat/local-b0-v1/stage/native-source/source/playground/benchmark/navigation/model-profile.mjs",
+      "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+    },
+    {
+      "path": "control/g1/semantic-native-a5/package/source/playground/benchmark/navigation/model-profile.mjs",
+      "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+    },
+    {
+      "path": "control/g1/semantic-native-a6/package/source/playground/benchmark/navigation/model-profile.mjs",
+      "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": "request-evidence-bindings-v1",
+  "run_id": "navigation-20260917T183002Z",
+  "entries": [
+    {
+      "source_id": "g1-lightwheel-native-a1-usage",
+      "provider": "bailian_token_plan",
+      "actual_provider_id": "bailian",
+      "credential_alias": "BAILIAN_TOKEN_KEY",
+      "credential_alias_kind": "environment_variable_not_account_identity",
+      "facts_path": null,
+      "receipt_prefix": "control/g1/lightwheel-native-a1/recovered-private/",
+      "proofs": [
+        {
+          "path": "control/g1/lightwheel-native-a1/package/source/playground/benchmark/navigation/model-profile.mjs",
+          "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+        },
+        {
+          "path": "control/g1/lightwheel-native-a1/package/source/playground/benchmark/navigation/habitat/trial-proxy.mjs",
+          "sha256": "5283e50939c6728aed4b6f883e58abf578e06026fbdbf797e87d235442b9cd3b"
+        },
+        {
+          "path": "control/g1/lightwheel-native-a1/ingest_usage.py",
+          "sha256": "008bad2e59100d9b1a98867ca4a864661b5bdc2fdf847dde1b714131f614fd53"
+        }
+      ]
+    },
+    {
+      "source_id": "g1-lightwheel-memory-native-a2-usage",
+      "provider": "bailian_token_plan",
+      "actual_provider_id": "bailian",
+      "credential_alias": "BAILIAN_TOKEN_KEY",
+      "credential_alias_kind": "environment_variable_not_account_identity",
+      "facts_path": null,
+      "receipt_prefix": "private/g1/lightwheel-memory-native-a2/recovered/",
+      "proofs": [
+        {
+          "path": "control/g1/lightwheel-memory-native-a1/package-v3/source/playground/benchmark/navigation/model-profile.mjs",
+          "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+        },
+        {
+          "path": "control/g1/lightwheel-memory-native-a1/package-v3/source/playground/benchmark/navigation/habitat/trial-proxy.mjs",
+          "sha256": "5283e50939c6728aed4b6f883e58abf578e06026fbdbf797e87d235442b9cd3b"
+        },
+        {
+          "path": "control/g1/lightwheel-memory-native-a1/recovery-a2/publish_usage.py",
+          "sha256": "e667ae1bf865ef25d13283f8540ef172fbaab1e140f9c57dc4c76df96e03eeb7"
+        }
+      ]
+    },
+    {
+      "source_id": "m2-dev4-usage",
+      "provider": "bailian_token_plan",
+      "actual_provider_id": "bailian",
+      "credential_alias": "BAILIAN_TOKEN_KEY",
+      "credential_alias_kind": "environment_variable_not_account_identity",
+      "facts_path": "private/habitat/m2-keyframes-dev4-a1/facts.private.json",
+      "receipt_prefix": null,
+      "proofs": [
+        {
+          "path": "control/habitat/odometry-relocalization-m2/experiment-a1/integration-source/native-source/source/playground/benchmark/navigation/model-profile.mjs",
+          "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+        },
+        {
+          "path": "control/habitat/odometry-relocalization-m2/experiment-a1/integration-source/native-source/source/playground/benchmark/navigation/habitat/trial-proxy.mjs",
+          "sha256": "5283e50939c6728aed4b6f883e58abf578e06026fbdbf797e87d235442b9cd3b"
+        },
+        {
+          "path": "control/habitat/odometry-relocalization-m2/experiment-a1/publish_usage.py",
+          "sha256": "5ef839f7f5e657b8c6d0321c280e08a2914a8d5abac421260aff88e7b133b870"
+        }
+      ]
+    },
+    {
+      "source_id": "eqa-aux-supplemental",
+      "provider": "bailian_token_plan",
+      "actual_provider_id": "bailian",
+      "credential_alias": "BAILIAN_TOKEN_KEY",
+      "credential_alias_kind": "environment_variable_not_account_identity",
+      "facts_path": "private/habitat/eqa-aux-distance-a1/supplemental-v1/observed/latest-facts.private.json",
+      "receipt_prefix": null,
+      "proofs": [
+        {
+          "path": "control/habitat/local-b0-v1/stage/native-source/source/playground/benchmark/navigation/model-profile.mjs",
+          "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+        },
+        {
+          "path": "control/habitat/local-b0-v1/stage/native-source/source/playground/benchmark/navigation/habitat/trial-proxy.mjs",
+          "sha256": "5283e50939c6728aed4b6f883e58abf578e06026fbdbf797e87d235442b9cd3b"
+        },
+        {
+          "path": "control/habitat/eqa-aux-distance-a1/supplemental-v1/collect.py",
+          "sha256": "1b93a35adaf8793ee1f2862abf89864266fe254e228fbb8b17903083a54a180d"
+        },
+        {
+          "path": "control/habitat/eqa-aux-distance-a1/runtime-authoring/release/native-tree.json",
+          "sha256": "b255ae85a133b02ca3c43bdc2ae9f8482044a8583030844e2a618f1f817708a0"
+        }
+      ],
+      "request_id_prefix": "eqa-aux-supp-v1-"
+    }
+  ],
+  "runtime_templates": [
+    {
+      "id": "b0_runtime",
+      "provider": "bailian_token_plan",
+      "actual_provider_id": "bailian",
+      "credential_alias": "BAILIAN_TOKEN_KEY",
+      "credential_alias_kind": "environment_variable_not_account_identity",
+      "proofs": [
+        {
+          "path": "control/habitat/local-b0-v1/stage/native-source/source/playground/benchmark/navigation/model-profile.mjs",
+          "sha256": "00348040f2f5ad0065d65c56eb6de591a6fcda9f161150245a3ed546c2281b24"
+        },
+        {
+          "path": "control/habitat/local-b0-v1/stage/native-source/source/playground/benchmark/navigation/habitat/trial-proxy.mjs",
+          "sha256": "5283e50939c6728aed4b6f883e58abf578e06026fbdbf797e87d235442b9cd3b"
+        },
+        {
+          "path": "control/habitat/local-b0-v1/native-tree.json",
+          "sha256": "609afd48fc51e0494d853b8ba0d28eeb30025c48c0ee283b669861aa59c654d5"
+        }
+      ]
+    }
+  ]
+}

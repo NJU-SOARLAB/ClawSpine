@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "version": "bailian-2026-09-18.v1",
+  "as_of": "2026-09-18",
+  "checked_at": "2026-09-18T06:08:45Z",
+  "historical_policy": "freeze this version in report; these reference prices do not retroactively assert historical actual bills; unknown published effective dates remain null",
+  "currency_conversion": {
+    "enabled": false,
+    "fx": null,
+    "note": "CNY and USD are independent price references; do not add or convert without a separately documented dated FX configuration."
+  },
+  "sources": [
+    {
+      "id": "bailian_model_pricing",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-18T04:23:26Z",
+      "sha256_response_bytes": "15c5c292ea8137bf874949d7bf576d8fdf9c78875eb62e595d777d29c9c4ec33",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "All listed prices are undiscounted reference prices; output includes reasoning."
+    },
+    {
+      "id": "qwen38_model",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-11T05:54:35Z",
+      "sha256_response_bytes": "fd648f230f9936fd604b5620613cf95b88ef7544b23e47280440d2b71d133381",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Exact qwen3.8-flash model card; Beijing rates, cache and context."
+    },
+    {
+      "id": "deepseek41_bailian_model",
+      "url": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-14T02:49:51Z",
+      "sha256_response_bytes": "116760afc06ff6301106c626cd4d91b80fc998aab57aa713f6edd3983e219386",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Bailian is inference service provider; exact peak/offpeak/cache rates."
+    },
+    {
+      "id": "bailian_context_cache",
+      "url": "https://help.aliyun.com/zh/model-studio/context-cache",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-17T17:00:37Z",
+      "sha256_response_bytes": "985b1d5d9c7e5e5f6118d2fa95ffc63ed2df32762cb337316f4f9074f7de3678",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "DeepSeek-v4.1-flash implicit cache read is 10% of input; Qwen3.8 is an exception to generic 20%."
+    },
+    {
+      "id": "embedding_exact_model",
+      "url": "https://help.aliyun.com/zh/model-studio/tongyi-embedding-vision-flash",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-11T05:54:39Z",
+      "sha256_response_bytes": "43b4d82c3889564b9fcd95e1b3c75dbaa2ad07d6126e65aaed2a50490a7d28e6",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Snapshot section tongyi-embedding-vision-flash-2026-03-06 explicitly has Beijing CNY0.15/M text and image input, no context cache."
+    },
+    {
+      "id": "token_plan_personal",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-18T04:13:10Z",
+      "sha256_response_bytes": "6402f286ee7e4e256277f23a9ca9f2b3f225ae665ba41104faf2f31a54ef1414",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Current Chinese personal Plan version: Pro CNY600/month regular, CNY499 limited-time; 40000 Credits/7-day fixed windows; 100 CNY buys 20000 extra Credits."
+    },
+    {
+      "id": "token_plan_personal_faq",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-faq",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-18T03:06:02Z",
+      "sha256_response_bytes": "660016894bef3f1acbfc9bf3c9c492fe6bf2a23d6552d7b926cd4ec3c630150c",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Credits depend on model and full usage; actual account usage must come from subscription usage detail."
+    },
+    {
+      "id": "token_plan_team_example",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": "2026-09-16T06:19:25Z",
+      "sha256_response_bytes": "285fad4bb0085922eeeb335beba3b5a977396725fa07c7035f0857e40ccdd9c4",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Contains qwen3.6-plus example only, not a target-model Personal Plan weight authority."
+    },
+    {
+      "id": "deepseek_native_cny",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": null,
+      "sha256_response_bytes": "2381d6aee5d3d7b9d94b176e7ef958d03979afad198a4ef4d4660c8027a977a3",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Exact served model DeepSeek-V4.1-Flash uses native API ID deepseek-flash. Native CNY rates and weekdays peak windows."
+    },
+    {
+      "id": "deepseek_native_usd",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": null,
+      "sha256_response_bytes": "31902010ee5d690de6b0c79c9e05c507fedf11007a23a965551b5ecebdc4adc8",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "Native USD price list is independently listed, not an inferred FX conversion."
+    },
+    {
+      "id": "deepseek41_release",
+      "url": "https://api-docs.deepseek.com/news/news260910/",
+      "checked_at": "2026-09-18T06:08:45Z",
+      "page_last_modified_at": null,
+      "sha256_response_bytes": "bd3df7ab10fd81a9a842bc0c88d13cfc6701f33890291f50edff830016f626ad",
+      "method": "public exact HTTPS GET; web open also verified except Chinese Plan open failed and exact public GET succeeded",
+      "fact_summary": "New V4.1-Flash pricing effective 2026-09-10T04:00Z. Its V4-Pro rerouting paragraph is superseded by current pricing page; do not generalize aliasing."
+    }
+  ],
+  "api_references": [
+    {
+      "id": "bailian_qwen38_beijing",
+      "provider": "bailian_payg",
+      "model": "qwen3.8-flash",
+      "currency": "CNY",
+      "region": "cn-beijing",
+      "mode": [
+        "nonthinking",
+        "thinking"
+      ],
+      "price_basis": "official_standard_payg_replacement_not_actual_bill",
+      "request_input_limit": 1000000,
+      "tiers": [
+        {
+          "id": "standard",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 0.8,
+          "cached_input_per_million": 0.1,
+          "cache_write_per_million": 1.25,
+          "output_per_million": 2.7,
+          "time_rule": null
+        }
+      ],
+      "effective_from": null,
+      "effective_from_status": "official effective date not published; checked-date reference only",
+      "source_ids": [
+        "qwen38_model",
+        "bailian_model_pricing"
+      ],
+      "context_limits": {
+        "context": 1000000,
+        "nonthinking_max_input": 991808,
+        "thinking_max_input": 983616,
+        "max_output": 131072
+      },
+      "cache_write_note": "Exact model card explicitly lists CNY1.25/M. Do not derive .8*1.25 from generic cache multiplier; explicit write amount unavailable means excluded/unknown. Implicit cache does not imply separately priced explicit write."
+    },
+    {
+      "id": "bailian_deepseek41_beijing",
+      "provider": "bailian_payg",
+      "model": "deepseek-v4.1-flash",
+      "currency": "CNY",
+      "region": "cn-beijing",
+      "mode": [
+        "nonthinking",
+        "thinking"
+      ],
+      "price_basis": "official_standard_payg_replacement_not_actual_bill",
+      "request_input_limit": 1000000,
+      "tiers": [
+        {
+          "id": "off_peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 1,
+          "cached_input_per_million": 0.1,
+          "cache_write_per_million": null,
+          "output_per_million": 4,
+          "time_rule": null
+        },
+        {
+          "id": "peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 2,
+          "cached_input_per_million": 0.2,
+          "cache_write_per_million": null,
+          "output_per_million": 8,
+          "time_rule": null
+        }
+      ],
+      "effective_from": null,
+      "effective_from_status": "official effective date not published; checked-date reference only",
+      "source_ids": [
+        "deepseek41_bailian_model",
+        "bailian_context_cache"
+      ],
+      "time_schedule_status": "Unknown in opened Bailian public price/model pages; retain [off_peak,peak] scenarios. Do not import native API schedule or Token Plan night schedule."
+    },
+    {
+      "id": "bailian_embedding_flash_20260306",
+      "provider": "bailian_payg",
+      "model": "tongyi-embedding-vision-flash-2026-03-06",
+      "currency": "CNY",
+      "region": "cn-beijing",
+      "mode": [
+        "embedding"
+      ],
+      "price_basis": "official_input_only_embedding_payg_replacement_not_actual_bill",
+      "request_input_limit": null,
+      "tiers": [
+        {
+          "id": "standard",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": null,
+          "uncached_input_per_million": 0.15,
+          "cached_input_per_million": null,
+          "cache_write_per_million": null,
+          "output_per_million": 0,
+          "time_rule": null
+        }
+      ],
+      "effective_from": null,
+      "effective_from_status": "official effective date not published; checked-date reference only",
+      "source_ids": [
+        "embedding_exact_model",
+        "bailian_model_pricing"
+      ],
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "cache_support": false,
+      "actual_provider_expected": "bailian_embedding_workspace"
+    },
+    {
+      "id": "deepseek_native_v41_cny",
+      "provider": "deepseek_native",
+      "model": "deepseek-v4.1-flash",
+      "currency": "CNY",
+      "region": "native",
+      "mode": [
+        "nonthinking",
+        "thinking"
+      ],
+      "price_basis": "official_standard_payg_replacement_not_actual_bill",
+      "request_input_limit": 1000000,
+      "tiers": [
+        {
+          "id": "off_peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 1,
+          "cached_input_per_million": 0.02,
+          "cache_write_per_million": null,
+          "output_per_million": 4,
+          "time_rule": {
+            "complement_of": "peak",
+            "timezone": "Asia/Shanghai"
+          }
+        },
+        {
+          "id": "peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 2,
+          "cached_input_per_million": 0.04,
+          "cache_write_per_million": null,
+          "output_per_million": 8,
+          "time_rule": {
+            "timezone": "Asia/Shanghai",
+            "weekdays_iso": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "windows": [
+              {
+                "start": "09:00",
+                "end": "12:00"
+              },
+              {
+                "start": "14:00",
+                "end": "18:00"
+              }
+            ],
+            "boundary": "start inclusive, end exclusive",
+            "time_basis": "request timestamp scenario; pricing page does not specify receipt/start/completion boundary"
+          }
+        }
+      ],
+      "effective_from": "2026-09-10T04:00:00Z",
+      "effective_from_status": "official release price effective timestamp",
+      "source_ids": [
+        "deepseek_native_cny",
+        "deepseek41_release"
+      ],
+      "api_model_id": "deepseek-flash",
+      "served_model_version": "DeepSeek-V4.1-Flash"
+    },
+    {
+      "id": "deepseek_native_v41_usd",
+      "provider": "deepseek_native",
+      "model": "deepseek-v4.1-flash",
+      "currency": "USD",
+      "region": "native",
+      "mode": [
+        "nonthinking",
+        "thinking"
+      ],
+      "price_basis": "official_standard_payg_replacement_not_actual_bill",
+      "request_input_limit": 1000000,
+      "tiers": [
+        {
+          "id": "off_peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 0.15,
+          "cached_input_per_million": 0.003,
+          "cache_write_per_million": null,
+          "output_per_million": 0.6,
+          "time_rule": {
+            "complement_of": "peak",
+            "timezone": "Asia/Shanghai"
+          }
+        },
+        {
+          "id": "peak",
+          "input_min_exclusive": 0,
+          "input_max_inclusive": 1000000,
+          "uncached_input_per_million": 0.3,
+          "cached_input_per_million": 0.006,
+          "cache_write_per_million": null,
+          "output_per_million": 1.2,
+          "time_rule": {
+            "timezone": "Asia/Shanghai",
+            "weekdays_iso": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "windows": [
+              {
+                "start": "09:00",
+                "end": "12:00"
+              },
+              {
+                "start": "14:00",
+                "end": "18:00"
+              }
+            ],
+            "boundary": "start inclusive, end exclusive",
+            "time_basis": "request timestamp scenario; pricing page does not specify receipt/start/completion boundary"
+          }
+        }
+      ],
+      "effective_from": "2026-09-10T04:00:00Z",
+      "effective_from_status": "official release price effective timestamp",
+      "source_ids": [
+        "deepseek_native_usd",
+        "deepseek41_release"
+      ],
+      "api_model_id": "deepseek-flash",
+      "served_model_version": "DeepSeek-V4.1-Flash"
+    }
+  ],
+  "subscription": {
+    "bailian_token_plan_pro": {
+      "product": "Token Plan Personal Edition Pro",
+      "plan_version": "Chinese official page lastModified 2026-09-18T04:13:10Z",
+      "region": "cn-beijing",
+      "currency": "CNY",
+      "regular_monthly_price": 600,
+      "promotional_monthly_price": 499,
+      "promotion_type": "limited_time_not_verified_intro_only",
+      "promotion_end": null,
+      "actual_purchase_price": null,
+      "actual_account_tier": null,
+      "actual_account_remaining_credits": null,
+      "quota_unit": "credits",
+      "quota": 40000,
+      "window_days": 7,
+      "window_type": "fixed_7_day_window_anchored_to_first_call_of_each_cycle",
+      "calendar_week": false,
+      "rolling_7_days": false,
+      "monthly_quota": null,
+      "five_hour_quota": null,
+      "unused_carryover": false,
+      "shared_pool": true,
+      "shared_models_in_experiment": [
+        "qwen3.8-flash",
+        "deepseek-v4.1-flash"
+      ],
+      "model_weights": null,
+      "model_weight_status": "not published in opened official Personal Plan pages; request burn dynamically depends on model/tokens/thinking/tools",
+      "actual_credits_required_for_exact_share": true,
+      "top_up": {
+        "price_cny": 100,
+        "credits": 20000,
+        "validity_months": 1,
+        "requires_subscription": true,
+        "max_simultaneous": 5,
+        "seven_day_window_exempt": true
+      },
+      "night_discount": {
+        "model_ids": [
+          "qwen3.8-max",
+          "deepseek-v4-pro-0813",
+          "deepseek-v4-flash-0731",
+          "deepseek-v4.1-flash"
+        ],
+        "timezone": "Asia/Shanghai",
+        "start_hour": 22,
+        "end_hour": 8,
+        "multiplier": 0.5,
+        "promotion_end": null,
+        "qwen3_8_flash_eligible": false
+      },
+      "membership_allocation_convention": "monthly_price*12/52*equivalent_7_day_share; convention, not actual marginal spend",
+      "equivalence_scenarios": [
+        {
+          "id": "low",
+          "credits_per_api_cny": 100,
+          "multiplier_to_official_top_up_value": 0.5,
+          "official_burn_rate": false
+        },
+        {
+          "id": "base",
+          "credits_per_api_cny": 200,
+          "multiplier_to_official_top_up_value": 1,
+          "official_burn_rate": false
+        },
+        {
+          "id": "high",
+          "credits_per_api_cny": 400,
+          "multiplier_to_official_top_up_value": 2,
+          "official_burn_rate": false
+        }
+      ],
+      "equivalence_scenario_basis": {
+        "kind": "editable_api_value_parity_sensitivity_not_empirical_or_official_allowance",
+        "anchor": "Official top-up 20000 Credits / CNY100 = 200 Credits per CNY of PURCHASE VALUE. Assuming PAYG replacement value equals top-up purchase value is an explicit unsupported parity assumption, not the official token-to-Credits conversion. Low/high 0.5x/2x are chosen sensitivity tests, not measured bounds or confidence intervals.",
+        "input_amount": "Use model-specific peak Beijing hosted PAYG equivalent from observed input/cache/output; multiply by Plan night discount once for eligible timestamps. Do not also apply hosted/native PAYG off-peak discount.",
+        "formula": "sum_j(peak_hosted_api_CNY_j * credits_per_api_CNY * plan_night_factor_j) / 40000",
+        "unknowns": "True Credits weights, any built-in-tool burn, actual subscription tier/purchase price, actual reset anchor and remaining allowance. Request count != user prompts != Credits.",
+        "source_ids": [
+          "token_plan_personal",
+          "token_plan_personal_faq"
+        ]
+      },
+      "source_ids": [
+        "token_plan_personal",
+        "token_plan_personal_faq"
+      ],
+      "scope_notes": [
+        "Embedding workspace is a separate provider/account and excluded from Token Plan shared pool.",
+        "Harness benefits are separately metered and are not model Credits.",
+        "No actual account purchase or remaining quota is inferred from endpoint alone."
+      ]
+    }
+  },
+  "engine_rules": [
+    "Compute per request, then aggregate; never choose context tier from cumulative session input.",
+    "Input is inclusive of cached input; charge I-C at uncached rate plus C at cached rate. Missing cache is unknown, not zero.",
+    "Output is inclusive of reasoning subset; never add reasoning tokens twice.",
+    "Use embedding actual model and workspace, preserving owning agent_model separately.",
+    "Missing model/usage/price/time/context yields coverage gap or explicit price scenarios, never fabricated zero cost.",
+    "Official replacement value, assumed subscription allocation and actual cash bill are separate measures.",
+    "Hosted DeepSeek and native DeepSeek are alternative references; never add both."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "clawspine-playground-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "bench:robodojo": "python3 tools/robodojo/robodojo.py",
+    "test:robodojo": "python3 -m unittest discover -s tools/robodojo -p 'test_*.py' -v",
+    "build": "corepack pnpm@11.7.0 -r --if-present build",
+    "prepare:main-abi": "corepack pnpm@11.7.0 --dir .. --filter @clawspine/dsh-adapter... --filter @clawspine/dsh-domain-tools... --filter @clawspine/dsh-ui... build",
+    "pretypecheck": "corepack pnpm@11.7.0 prepare:main-abi",
+    "typecheck": "corepack pnpm@11.7.0 -r --if-present typecheck",
+    "test": "corepack pnpm@11.7.0 -r --if-present test && corepack pnpm@11.7.0 test:validation-smoke && corepack pnpm@11.7.0 test:python",
+    "test:validation-smoke": "node --test test/validation-smoke.test.mjs",
+    "test:python": "PYTHONPATH=tools/sonic_isaac:tools/vla_isaac /usr/bin/python3 -m pytest test tools/sonic_isaac/test tools/vla_isaac/test -q",
+    "check": "corepack pnpm@11.7.0 typecheck && corepack pnpm@11.7.0 test && corepack pnpm@11.7.0 build",
+    "test:web-ui": "CLAWSPINE_BROWSER_TEST=1 CLAWSPINE_VALIDATION_SMOKE_KEEP=1 node --test test/validation-smoke.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "playwright": "1.63.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "license": "LGPL-3.0-or-later"
+}

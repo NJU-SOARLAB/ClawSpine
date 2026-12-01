@@ -1,0 +1,7 @@
+{
+  "minWalkSpeedMps": 0.20,
+  "stopDistanceM": 0.10,
+  "stopHeadingRad": 0.20,
+  "positionToleranceM": 0.20,
+  "headingToleranceRad": 0.35
+}

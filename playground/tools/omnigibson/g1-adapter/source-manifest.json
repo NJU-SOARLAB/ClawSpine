@@ -1,0 +1,92 @@
+{
+  "schema": "clawspine.g1-controller-source.v1",
+  "arenaRevision": "aad4f25f44cc439c363c2b60f1fd170dfd10d2a5",
+  "pinnedImage": "sha256:60c840ec37ba2763bfaa8d6d523179977c0565de6ab24b9ed0c27dea765a8d33",
+  "sourceRoot": "/home/user/.cache/clawspine/vla/sources/isaaclab-arena",
+  "files": [
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/policy/g1_homie_policy.py",
+      "sourceSha256": "bea8353ca4835f4a7a3ec581e8bcf68e764a8e5df689abc5785d335a732f2d46",
+      "vendored": "g1_bridge/vendor/homie/policy/g1_homie_policy.py",
+      "vendoredSha256": "ea3acf49292b2573206b06f7e2eb3fbbc8cd6053fb40bd5eb24559475bce067e",
+      "change": "Import namespace/verified local assets only; numerical method bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/policy/base.py",
+      "sourceSha256": "59096d7a0d78ffe1f634065ba12eb098ec28b3b097c0adec189f8da06832c5c0",
+      "vendored": "g1_bridge/vendor/homie/policy/base.py",
+      "vendoredSha256": "59096d7a0d78ffe1f634065ba12eb098ec28b3b097c0adec189f8da06832c5c0",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/policy/identity_policy.py",
+      "sourceSha256": "723582d29ddb249453bc8840894441a75cb75cd49295b9267e1efba37d51d373",
+      "vendored": "g1_bridge/vendor/homie/policy/identity_policy.py",
+      "vendoredSha256": "ba63fa5a06c3eb239d25646974b362c1506e108356e978141a4a43b0fe32f067",
+      "change": "Import namespace/verified local assets only; numerical method bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/policy/g1_decoupled_whole_body_policy.py",
+      "sourceSha256": "7b65bbdf72da170156a56b1cc26a3d9dff21104cb014c58436f4bb0080f68edd",
+      "vendored": "g1_bridge/vendor/homie/policy/g1_decoupled_whole_body_policy.py",
+      "vendoredSha256": "77e032a30d0d476b5eac1429f34508a0bed205863bbb1b7830d9878ef1190fe5",
+      "change": "Import namespace/verified local assets only; numerical method bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/utils/homie_utils.py",
+      "sourceSha256": "3245bad18d917f81ba14ceec95b5654d781af03ee68d6cdd72055719cebdc843",
+      "vendored": "g1_bridge/vendor/homie/utils/homie_utils.py",
+      "vendoredSha256": "3245bad18d917f81ba14ceec95b5654d781af03ee68d6cdd72055719cebdc843",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/config/g1_homie_v2.yaml",
+      "sourceSha256": "de161f68111a6e11fa8e4d267c5557822aca23716b835ae6af008ebff37f5bfe",
+      "vendored": "g1_bridge/vendor/homie/config/g1_homie_v2.yaml",
+      "vendoredSha256": "de161f68111a6e11fa8e4d267c5557822aca23716b835ae6af008ebff37f5bfe",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena/embodiments/g1/g1.py",
+      "sourceSha256": "b6347c3c82907bc7b0fdc00c2ca4a175b9b603d8e8aa028b74889a7baa0b4ab9",
+      "vendored": "reference/g1.py",
+      "vendoredSha256": "b6347c3c82907bc7b0fdc00c2ca4a175b9b603d8e8aa028b74889a7baa0b4ab9",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_env/mdp/actions/g1_decoupled_wbc_joint_action.py",
+      "sourceSha256": "fb7966085c5a9e24bc60f536f5425dee35d5b1396b3fce757b79df3538ca91de",
+      "vendored": "reference/g1_decoupled_wbc_joint_action.py",
+      "vendoredSha256": "fb7966085c5a9e24bc60f536f5425dee35d5b1396b3fce757b79df3538ca91de",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_whole_body_controller/wbc_policy/run_policy.py",
+      "sourceSha256": "a1931aef2c7b35ef82e8ee469cb3eb97e23a88a58ba9e0eca0ae1ff3f5303c0a",
+      "vendored": "reference/run_policy.py",
+      "vendoredSha256": "a1931aef2c7b35ef82e8ee469cb3eb97e23a88a58ba9e0eca0ae1ff3f5303c0a",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_env/g1_supplemental_info.py",
+      "sourceSha256": "78bb3f6bc4e296f5148e68844867eec1a9c3d188344be92818794ff5b42f8559",
+      "vendored": "reference/g1_supplemental_info.py",
+      "vendoredSha256": "78bb3f6bc4e296f5148e68844867eec1a9c3d188344be92818794ff5b42f8559",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "isaaclab_arena_g1/g1_env/config/loco_manip_g1_joints_order_43dof.yaml",
+      "sourceSha256": "f8821a42a0b19f9e0fe97f8abe552f48e07ad73096704b2927e28b61be55ca69",
+      "vendored": "reference/loco_manip_g1_joints_order_43dof.yaml",
+      "vendoredSha256": "f8821a42a0b19f9e0fe97f8abe552f48e07ad73096704b2927e28b61be55ca69",
+      "change": "Byte-identical source/reference"
+    },
+    {
+      "source": "LICENSE.md",
+      "sourceSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "vendored": "LICENSE-ARENA.md",
+      "vendoredSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "change": "Byte-identical source/reference"
+    }
+  ]
+}

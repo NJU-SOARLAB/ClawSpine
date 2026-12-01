@@ -1,0 +1,21 @@
+{
+  "schema": "navigation.accepted-deployment.v2",
+  "source_sha256": "d0166e5d0f77390f1715de13c7f267a7e56c418418a1410bcab356ae5bc2d024",
+  "required_env": {
+    "NAVIGATION_RENDERER_CONCURRENCY": "exclusive"
+  },
+  "allocation": {
+    "num_gpus": 1,
+    "exclusive": true
+  },
+  "instance_paths": "Fresh UUID-derived /tmp/n72-<id> per trial; no shared instance state",
+  "worker_checks": [
+    "registered job/contract/deadline binding",
+    "assigned GPU name and driver",
+    "source-tree and memory dependency hashes",
+    "actual first-observation acquisition and bounded same-state recovery",
+    "native image, memory, model, prompt and evaluator joins"
+  ],
+  "runtime_default_without_recipe": "unrestricted; not covered by accepted deployment",
+  "scope": "Recipe reproduces already validated A60 configuration; no new runtime or hardware acceptance"
+}

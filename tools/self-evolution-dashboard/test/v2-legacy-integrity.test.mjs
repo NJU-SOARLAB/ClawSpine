@@ -1,0 +1,65 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {build} from 'esbuild';
+import {createRequire} from 'node:module';
+import {pathToFileURL} from 'node:url';
+import {legacyIntegrity,archivedIntegrity} from '../src/v2-legacy-integrity.mjs';
+const source=()=>({run:{id:'current-run'},generated_at:'2026-09-22T00:00:00Z',dashboard:{sessions:[{id:'sid-current',attempt_id:'attempt-current',provider:'krill',model:'gpt-6-astra',started_at:'2026-09-21T23:00:00Z'}],usage_timeline:[{id:'u1',attempt_id:'attempt-current',provider:'krill',model:'gpt-6-astra',at:'2026-09-21T23:10:00Z'},{id:'u2',provider:'bailian-token-plan',model:'qwen3.8-flash',at:'2026-09-21T23:10:00Z'}]}});
+test('current execution binding is visible without invented fingerprint, independent calls or probe results',()=>{
+  const raw=source(),before=JSON.stringify(raw),i=legacyIntegrity(raw);
+  assert.equal(JSON.stringify(raw),before);
+  assert.equal(i.epochs.length,1);
+  assert.equal(i.epochs[0].requested_model,'gpt-6-astra');
+  assert.deepEqual(i.epochs[0].binding_evidence.session_ids,['sid-current']);
+  assert.equal(i.epochs[0].observed_usage_receipts,1);
+  assert.equal(i.epochs[0].identity_status,'UNKNOWN');
+  assert.equal(i.epochs[0].serving_integrity_status,'UNKNOWN');
+  assert.equal(i.epochs[0].route_fingerprint,null);
+  assert.equal(i.counts.UNKNOWN,0);
+  assert.equal(i.dimensions.identity_status.UNKNOWN,1);
+  assert.equal(i.counts_basis,'recorded_independent_application_responses_excluding_probes');
+  assert.equal(i.excluded_summary_observations,1);
+  assert.equal(i.probe_cost.integrity_probe_requests,0);
+  assert.equal(i.aig.cost.aig_checker_requests,0);
+  assert.equal(i.presentation.mode,'current');
+});
+test('archive loader preserves full ModelTrace, AIG, quarantine and audit records without merging current scope',()=>{
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'dashboard-integrity-'));
+  try {
+    fs.mkdirSync(path.join(root,'reports'));
+    const i=legacyIntegrity(source());i.counts.QUARANTINED=536;
+    Object.assign(i.epochs[0],{integrity_state:'QUARANTINED',identity_status:'VERIFIED',serving_integrity_status:'FAILED',calls:536,last_verification:{verdict:'FAST_PASS',timestamp:'2026-09-20T11:08:00Z',result:{prediction:'gpt-6-astra',probability:.91,results:[{model:'gpt-6-astra',probability:.91}]}},last_aig:{score:55,overall_verdict:'risk',risk_level:'medium',probes:{stream_integrity:'FAILED'},detail:{findings:[{probe:'stream_integrity',severity:'Failed',title:'Stream anomaly check'}]}}});
+    const snapshot={run:{id:'historical-72h'},generated_at:'2026-09-20T12:00:00Z',integrity:i};
+    const file=path.join(root,'reports/report_snapshot.json'),saved=JSON.stringify(snapshot);fs.writeFileSync(file,saved);
+    const archive=archivedIntegrity(root);
+    assert.equal(fs.readFileSync(file,'utf8'),saved);
+    assert.equal(archive.counts.QUARANTINED,536);
+    assert.deepEqual(archive.epochs,i.epochs);
+    assert.equal(archive.presentation.mode,'archive');
+    assert.equal(archive.presentation.as_of,snapshot.generated_at);
+    assert.equal(legacyIntegrity(source()).counts.QUARANTINED,0);
+  } finally {fs.rmSync(root,{recursive:true,force:true});}
+});
+test('original integrity page renders current controls and full archived evidence',async()=>{
+  const require=createRequire(import.meta.url);
+  const built=await build({entryPoints:[new URL('../src/integrity-pane.jsx',import.meta.url).pathname],bundle:true,write:false,format:'esm',platform:'node',loader:{'.css':'empty'},plugins:[{name:'shared-react',setup(builder){builder.onResolve({filter:/^react$/},()=>({path:pathToFileURL(require.resolve('react')).href,external:true}));}}]});
+  const {default:IntegrityPane}=await import(`data:text/javascript;base64,${Buffer.from(built.outputFiles[0].text).toString('base64')}`);
+  const i=legacyIntegrity(source());
+  const current=renderToStaticMarkup(React.createElement(IntegrityPane,{integrity:i,historyEndpoint:'/api/integrity?run=archive'}));
+  for(const text of ['72 小时历史 ModelTrace / AIG','路由记录','显示已隔离记录','决策审计','ModelTrace 请求','AIG 检查','sid-current','尚无 AIG 检测证据'])assert.ok(current.includes(text),text);
+  assert.ok(!current.includes('自动采集 30 秒'));
+  assert.ok(!current.includes('配置与凭据已自动绑定'));
+  i.presentation.mode='archive';i.epochs[0].integrity_state='QUARANTINED';i.epochs[0].last_verification={verdict:'FAST_PASS',result:{prediction:'gpt-6-astra',probability:.91,results:[{model:'gpt-6-astra',probability:.91}]}};i.epochs[0].last_aig={score:55,overall_verdict:'risk',risk_level:'medium',probes:{stream_integrity:'FAILED'},detail:{findings:[{probe:'stream_integrity',severity:'Failed',title:'Stream anomaly check'}]}};
+  const archive=renderToStaticMarkup(React.createElement(IntegrityPane,{integrity:i}));
+  for(const text of ['历史实验路由','Fingerprint match confidence','91.00%','AIG：55/100','Stream anomaly check','已隔离'])assert.ok(archive.includes(text),text);
+  assert.ok(!archive.includes('等待定期复查'));
+  i.presentation={mode:'live',read_only:false};i.manual_check={enabled:true,status:'INCONCLUSIVE',error:'AIG_HTTP_503'};
+  const live=renderToStaticMarkup(React.createElement(IntegrityPane,{integrity:i}));
+  for(const text of ['立即检测','Full · 完整指纹','Quick · 指纹快速检测','AIG_HTTP_503','证据不足'])assert.ok(live.includes(text),text);
+  assert.ok(!live.includes('自动采集 30 秒'));
+});

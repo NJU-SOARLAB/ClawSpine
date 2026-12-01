@@ -1,0 +1,16 @@
+.subscription-accounts{overflow-wrap:anywhere;min-width:0}
+.subscription-accounts .section-head{flex-wrap:wrap}
+.subscription-accounts .expense-unpriced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.subscription-account{min-width:0;border-top:1px solid #dce7e3;padding-top:12px}
+.subscription-account h4{font-size:13px;color:#436e64;line-height:1.7;margin:6px 0}
+.subscription-account p{font-size:11px;line-height:1.9;overflow-wrap:anywhere}
+.subscription-account .subscription-gauge{font-size:19px;color:#315f55}
+.subscription-account dl{display:grid;grid-template-columns:112px minmax(0,1fr);gap:8px 12px;font-size:11px;line-height:1.8}
+.subscription-account dt{color:#7b8d94;overflow-wrap:anywhere}
+.subscription-account dd{margin:0;min-width:0;overflow-wrap:anywhere;color:#526f77}
+.subscription-account dd dl{display:block;margin:5px 0}
+.subscription-account dd dl dt{margin-top:7px}
+.subscription-history{margin-top:18px;padding-top:12px;border-top:1px solid #e5ece9}
+.subscription-history summary{font-size:12px;cursor:pointer;color:#3e7c6e;line-height:1.8}
+@media(max-width:850px){.subscription-accounts .expense-unpriced-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.subscription-account dl{grid-template-columns:1fr;gap:3px}.subscription-account dd{margin-bottom:7px}}

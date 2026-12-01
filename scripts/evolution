@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""One entry point for the local evolution services and clean campaigns."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.self_evolution.system import main
+
+raise SystemExit(main())

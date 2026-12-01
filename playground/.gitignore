@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings / media
+*.mp4
+*.avi
+*.gif
+.pytest_cache/
+# weights tracked via LFS
+
+# Node.js platform packages
+node_modules/
+packages/*/node_modules/
+packages/*/dist/
+packages/*/coverage/
+pnpm-debug.log*

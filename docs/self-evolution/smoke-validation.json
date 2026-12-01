@@ -1,0 +1,72 @@
+{
+  "at": "2026-09-21T14:01:25.472818+00:00",
+  "feature": "one prebaseline native smoke task, outer Codex read-only evidence inspection, per-benchmark/model dashboard",
+  "tests": {
+    "self_evolution": {
+      "passed": 110,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/smoke-all-tests-final.log"
+    },
+    "dashboard": {
+      "passed": 308,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/smoke-dashboard-tests.log"
+    },
+    "dashboard_build": "passed",
+    "browser": {
+      "projection": "/home/user/develop/ClawSpineConsolidation/20260921/smoke-v2-demo-a1/reports/evolution.json",
+      "projection_sha256": "f3ef75b480c833dc712887fcf53db4a20a190c6bbdc0339bbf7cad9c500605fe",
+      "checks": [
+        "4/4 passed rows projected independently",
+        "synthetic reviewer disclaimer visible on every row",
+        "7 check fields visible",
+        "reviewer model/provider and synthetic session visible",
+        "evidence paths displayed as copyable code, no fake links",
+        "desktop no body horizontal overflow",
+        "390px no body horizontal overflow; table scrolls locally",
+        "390px all 4 rows retained",
+        "no page errors",
+        "actual projection unchanged"
+      ],
+      "errors": [],
+      "screenshots": [
+        "/home/user/develop/ClawSpineConsolidation/20260921/smoke-dashboard-ui/desktop-smoke.png",
+        "/home/user/develop/ClawSpineConsolidation/20260921/smoke-dashboard-ui/mobile-390.png",
+        "/home/user/develop/ClawSpineConsolidation/20260921/smoke-dashboard-ui/mobile-smoke-detail.png"
+      ],
+      "paid_calls": 0,
+      "server": "http://127.0.0.1:34709",
+      "status": "passed",
+      "server_stopped": true,
+      "finished_at": "2026-09-21T13:59:26.281Z"
+    },
+    "demo": {
+      "synthetic": true,
+      "tasks": 22,
+      "candidates": 4,
+      "smoke_tasks": 4,
+      "path": "/home/user/develop/ClawSpineConsolidation/20260921/smoke-v2-demo-a1"
+    },
+    "pnpm_check": {
+      "status": "passed",
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/smoke-pnpm-check.log"
+    }
+  },
+  "actual_llm_checks_performed": 0,
+  "gpu_jobs_submitted": 0,
+  "old_results_modified": false,
+  "source_files": {
+    "tools/self_evolution/smoke.py": "47c8e8cf677286fd6ecabbced7d42cf294e8a19f591b9a1fa49985ed7fc769ba",
+    "tools/self_evolution/native_adapter.py": "67fafcf5d887f4117945ac9303b4b4130c2b4766f02907bc90ce439c95c5002c",
+    "tools/self_evolution/worker.py": "46dd6d096e67b9f46d296bfafeab27778b3f6ab3f3063b61b56f3c7aed9dae5c",
+    "tools/self_evolution/store.py": "392b3ea0329fa97f78d9640ee020dd2fc73ec47b45bd6c482fa40c539433fef7",
+    "tools/self_evolution/controller.py": "53d4138464ae0e9e0e506515ef209ae1cbd728266e8c7bfada4484cf51ca0666",
+    "tools/self_evolution/project.py": "2475aaa004a0eea71255af0032d902866972262105b318c778789971a34875fa",
+    "tools/self-evolution-dashboard/src/self-evolution-v2.jsx": "43ca544d0ca1b0e0187587c4ab9a8b047298b52b7fac9be18c92154aa9577db0"
+  },
+  "limits": [
+    "Software and synthetic observer validation only",
+    "Real smoke pass requires actual outer Codex session inspecting collected images and native evidence",
+    "Historical dashboard remains archived; no retrospective passes fabricated"
+  ]
+}

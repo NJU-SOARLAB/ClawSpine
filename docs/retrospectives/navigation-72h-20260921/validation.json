@@ -1,0 +1,82 @@
+{
+  "date": "2026-09-21",
+  "branch": "main",
+  "git_commit_created": false,
+  "remote_push": false,
+  "original_worktree": {
+    "backup": "/home/user/develop/ClawSpineConsolidation/20260921",
+    "preexisting_files": 949,
+    "unchanged": 934,
+    "modified_by_consolidation": [
+      "docs/benchmarks/README.md",
+      "docs/dev_plan/navigation_2026_9_18.md",
+      "docs/retrospectives/navigation-72h-20260921/session-audit-reviews.json",
+      "AGENTS.md",
+      "docs/README.md",
+      "playground/packages/platform-g1-arena-dsh/src/native.ts",
+      "playground/packages/platform-g1-arena-dsh/test/native-recovery.test.ts",
+      "playground/tools/vla_isaac/docker/serve_unified_scene.py",
+      "playground/tools/vla_isaac/docker/test_unified_scene.py",
+      "scripts/cluster/native-trial.mjs",
+      "scripts/launch_dsh_sim.mjs",
+      "scripts/rsi/profile.mjs",
+      "skills/parallel-evolution/SKILL.md",
+      "test/cluster-native-trial.test.mjs",
+      "test/unified-sim-launcher.test.mjs"
+    ],
+    "deleted": []
+  },
+  "tests": {
+    "pnpm_check": {
+      "status": "passed",
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/pnpm-check.log"
+    },
+    "navigation_node": {
+      "passed": 35,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/navigation-final-tests.log"
+    },
+    "habitat_python": {
+      "passed": 137,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/habitat-final-tests.log"
+    },
+    "memory_python": {
+      "passed": 24,
+      "failed": 0,
+      "log": "/home/user/develop/ClawSpineConsolidation/20260921/memory-tests.log"
+    },
+    "dashboard_fixture": {
+      "passed": 298,
+      "failed": 0,
+      "skipped": 0,
+      "log": "/tmp/navigation-dashboard-fixtures-20260921.log"
+    },
+    "dashboard_run": {
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0,
+      "log": "/tmp/navigation-dashboard-run-20260921.log"
+    },
+    "dashboard_build": {
+      "status": "passed"
+    },
+    "docs_and_secrets": {
+      "status": "passed"
+    }
+  },
+  "archive": {
+    "indexed_paths": 35382,
+    "objects_verified": 4278,
+    "all_mapped": true,
+    "duplicate_original_paths": 0
+  },
+  "limits": [
+    "Software migration checks, not new GPU/native acceptance",
+    "A60 mixed overlay attempt failed and was rolled back; exact source snapshots retained",
+    "New simplified controller/runner is a design, not implemented",
+    "Historical run and frozen trial outcomes preserved"
+  ],
+  "gpu_jobs": 0,
+  "navigation_model_calls": 0
+}

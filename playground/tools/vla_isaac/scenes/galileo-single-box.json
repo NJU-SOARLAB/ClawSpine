@@ -1,0 +1,29 @@
+{
+  "schema": "clawspine.scene-configuration.v1",
+  "background": {"registryName": "galileo_locomanip"},
+  "objects": [
+    {"name": "brown_box", "label": "small brown box", "registryName": "brown_box", "pose": {"position": [0.5785, 0.18, 0.0707], "quaternionWxyz": [0, 0, 1, 0]}},
+    {"name": "blue_sorting_bin", "label": "blue sorting bin", "registryName": "blue_sorting_bin", "pose": {"position": [-0.245, -1.6272, -0.2641], "quaternionWxyz": [0, 0, 0, 1]}}
+  ],
+  "contacts": [
+    {"name": "object_touch", "object": "brown_box", "filterPrimPaths": [
+      "/World/envs/env_0/Robot/left_hand_palm_link",
+      "/World/envs/env_0/Robot/left_hand_index_0_link",
+      "/World/envs/env_0/Robot/left_hand_index_1_link",
+      "/World/envs/env_0/Robot/left_hand_middle_0_link",
+      "/World/envs/env_0/Robot/left_hand_middle_1_link",
+      "/World/envs/env_0/Robot/left_hand_thumb_0_link",
+      "/World/envs/env_0/Robot/left_hand_thumb_1_link",
+      "/World/envs/env_0/Robot/left_hand_thumb_2_link",
+      "/World/envs/env_0/Robot/right_hand_palm_link",
+      "/World/envs/env_0/Robot/right_hand_index_0_link",
+      "/World/envs/env_0/Robot/right_hand_index_1_link",
+      "/World/envs/env_0/Robot/right_hand_middle_0_link",
+      "/World/envs/env_0/Robot/right_hand_middle_1_link",
+      "/World/envs/env_0/Robot/right_hand_thumb_0_link",
+      "/World/envs/env_0/Robot/right_hand_thumb_1_link",
+      "/World/envs/env_0/Robot/right_hand_thumb_2_link",
+      "/World/envs/env_0/blue_sorting_bin/Geometry/sm_bin_20x25x05cm_a01_01"
+    ]}
+  ]
+}

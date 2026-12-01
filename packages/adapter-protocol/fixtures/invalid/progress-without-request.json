@@ -1,0 +1,12 @@
+{
+  "protocol_version": "2.0",
+  "type": "tool.progress",
+  "message_id": "msg_invalid_002",
+  "timestamp_ms": 1786766410000,
+  "payload": {
+    "command_id": "cmd_invalid",
+    "run_id": "run_invalid",
+    "sequence": 0,
+    "progress": 0.1
+  }
+}

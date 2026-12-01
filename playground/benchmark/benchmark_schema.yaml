@@ -1,0 +1,108 @@
+# Benchmark Test Case Schema Definition
+# All benchmark YAML files must conform to this schema
+
+schema_version: "1.0"
+
+fields:
+  name:
+    type: string
+    required: true
+    description: "Unique benchmark name (snake_case)"
+
+  category:
+    type: string
+    required: true
+    enum: [navigation, preemption, concurrency, safety, warmup, reflex, blackboard]
+
+  description:
+    type: string
+    required: true
+
+  setup:
+    type: object
+    required: true
+    fields:
+      robot_type:
+        type: string
+        enum: [any, humanoid, quadruped, drone, turtlesim]
+        description: "Target robot type, 'any' for platform-agnostic tests"
+      required_tools:
+        type: list
+        items: string
+        description: "Tools that must be available for this benchmark"
+      initial_conditions:
+        type: object
+        description: "Expected initial state (position, orientation, etc.)"
+      warmup_config:
+        type: string
+        description: "Path to custom warmup.yaml for this benchmark"
+
+  steps:
+    type: list
+    required: true
+    items:
+      type: object
+      fields:
+        action:
+          type: string
+          enum: [tool_call, wait, assert_blackboard, emit_event, connect_agent]
+        tool:
+          type: string
+          description: "Tool name (required for tool_call action)"
+        args:
+          type: object
+          description: "Arguments for tool_call"
+        agent_id:
+          type: string
+          enum: [safeguard, task, maintenance]
+          default: task
+        priority:
+          type: integer
+          enum: [0, 1, 2]
+        timeout_s:
+          type: number
+          description: "Max time for this step"
+        delay_s:
+          type: number
+          description: "Delay before executing (for wait action)"
+        field:
+          type: string
+          description: "Blackboard field path (for assert_blackboard)"
+        expected:
+          type: any
+          description: "Expected value (for assert_blackboard)"
+
+  metrics:
+    type: list
+    required: true
+    items:
+      type: object
+      fields:
+        name:
+          type: string
+          required: true
+        type:
+          type: string
+          enum: [euclidean_distance, duration, latency, count, boolean, value_match]
+          required: true
+        expected:
+          type: any
+          description: "Expected value for comparison"
+        tolerance:
+          type: number
+          description: "Acceptable error margin"
+        max_acceptable_s:
+          type: number
+          description: "Max acceptable duration in seconds"
+        unit:
+          type: string
+          description: "Measurement unit"
+
+  tags:
+    type: list
+    items: string
+
+  repeat:
+    type: integer
+    default: 1
+    description: "Number of times to repeat the benchmark for statistical significance"

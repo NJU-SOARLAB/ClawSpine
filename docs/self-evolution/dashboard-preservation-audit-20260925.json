@@ -1,0 +1,289 @@
+{
+  "recorded_at": "2026-09-25T15:59:27.885150+00:00",
+  "scope": "stop previous experiment; read-only dashboard capability audit; planning only",
+  "run_id": "qwen-preflight-10h-20260925-clean",
+  "experiment_status": "stopped",
+  "active_task_count": 0,
+  "current_service_mode": "conversation_only",
+  "cloud_journal_summary": {
+    "SUCCEEDED": 22,
+    "FAILED": 20
+  },
+  "cloud_journals": [
+    {
+      "job_id": 57574,
+      "run_id": "cse-0969e3be7804",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57575,
+      "run_id": "cse-2cfc0364b3d9",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57578,
+      "run_id": "cse-0a8415974371",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57579,
+      "run_id": "cse-2756d1e878d7",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57582,
+      "run_id": "cse-58f1d0e8fd08",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57583,
+      "run_id": "cse-8e727c422013",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57587,
+      "run_id": "cse-723f76526b5b",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57588,
+      "run_id": "cse-a94ca529db73",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57609,
+      "run_id": "cse-91742064b21c",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57610,
+      "run_id": "cse-564e0165db6b",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57612,
+      "run_id": "cse-f45dc6619788",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57613,
+      "run_id": "cse-ecab850085a5",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57615,
+      "run_id": "cse-0f79034ed0d0",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57616,
+      "run_id": "cse-6d35614b160a",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57617,
+      "run_id": "cse-1d835c3bdffa",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57618,
+      "run_id": "cse-b476704ef3bf",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57619,
+      "run_id": "cse-5028f5e272ff",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57620,
+      "run_id": "cse-4c5910e04064",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57625,
+      "run_id": "cse-c5c1153302e9",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57626,
+      "run_id": "cse-6f5854777c45",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57627,
+      "run_id": "cse-e3310964d911",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57629,
+      "run_id": "cse-ae8a1484efa0",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57630,
+      "run_id": "cse-aae65027c201",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57631,
+      "run_id": "cse-4e7c628ca906",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57632,
+      "run_id": "cse-28d73aa4e9da",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57633,
+      "run_id": "cse-cc49d3a47c96",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57638,
+      "run_id": "cse-9066c99e6086",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57639,
+      "run_id": "cse-47a8041bfd02",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57640,
+      "run_id": "cse-aa7d12ee98f3",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57641,
+      "run_id": "cse-e48561ffd3c7",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57645,
+      "run_id": "cse-946171e4de51",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57646,
+      "run_id": "cse-5b1cd99aeb77",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57658,
+      "run_id": "cse-dac9cc31163d",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57663,
+      "run_id": "cse-b570b0af89fb",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57671,
+      "run_id": "cse-81bf3695194d",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57672,
+      "run_id": "cse-92fbb473eed4",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57678,
+      "run_id": "cse-5fffa27d8e21",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57680,
+      "run_id": "cse-133cfd52c2a1",
+      "state": "SUCCEEDED"
+    },
+    {
+      "job_id": 57686,
+      "run_id": "cse-b7fb69d2718e",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57687,
+      "run_id": "cse-e297614925bf",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57688,
+      "run_id": "cse-75671e857c4e",
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57689,
+      "run_id": "cse-d624088de274",
+      "state": "FAILED"
+    }
+  ],
+  "latest_cloud_jobs_live_verified": [
+    {
+      "job_id": 57688,
+      "state": "FAILED"
+    },
+    {
+      "job_id": 57689,
+      "state": "FAILED"
+    }
+  ],
+  "automation_disabled": [
+    "clawspine-qwen-observer.timer",
+    "clawspine-qwen-preflight-report.timer",
+    "clawspine-qwen-10h-report.timer",
+    "clawspine-overnight-report-closeout.timer"
+  ],
+  "old_service_stopped": "clawspine-qwen-evolution-10h.service",
+  "current_service_note": "retained conversation_only for explicit manual chat/integrity, disabled boot autostart; no autonomous evolution",
+  "dashboard": {
+    "health": "healthy",
+    "authentication": "none",
+    "listeners": [
+      {
+        "bind_ip": "0.0.0.0",
+        "port": 8895
+      }
+    ],
+    "integrity": {
+      "routes_configured": 0,
+      "probe_requests": 0,
+      "aig_enabled_in_current_projection": false,
+      "manual_check": {
+        "enabled": true,
+        "algorithms": [
+          "quick",
+          "full"
+        ],
+        "periodic": false
+      },
+      "probe_tasks": 0,
+      "projection_file_exists": false
+    },
+    "conversation": {
+      "service_connected": true,
+      "thread_id": null,
+      "messages": 0
+    },
+    "native_recorded_sessions": 29,
+    "route_dry_check": "existing discoverExplicitCodexRoute passed for krill/gpt-6-astra/responses, without model call",
+    "aig_service": "local service running; openapi read exposes /api/v1/relay/models and /api/v1/relay/check/stream",
+    "browser_audit": "not performed: browser setup failed before connection; API/source audit only"
+  },
+  "installed_tools": {
+    "codex": "0.157.0",
+    "hapi": "0.28.0"
+  },
+  "source_revisions": {
+    "cc-connect": "a5c93d9ce1993f7ce136ef454e3f80324758cc1a",
+    "hapi_reviewed_main": "86c88df93baf5d1f738dd4b202078bdf6dec376e",
+    "modeltrace_vendored": "3f0dd2f4b451ad424f3b165a108a468efe4d4d81",
+    "modeltrace_reviewed_main": "55a2e4a55170423b484d701e9a82ab62b268c811",
+    "aig_reviewed_main": "14beb9b9cc5e44546fa4ccd53082ba095dc80210"
+  },
+  "paid_calls_this_audit": 0,
+  "production_code_changes_this_audit": false
+}

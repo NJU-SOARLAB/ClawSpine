@@ -1,0 +1,19 @@
+[Unit]
+Description=ClawSpine AI-Infra-Guard API Checker (loopback only)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/user/.cache/clawspine-aig-upstream
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=AIG_API_CHECKER_LOG_LEVEL=WARNING
+Environment=AIG_API_CHECKER_DATA_DIR=/home/user/.local/share/clawspine-aig/data
+ExecStart=/home/user/.local/share/clawspine-aig/venv/bin/python -m uvicorn services.api_checker.server:app --host 127.0.0.1 --port 8000 --no-access-log
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+UMask=0077
+MemoryMax=1G
+
+[Install]
+WantedBy=default.target

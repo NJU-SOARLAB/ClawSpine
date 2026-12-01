@@ -1,0 +1,12 @@
+{
+  "protocol_version": "2.0",
+  "type": "media.fetch",
+  "message_id": "msg_media_fetch_001",
+  "timestamp_ms": 1786766400710,
+  "session_id": "session_001",
+  "request_id": "media_req_001",
+  "payload": {
+    "media_id": "media_camera_001",
+    "offset": 0
+  }
+}

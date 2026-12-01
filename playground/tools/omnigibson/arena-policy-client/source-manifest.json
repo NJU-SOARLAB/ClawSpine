@@ -1,0 +1,63 @@
+{
+  "schema": "clawspine.arena-policy-client-source.v1",
+  "arenaRevision": "aad4f25f44cc439c363c2b60f1fd170dfd10d2a5",
+  "pinnedImage": "sha256:60c840ec37ba2763bfaa8d6d523179977c0565de6ab24b9ed0c27dea765a8d33",
+  "files": [
+    {
+      "source": "isaaclab_arena/policy/policy_base.py",
+      "sourceSha256": "5ba8fb844d2e0f08a0e18aac474efe0c7f7e5ba1f38770e9ffb618b29d7eb171",
+      "vendored": "arena_policy_client/vendor/policy/policy_base.py",
+      "vendoredSha256": "5ba8fb844d2e0f08a0e18aac474efe0c7f7e5ba1f38770e9ffb618b29d7eb171",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/policy/client_side_policy.py",
+      "sourceSha256": "455f8236b0618a3882c3df7da2c3d5ea0df3d2029595de20f1ab93ee3b5cc9cf",
+      "vendored": "arena_policy_client/vendor/policy/client_side_policy.py",
+      "vendoredSha256": "3010797eb9c0b29cb749fb73e06e053db1098b0374527c6a691dc1e946adfaeb",
+      "change": "Import namespace and bounded socket transport seam only; native class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/policy/action_chunking.py",
+      "sourceSha256": "772dabb7cb03838a7824783fcf8af86331fc4dc21820f052ca4972bd742e42d4",
+      "vendored": "arena_policy_client/vendor/policy/action_chunking.py",
+      "vendoredSha256": "772dabb7cb03838a7824783fcf8af86331fc4dc21820f052ca4972bd742e42d4",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/policy/action_chunking_client.py",
+      "sourceSha256": "ba62cdf4f529b464b2c4f0753257d9d3ace4d0d2e2c1f6df4c478a5557fd65ab",
+      "vendored": "arena_policy_client/vendor/policy/action_chunking_client.py",
+      "vendoredSha256": "9a7573b3896340578af1c36bbaa39e82773cc4f1a0b68d8b3ad266edfd1071be",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/remote_policy/action_protocol.py",
+      "sourceSha256": "c52c9a7b0d3f61223e0dd899e3a4107fe3b81aee748e655c4cfccc5230730254",
+      "vendored": "arena_policy_client/vendor/remote_policy/action_protocol.py",
+      "vendoredSha256": "c52c9a7b0d3f61223e0dd899e3a4107fe3b81aee748e655c4cfccc5230730254",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/remote_policy/policy_client.py",
+      "sourceSha256": "4869558488a8c72c072a764e71372a2103ff131038e6960ba0ea305fef883a5f",
+      "vendored": "arena_policy_client/vendor/remote_policy/policy_client.py",
+      "vendoredSha256": "85b100c7b6b985b0dda7a11ce98b77ec3c519b675892e035e84737103112a70a",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/remote_policy/message_serializer.py",
+      "sourceSha256": "7f1f3270203eb569726ff3f76933563ef6ae1788317213807a6f074481caa6b6",
+      "vendored": "arena_policy_client/vendor/remote_policy/message_serializer.py",
+      "vendoredSha256": "7f1f3270203eb569726ff3f76933563ef6ae1788317213807a6f074481caa6b6",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    },
+    {
+      "source": "isaaclab_arena/remote_policy/remote_policy_config.py",
+      "sourceSha256": "1f94bc57a727eec18898cafcefd0dcf891189a77a833a44ea7ecb89a649f0706",
+      "vendored": "arena_policy_client/vendor/remote_policy/remote_policy_config.py",
+      "vendoredSha256": "1f94bc57a727eec18898cafcefd0dcf891189a77a833a44ea7ecb89a649f0706",
+      "change": "Import namespace only; native numerical/wire class bodies unchanged"
+    }
+  ]
+}

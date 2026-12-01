@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# DeepSeek Harness invokes `pnpm` by name while managing profile
+# plugins. Keep that child operation on the workspace's exact package-manager
+# ABI even when the user's global pnpm or Corepack default differs.
+exec corepack pnpm@11.7.0 "$@"

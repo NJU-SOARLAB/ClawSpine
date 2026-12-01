@@ -1,0 +1,57 @@
+# Site deployment configuration; no credentials or experiment state belong here.
+schema = "clawspine.system.v1"
+ai_routes_file = "/site/private/ai-routes.toml"
+
+[active]
+run_id = "navigation-current"
+run_root = "/site/runs/navigation-current/navigation"
+source_root = "/site/runs/navigation-current/source"
+dashboard_root = "/site/runs/navigation-current/source/tools/self-evolution-dashboard"
+# accounting_config = "/site/runs/navigation-current/memory-accounting.json"
+
+[binaries]
+python = "/usr/bin/python3"
+node = "/site/node24/bin/node"
+codex = "/site/bin/codex"
+# chromium = "/site/chromium/chrome"
+
+[dashboard]
+port = 8895
+alternate_port = 8908
+
+[fresh]
+source_root = "/site/ClawSpine"
+template = "/site/templates/unified-navigation"
+# Selects the research mission, dataset bindings and optimization objectives.
+# Its execution_template, when set, selects the actual benchmark input template.
+task_profile_file = "/site/tasks/vln.toml"
+runs_dir = "/site/runs"
+remote_runs_dir = "/shared-nas/runs"
+
+[shared]
+units = []
+# For Hindsight, explicitly declare the persistent journal and owner receipt.
+# memory_journal = "/site/memory/provider-usage.jsonl"
+# memory_journal_id = "hindsight-site"
+# memory_owner_file = "/site/memory/active-owner.json"
+# backup_env_file = "/site/private/memory-backup.env"
+
+[archives]
+units = []
+
+[legacy]
+disabled_units = []
+
+# User-owned ceiling; the Controller may only choose plans within it.
+[evolution.resources]
+max_gpus = 64
+
+# Starting point for a whole allocation, not per GPU or certified residency.
+# Controller capacity-plan decisions are per candidate and affect future jobs.
+[evolution.scheduling]
+gpus_per_job = 8
+episodes_per_gpu = 32
+fallback_gpus_per_job = [4, 2]
+batch_size = 256
+provider_limit = 256
+review_after_jobs = 2

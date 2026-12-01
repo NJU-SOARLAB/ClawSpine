@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title description">
+  <title id="title">ClawSpine native DSH mobile-manipulation framework</title>
+  <desc id="description">Natural-language input enters the native Mission Operator, then Mission Agent and Manipulation HR. ClawSpine Core validates trusted identity and owns chassis, arms and hands. An authenticated local backend controls one episode with an independent one-second owner watchdog. Real GR00T GPU inference emits native mapped chunks consumed by homie_v2 whole-body control and the actual forty-three-joint Isaac robot. Physics uses CPU PhysX; cameras use GPU RTX. Safeguard performs task approval and asynchronous intent review. The learned intent Safety Kernel remains unimplemented. Actual camera media and native Session events appear in the DSH split dashboard and Trajectory. Strict measured physical witness, measured drain and post-Core resource release produce correlated receipts and independent ten-task scoring. This diagram is an implementation map, not a claim of acceptance.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3569b8"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#18866f"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b77b21"/></marker>
+    <style>
+      text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #17243a; }
+      .title { font-size: 30px; font-weight: 700; }
+      .group { font-size: 16px; font-weight: 700; letter-spacing: 1px; }
+      .heading { font-size: 19px; font-weight: 700; }
+      .body { font-size: 15px; }
+      .small { font-size: 13px; fill: #52647c; }
+      .label { font-size: 13px; fill: #3569b8; }
+      .route { fill: none; stroke: #3569b8; stroke-width: 2.3; stroke-linejoin: round; marker-end: url(#arrow); }
+      .data { fill: none; stroke: #18866f; stroke-width: 2.1; stroke-linejoin: round; marker-end: url(#arrow-green); }
+      .advisory { fill: none; stroke: #b77b21; stroke-width: 2.1; stroke-dasharray: 7 5; marker-end: url(#arrow-amber); }
+      .card { fill: #fff; stroke: #c8d5e8; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="#f6f8fc"/>
+  <text x="32" y="50" class="title">ClawSpine × DSH × GR00T</text>
+  <text x="32" y="77" class="body" fill="#52647c">Native conversations · bounded mobile manipulation · measured end-to-end evidence</text>
+  <rect x="1090" y="29" width="477" height="41" rx="10" fill="#fff4dc" stroke="#e5c992"/>
+  <text x="1110" y="55" class="small" style="fill:#8b621e;font-weight:700">IMPLEMENTATION MAP — NOT AN ACCEPTANCE RESULT</text>
+
+  <rect x="32" y="104" width="1536" height="137" rx="16" fill="#eaf1fc" stroke="#b6cbea"/>
+  <text x="54" y="134" class="group">NATIVE DSH WEB · 0.1.5-alpha.1 · ONE UI, NO PARALLEL CHAT OR FLOATING ROBOT MENU</text>
+  <rect x="54" y="150" width="474" height="69" rx="10" class="card"/>
+  <text x="70" y="177" class="heading">Mission + HR conversations</text>
+  <text x="70" y="201" class="body">User text / native API ingress · Queue / Steer / Stop</text>
+  <rect x="550" y="150" width="460" height="69" rx="10" class="card"/>
+  <text x="567" y="177" class="heading">Split Robot Dashboard</text>
+  <text x="567" y="201" class="body">Actual head + observer cameras · 43 measured joints</text>
+  <rect x="1032" y="150" width="513" height="69" rx="10" class="card"/>
+  <text x="1048" y="177" class="heading">Native Trajectory + task recordings</text>
+  <text x="1048" y="201" class="body">Real model/tool events · window video · explicit provenance</text>
+  <path d="M 154 241 V 320" class="route"/>
+  <text x="172" y="284" class="label">natural-language objective</text>
+  <path d="M 1016 320 V 276 H 1278 V 241" class="data"/>
+  <text x="1080" y="268" class="small">durable native Session events</text>
+
+  <rect x="32" y="320" width="240" height="126" rx="14" class="card"/>
+  <text x="52" y="350" class="heading">Mission Operator</text>
+  <text x="52" y="379" class="body">Real DeepSeek Flash</text>
+  <text x="52" y="403" class="body">One submit_mission</text>
+  <text x="52" y="427" class="small">Fresh native user turn</text>
+  <path d="M 272 383 H 310" class="route"/>
+  <rect x="310" y="320" width="240" height="126" rx="14" class="card"/>
+  <text x="330" y="350" class="heading">Mission Agent</text>
+  <text x="330" y="379" class="body">Real DeepSeek Flash</text>
+  <text x="330" y="403" class="body">Current scene + goal catalog</text>
+  <text x="330" y="427" class="small">Typed HR delegation</text>
+  <path d="M 550 383 H 588" class="route"/>
+  <rect x="588" y="320" width="240" height="126" rx="14" class="card"/>
+  <text x="608" y="350" class="heading">Manipulation HR</text>
+  <text x="608" y="379" class="body">Real DeepSeek Flash</text>
+  <text x="608" y="403" class="body">Camera + measured scene</text>
+  <text x="608" y="427" class="small">One execute_manipulation</text>
+  <path d="M 828 383 H 866" class="route"/>
+  <rect x="866" y="320" width="300" height="126" rx="14" fill="#e8f3ff" stroke="#8daedb" stroke-width="1.5"/>
+  <text x="886" y="350" class="heading">ClawSpine Core</text>
+  <text x="886" y="379" class="body">Trusted invocation + exact goal</text>
+  <text x="886" y="403" class="body">Exclusive chassis / arms / hands</text>
+  <text x="886" y="427" class="small">Cancellation + two-phase finalization</text>
+  <path d="M 1166 383 H 1204" class="route"/>
+  <rect x="1204" y="320" width="364" height="126" rx="14" fill="#e8f3ff" stroke="#8daedb" stroke-width="1.5"/>
+  <text x="1224" y="350" class="heading">Authenticated local backend</text>
+  <text x="1224" y="379" class="body">One episode · durable admission identities</text>
+  <text x="1224" y="403" class="body">Independent 1 s owner watchdog</text>
+  <text x="1224" y="427" class="small">No model-authored reset, authority or action API</text>
+
+  <rect x="32" y="520" width="760" height="315" rx="16" fill="#fff8e9" stroke="#e3cca0"/>
+  <text x="54" y="551" class="group" style="fill:#926526">SAFETY / AUTHORITY — INTENT LEVEL, NOT JOINT-BY-JOINT</text>
+  <rect x="54" y="575" width="338" height="119" rx="12" fill="#fff" stroke="#d9b778"/>
+  <text x="73" y="605" class="heading">LLM Safeguard</text>
+  <text x="73" y="633" class="body">Task-level approval before delegation</text>
+  <text x="73" y="657" class="body">Asynchronous Core intent review</text>
+  <text x="73" y="680" class="small">Block / emergency can cancel execution</text>
+  <rect x="414" y="575" width="355" height="119" rx="12" fill="#fff" stroke="#c8a773" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="433" y="605" class="heading">Learned intent Safety Kernel</text>
+  <text x="433" y="633" class="body">UNIMPLEMENTED PLACEHOLDER</text>
+  <text x="433" y="657" class="body">Future HR / Low Reflex intent auditing</text>
+  <text x="433" y="680" class="small">No trained safety guarantee claimed</text>
+  <text x="54" y="730" class="body">Maintenance HR: health assessment + typed idle / stop requests.</text>
+  <text x="54" y="755" class="body">Lost heartbeat / Stop revokes execution rights, not semantic risk scores.</text>
+  <text x="54" y="780" class="body">Inference is outside the control lock; late output cannot re-enable motion.</text>
+  <text x="54" y="811" class="small">Simulation-only evaluation; no arbitrary-object or real-hardware safety claim.</text>
+  <path d="M 430 446 V 485 H 222 V 575" class="advisory"/>
+  <text x="45" y="481" class="small">explicit task approval</text>
+  <path d="M 944 446 V 496 H 742 V 520" class="advisory"/>
+  <text x="578" y="488" class="small">async review / stop path</text>
+
+  <path d="M 1270 446 V 481 H 1016 V 520" class="route"/>
+  <text x="1134" y="475" class="label">observations / policy RPC</text>
+  <rect x="866" y="520" width="300" height="126" rx="14" class="card"/>
+  <text x="886" y="550" class="heading">GR00T N1.6 · real VLA</text>
+  <text x="886" y="580" class="body">Pinned G1 locomomanip checkpoint</text>
+  <text x="886" y="604" class="body">Actual RGB + proprioceptive state</text>
+  <text x="886" y="628" class="small">GPU inference · native action chunks</text>
+  <path d="M 1166 583 H 1204" class="route"/>
+  <rect x="1204" y="520" width="364" height="126" rx="14" class="card"/>
+  <text x="1224" y="550" class="heading">Native mapping + homie_v2</text>
+  <text x="1224" y="580" class="body">50D mapped chunk → whole-body control</text>
+  <text x="1224" y="604" class="body">43 real joint measurements / targets</text>
+  <text x="1224" y="628" class="small">No legacy 29DoF LeggedLab controller</text>
+  <path d="M 1485 446 V 520" class="route"/>
+  <text x="1290" y="505" class="label">episode execution authority</text>
+  <path d="M 1386 646 V 718" class="route"/>
+  <text x="1403" y="687" class="label">control steps</text>
+  <rect x="866" y="718" width="702" height="150" rx="14" fill="#e9f7f1" stroke="#95c8b8" stroke-width="1.5"/>
+  <text x="887" y="749" class="heading">Isaac Sim 5.1 · Galileo scene · actual 43DoF G1</text>
+  <text x="887" y="780" class="body">Dynamic brown box + source shelf + blue bin · no attachment or teleport during an episode</text>
+  <text x="887" y="806" class="body">CPU PhysX (5 ms physics / 20 ms control) · GPU RTX cameras</text>
+  <text x="887" y="837" class="small">Disclosed measurement profile: box + bin sleep disabled; real filtered contacts, no forward-fill</text>
+  <path d="M 866 788 H 832 V 583 H 866" class="data"/>
+  <text x="852" y="704" class="small" transform="rotate(-90 852 704)">actual observations</text>
+  <path d="M 1568 791 H 1586 V 252 H 780 V 241" class="data"/>
+  <text x="1355" y="246" class="small">actual head / observer media</text>
+
+  <path d="M 1217 868 V 894 H 268 V 946" class="data"/>
+  <text x="687" y="888" class="small">actual post-physics measurements + episode identity</text>
+  <rect x="32" y="921" width="1536" height="167" rx="16" fill="#edf5f4" stroke="#adcfc5"/>
+  <rect x="53" y="946" width="430" height="118" rx="12" class="card"/>
+  <text x="72" y="975" class="heading">Strict physical witness</text>
+  <text x="72" y="1002" class="body">Lift + bilateral contact carry + contained placement</text>
+  <text x="72" y="1026" class="body">Release + measured stable stop · real VLA counters</text>
+  <text x="72" y="1050" class="small">Per-physics JSONL + paired camera time index</text>
+  <path d="M 483 1005 H 520" class="data"/>
+  <rect x="520" y="946" width="490" height="118" rx="12" class="card"/>
+  <text x="539" y="975" class="heading">Measured drain → Core release → receipt</text>
+  <text x="539" y="1002" class="body">Host independently verifies all resource leases released</text>
+  <text x="539" y="1026" class="body">Backend acknowledges the same run / session / episode</text>
+  <text x="539" y="1050" class="small">Failed/cancelled attempts cannot mint completed receipts</text>
+  <path d="M 1010 1005 H 1048" class="data"/>
+  <rect x="1048" y="946" width="498" height="118" rx="12" class="card"/>
+  <text x="1067" y="975" class="heading">Native terminal chain + independent scorer</text>
+  <text x="1067" y="1002" class="body">manipulation_complete → mission_commit → user result</text>
+  <text x="1067" y="1026" class="body">10 fixed trials · ≥7 successes · all 10 three-view videos</text>
+  <text x="1067" y="1050" class="small">No success inferred from LLM prose or a video alone</text>
+</svg>

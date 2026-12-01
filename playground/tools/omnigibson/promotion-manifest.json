@@ -1,0 +1,436 @@
+{
+  "schema": "clawspine.omnigibson-source-promotion.v1",
+  "capturedAt": "2026-09-12",
+  "deploymentStatus": "promotion-candidate-not-active-deployment",
+  "promotionGpuTested": false,
+  "currentPrivateLauncherChanged": false,
+  "origin": "independent omnigibson-development tree; immutable run snapshots retain their own provenance",
+  "exclude": [
+    "environment",
+    "weights",
+    "meshes",
+    "robot-usd",
+    "encrypted-scenes",
+    "credentials",
+    "recordings",
+    "private-goal-predicates"
+  ],
+  "files": [
+    {
+      "path": "g1-adapter/g1_bridge/__init__.py",
+      "sourceSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "promotedSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "bytes": 39,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/assets.py",
+      "sourceSha256": "863d8401106f65ff8df03d682bc5500788aa36fd3d87f66cfdd1ba0553d58a21",
+      "promotedSha256": "863d8401106f65ff8df03d682bc5500788aa36fd3d87f66cfdd1ba0553d58a21",
+      "bytes": 1110,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/bridge.py",
+      "sourceSha256": "e9df2341546a9757dd8cd2f664182e0f40581bc83647b713c12514725045cb47",
+      "promotedSha256": "e9df2341546a9757dd8cd2f664182e0f40581bc83647b713c12514725045cb47",
+      "bytes": 8250,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/model.py",
+      "sourceSha256": "134abae4815370cd077a052a49945aa288a641c36a7c3ace168e6f00afd8a6ae",
+      "promotedSha256": "134abae4815370cd077a052a49945aa288a641c36a7c3ace168e6f00afd8a6ae",
+      "bytes": 617,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/native_math.py",
+      "sourceSha256": "fa714c27f95ff832fd357e126d0c48b1914a2b9bf3f41dd6e8f5276f2b6b480b",
+      "promotedSha256": "fa714c27f95ff832fd357e126d0c48b1914a2b9bf3f41dd6e8f5276f2b6b480b",
+      "bytes": 972,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/robot-spec.json",
+      "sourceSha256": "248bbb07fa531614afbf91e95ab9a1767aa6bb8c3224d8b555b0e3ab2f0293a1",
+      "promotedSha256": "248bbb07fa531614afbf91e95ab9a1767aa6bb8c3224d8b555b0e3ab2f0293a1",
+      "bytes": 19488,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/__init__.py",
+      "sourceSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "promotedSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "bytes": 39,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/__init__.py",
+      "sourceSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "promotedSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "bytes": 39,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/config/g1_homie_v2.yaml",
+      "sourceSha256": "de161f68111a6e11fa8e4d267c5557822aca23716b835ae6af008ebff37f5bfe",
+      "promotedSha256": "de161f68111a6e11fa8e4d267c5557822aca23716b835ae6af008ebff37f5bfe",
+      "bytes": 733,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/policy/__init__.py",
+      "sourceSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "promotedSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "bytes": 39,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/policy/base.py",
+      "sourceSha256": "59096d7a0d78ffe1f634065ba12eb098ec28b3b097c0adec189f8da06832c5c0",
+      "promotedSha256": "59096d7a0d78ffe1f634065ba12eb098ec28b3b097c0adec189f8da06832c5c0",
+      "bytes": 1593,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/policy/g1_decoupled_whole_body_policy.py",
+      "sourceSha256": "77e032a30d0d476b5eac1429f34508a0bed205863bbb1b7830d9878ef1190fe5",
+      "promotedSha256": "77e032a30d0d476b5eac1429f34508a0bed205863bbb1b7830d9878ef1190fe5",
+      "bytes": 3393,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/policy/g1_homie_policy.py",
+      "sourceSha256": "ea3acf49292b2573206b06f7e2eb3fbbc8cd6053fb40bd5eb24559475bce067e",
+      "promotedSha256": "ea3acf49292b2573206b06f7e2eb3fbbc8cd6053fb40bd5eb24559475bce067e",
+      "bytes": 10739,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/policy/identity_policy.py",
+      "sourceSha256": "ba63fa5a06c3eb239d25646974b362c1506e108356e978141a4a43b0fe32f067",
+      "promotedSha256": "ba63fa5a06c3eb239d25646974b362c1506e108356e978141a4a43b0fe32f067",
+      "bytes": 670,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/utils/__init__.py",
+      "sourceSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "promotedSha256": "1e434c6e06457f6f0d7503bfbd0cbab315912b4cd44623d87663c116f9ec7a4e",
+      "bytes": 39,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/g1_bridge/vendor/homie/utils/homie_utils.py",
+      "sourceSha256": "3245bad18d917f81ba14ceec95b5654d781af03ee68d6cdd72055719cebdc843",
+      "promotedSha256": "3245bad18d917f81ba14ceec95b5654d781af03ee68d6cdd72055719cebdc843",
+      "bytes": 1821,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/reference/g1.py",
+      "sourceSha256": "b6347c3c82907bc7b0fdc00c2ca4a175b9b603d8e8aa028b74889a7baa0b4ab9",
+      "promotedSha256": "b6347c3c82907bc7b0fdc00c2ca4a175b9b603d8e8aa028b74889a7baa0b4ab9",
+      "bytes": 31273,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/reference/g1_decoupled_wbc_joint_action.py",
+      "sourceSha256": "fb7966085c5a9e24bc60f536f5425dee35d5b1396b3fce757b79df3538ca91de",
+      "promotedSha256": "fb7966085c5a9e24bc60f536f5425dee35d5b1396b3fce757b79df3538ca91de",
+      "bytes": 9823,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/reference/g1_supplemental_info.py",
+      "sourceSha256": "78bb3f6bc4e296f5148e68844867eec1a9c3d188344be92818794ff5b42f8559",
+      "promotedSha256": "78bb3f6bc4e296f5148e68844867eec1a9c3d188344be92818794ff5b42f8559",
+      "bytes": 13145,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/reference/loco_manip_g1_joints_order_43dof.yaml",
+      "sourceSha256": "f8821a42a0b19f9e0fe97f8abe552f48e07ad73096704b2927e28b61be55ca69",
+      "promotedSha256": "f8821a42a0b19f9e0fe97f8abe552f48e07ad73096704b2927e28b61be55ca69",
+      "bytes": 1420,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/reference/run_policy.py",
+      "sourceSha256": "a1931aef2c7b35ef82e8ee469cb3eb97e23a88a58ba9e0eca0ae1ff3f5303c0a",
+      "promotedSha256": "a1931aef2c7b35ef82e8ee469cb3eb97e23a88a58ba9e0eca0ae1ff3f5303c0a",
+      "bytes": 5434,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/__init__.py",
+      "sourceSha256": "fa34f3a1050a5b67bce101721251846aebdf0059c644ff698a1428cb0716e15c",
+      "promotedSha256": "fa34f3a1050a5b67bce101721251846aebdf0059c644ff698a1428cb0716e15c",
+      "bytes": 485,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/client.py",
+      "sourceSha256": "aceedacb580ce6246f3eba7bade88605ac50968c012b02f81c987e7b8b66520b",
+      "promotedSha256": "aceedacb580ce6246f3eba7bade88605ac50968c012b02f81c987e7b8b66520b",
+      "bytes": 6026,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/transport.py",
+      "sourceSha256": "1c13127895979a8f009ce07db19d79e06fbfda77d7920e721694dbfdc8611677",
+      "promotedSha256": "1c13127895979a8f009ce07db19d79e06fbfda77d7920e721694dbfdc8611677",
+      "bytes": 1784,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/__init__.py",
+      "sourceSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "promotedSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "bytes": 77,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/policy/__init__.py",
+      "sourceSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "promotedSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "bytes": 77,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/policy/action_chunking.py",
+      "sourceSha256": "772dabb7cb03838a7824783fcf8af86331fc4dc21820f052ca4972bd742e42d4",
+      "promotedSha256": "772dabb7cb03838a7824783fcf8af86331fc4dc21820f052ca4972bd742e42d4",
+      "bytes": 3748,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/policy/action_chunking_client.py",
+      "sourceSha256": "9a7573b3896340578af1c36bbaa39e82773cc4f1a0b68d8b3ad266edfd1071be",
+      "promotedSha256": "9a7573b3896340578af1c36bbaa39e82773cc4f1a0b68d8b3ad266edfd1071be",
+      "bytes": 6108,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/policy/client_side_policy.py",
+      "sourceSha256": "3010797eb9c0b29cb749fb73e06e053db1098b0374527c6a691dc1e946adfaeb",
+      "promotedSha256": "3010797eb9c0b29cb749fb73e06e053db1098b0374527c6a691dc1e946adfaeb",
+      "bytes": 7131,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/policy/policy_base.py",
+      "sourceSha256": "5ba8fb844d2e0f08a0e18aac474efe0c7f7e5ba1f38770e9ffb618b29d7eb171",
+      "promotedSha256": "5ba8fb844d2e0f08a0e18aac474efe0c7f7e5ba1f38770e9ffb618b29d7eb171",
+      "bytes": 3350,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/remote_policy/__init__.py",
+      "sourceSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "promotedSha256": "aaa6b8487794886a26baa48fa199d29f79e706753f18ffa47d122c80b8441111",
+      "bytes": 77,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/remote_policy/action_protocol.py",
+      "sourceSha256": "c52c9a7b0d3f61223e0dd899e3a4107fe3b81aee748e655c4cfccc5230730254",
+      "promotedSha256": "c52c9a7b0d3f61223e0dd899e3a4107fe3b81aee748e655c4cfccc5230730254",
+      "bytes": 2772,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/remote_policy/message_serializer.py",
+      "sourceSha256": "7f1f3270203eb569726ff3f76933563ef6ae1788317213807a6f074481caa6b6",
+      "promotedSha256": "7f1f3270203eb569726ff3f76933563ef6ae1788317213807a6f074481caa6b6",
+      "bytes": 4521,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/remote_policy/policy_client.py",
+      "sourceSha256": "85b100c7b6b985b0dda7a11ce98b77ec3c519b675892e035e84737103112a70a",
+      "promotedSha256": "85b100c7b6b985b0dda7a11ce98b77ec3c519b675892e035e84737103112a70a",
+      "bytes": 4708,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/arena_policy_client/vendor/remote_policy/remote_policy_config.py",
+      "sourceSha256": "1f94bc57a727eec18898cafcefd0dcf891189a77a833a44ea7ecb89a649f0706",
+      "promotedSha256": "1f94bc57a727eec18898cafcefd0dcf891189a77a833a44ea7ecb89a649f0706",
+      "bytes": 459,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/serve_og_scene.py",
+      "sourceSha256": "d0da4a1f49964e281719acaa00a6f46f1b8ad6ea1e99598fdd15247c6c5ce4b2",
+      "promotedSha256": "d0da4a1f49964e281719acaa00a6f46f1b8ad6ea1e99598fdd15247c6c5ce4b2",
+      "bytes": 28877,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/og_scene_session.py",
+      "sourceSha256": "d8d995105f37ea758884674df3482bbdac1185e6ab152c1794c114cbefa10bd8",
+      "promotedSha256": "d8d995105f37ea758884674df3482bbdac1185e6ab152c1794c114cbefa10bd8",
+      "bytes": 24376,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/probe_og_scene.py",
+      "sourceSha256": "9961cb6294a2bd62d8769dcd60b5ba96e1dffbb9039e46bf54ceadac309b22ab",
+      "promotedSha256": "1387ca3abc2ad4e37a266e63c21ea045ab1effc2a1ad9e2056bc42431d5c807d",
+      "bytes": 33191,
+      "status": "promotion-only-change",
+      "change": "State root now defaults to Path.home() and allows CLAWSPINE_OG_STATE_ROOT; not GPU-tested promoted bytes"
+    },
+    {
+      "path": "runtime/og_unified_transport.py",
+      "sourceSha256": "75185b298f573d18ba07318ab49398b7b5d068802605c7da328a32e96e029c96",
+      "promotedSha256": "75185b298f573d18ba07318ab49398b7b5d068802605c7da328a32e96e029c96",
+      "bytes": 15681,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/og_native_navigation.py",
+      "sourceSha256": "b772d7919edf401b1861289c4dbc5df8cd649eaa3c8fd2e3ce07278916f1cbd8",
+      "promotedSha256": "b772d7919edf401b1861289c4dbc5df8cd649eaa3c8fd2e3ce07278916f1cbd8",
+      "bytes": 3408,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/preflight_og_runtime.py",
+      "sourceSha256": "beaa2c98c53afea67b52b1909589878a8422e370b4aaea521113af856c91e365",
+      "promotedSha256": "beaa2c98c53afea67b52b1909589878a8422e370b4aaea521113af856c91e365",
+      "bytes": 6230,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/og-body-source-manifest.json",
+      "sourceSha256": "5cc1cc8d879f54adc751620eab4a1dcd8681d51e815a7897f50a3fdb6eb1089c",
+      "promotedSha256": "5cc1cc8d879f54adc751620eab4a1dcd8681d51e815a7897f50a3fdb6eb1089c",
+      "bytes": 1206,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/test_probe_configuration.py",
+      "sourceSha256": "7b494231d9d527ab2635f46a9101b64e6ca44f417eb8b6ba64f68e268ecdd442",
+      "promotedSha256": "ebae82fd62f6662a29e47eaec55974c58c218d008f365259db37812b8bf66e43",
+      "bytes": 9976,
+      "status": "promotion-only-change",
+      "change": "Test code resolves maintained module relative to its own file"
+    },
+    {
+      "path": "runtime/test_scene_session.py",
+      "sourceSha256": "6943e6934d38633877474bafe4fc0ca08f88148b180150f39589e83c6c41cf4f",
+      "promotedSha256": "6943e6934d38633877474bafe4fc0ca08f88148b180150f39589e83c6c41cf4f",
+      "bytes": 5757,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "runtime/test_serve_og_scene.py",
+      "sourceSha256": "aad90b1395b09dc1da1afe794c0e4ed9e3982a4b4ffcde73a91d5e468a333403",
+      "promotedSha256": "aad90b1395b09dc1da1afe794c0e4ed9e3982a4b4ffcde73a91d5e468a333403",
+      "bytes": 15584,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/source-manifest.json",
+      "sourceSha256": "06503a9c434843c1e169e2368d5dc7f533c8624515c4cdf5be7bef0350221b24",
+      "promotedSha256": "06503a9c434843c1e169e2368d5dc7f533c8624515c4cdf5be7bef0350221b24",
+      "bytes": 5115,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/LICENSE-ARENA.md",
+      "sourceSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "promotedSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "bytes": 11370,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/LICENSE-ISAACLAB.txt",
+      "sourceSha256": "df351ebfa8af317bf5a9ad83df63a8b68e4f5c04b71f30767cdb27aa434eac62",
+      "promotedSha256": "df351ebfa8af317bf5a9ad83df63a8b68e4f5c04b71f30767cdb27aa434eac62",
+      "bytes": 1630,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "g1-adapter/test_g1_bridge.py",
+      "sourceSha256": "72707ba1943c2f66c967fa528e81e790f1d1b8fceabdea630b9075d5f16bc585",
+      "promotedSha256": "72707ba1943c2f66c967fa528e81e790f1d1b8fceabdea630b9075d5f16bc585",
+      "bytes": 12982,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/source-manifest.json",
+      "sourceSha256": "b3ccbdf8cfa70a2c8c7b8e531f880f8e2a8b102f5b0848a075f4cc9b8f332a70",
+      "promotedSha256": "b3ccbdf8cfa70a2c8c7b8e531f880f8e2a8b102f5b0848a075f4cc9b8f332a70",
+      "bytes": 3649,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/LICENSE-ARENA.md",
+      "sourceSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "promotedSha256": "1296f601b312777d3aaaf3c36a9999f489a0e0d1dc5a341fedeccf25918366f1",
+      "bytes": 11370,
+      "status": "byte-identical",
+      "change": "none"
+    },
+    {
+      "path": "arena-policy-client/test_native_client.py",
+      "sourceSha256": "9e0dc61aeae540bcd055296f390a09403a219ee1f322b20a3cab8c424c1f9adf",
+      "promotedSha256": "9e0dc61aeae540bcd055296f390a09403a219ee1f322b20a3cab8c424c1f9adf",
+      "bytes": 14204,
+      "status": "byte-identical",
+      "change": "none"
+    }
+  ]
+}

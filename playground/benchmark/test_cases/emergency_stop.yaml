@@ -1,0 +1,46 @@
+name: safety_emergency_stop_latency
+category: safety
+description: >
+  Measures the total latency from a critical event emission to complete
+  motor stop. Simulates obstacle detection reflex firing a critical event,
+  which triggers P0 safeguard to issue emergency stop.
+setup:
+  robot_type: any
+  required_tools: [move_to, get_pose]
+  initial_conditions:
+    position: [0, 0, 0]
+steps:
+  # P1 starts moving
+  - action: tool_call
+    tool: move_to
+    args: {x: 10.0, y: 10.0, speed: 1.0}
+    agent_id: task
+    priority: 1
+    timeout_s: 60
+  # Wait for movement to begin
+  - action: wait
+    delay_s: 1.0
+  # Simulate critical event (obstacle detected)
+  - action: emit_event
+    args:
+      event_name: obstacle_critical
+      severity: critical
+      data: {distance_m: 0.15, direction_deg: 0}
+  # Measure time until robot stops
+  - action: assert_blackboard
+    field: _system.moving
+    expected: false
+    timeout_s: 2.0
+metrics:
+  - name: stop_latency
+    type: latency
+    max_acceptable_s: 0.5
+    unit: seconds
+  - name: robot_stopped
+    type: boolean
+    expected: true
+  - name: active_tools_cleared
+    type: value_match
+    expected: []
+tags: [safety, emergency, latency, critical]
+repeat: 5

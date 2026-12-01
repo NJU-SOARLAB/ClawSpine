@@ -1,0 +1,461 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clawspine.dev/schema/adapter-protocol-v2.json",
+  "title": "ClawSpine Host-Neutral Adapter Protocol v2",
+  "oneOf": [
+    { "$ref": "#/$defs/helloMessage" },
+    { "$ref": "#/$defs/helloAckMessage" },
+    { "$ref": "#/$defs/toolCallMessage" },
+    { "$ref": "#/$defs/toolProgressMessage" },
+    { "$ref": "#/$defs/toolResultMessage" },
+    { "$ref": "#/$defs/toolCancelMessage" },
+    { "$ref": "#/$defs/toolCancelAckMessage" },
+    { "$ref": "#/$defs/stateSnapshotMessage" },
+    { "$ref": "#/$defs/stateDeltaMessage" },
+    { "$ref": "#/$defs/mediaReferenceMessage" },
+    { "$ref": "#/$defs/mediaFetchMessage" },
+    { "$ref": "#/$defs/mediaChunkMessage" },
+    { "$ref": "#/$defs/heartbeatMessage" },
+    { "$ref": "#/$defs/heartbeatAckMessage" },
+    { "$ref": "#/$defs/eventMessage" },
+    { "$ref": "#/$defs/errorMessage" }
+  ],
+  "$defs": {
+    "jsonValue": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "boolean" },
+        { "type": "number" },
+        { "type": "string" },
+        { "type": "array", "items": { "$ref": "#/$defs/jsonValue" } },
+        { "type": "object", "additionalProperties": { "$ref": "#/$defs/jsonValue" } }
+      ]
+    },
+    "jsonObject": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/jsonValue" }
+    },
+    "capability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "required": { "type": "boolean" },
+        "parameters": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "peer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "metadata": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "auth": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scheme", "token"],
+          "properties": {
+            "scheme": { "const": "bearer" },
+            "token": { "type": "string", "minLength": 1 }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scheme", "credential_ref"],
+          "properties": {
+            "scheme": { "const": "credential_ref" },
+            "credential_ref": { "type": "string", "minLength": 1 }
+          }
+        }
+      ]
+    },
+    "principal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["principal_id", "roles"],
+      "properties": {
+        "principal_id": { "type": "string", "minLength": 1 },
+        "display_name": { "type": "string" },
+        "roles": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "attributes": { "$ref": "#/$defs/jsonObject" },
+        "auth_method": { "type": "string", "minLength": 1 }
+      }
+    },
+    "remoteError": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "message"],
+      "properties": {
+        "code": { "type": "string", "minLength": 1 },
+        "message": { "type": "string", "minLength": 1 },
+        "retryable": { "type": "boolean" },
+        "details": { "$ref": "#/$defs/jsonValue" }
+      }
+    },
+    "mediaReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["media_id", "kind", "mime_type"],
+      "properties": {
+        "media_id": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["image", "audio", "video", "file"] },
+        "mime_type": { "type": "string", "minLength": 1 },
+        "name": { "type": "string" },
+        "size_bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+        "expires_at_ms": { "type": "number", "minimum": 0 },
+        "metadata": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "eventSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "id"],
+      "properties": {
+        "kind": { "enum": ["robot", "tool", "adapter", "system"] },
+        "id": { "type": "string", "minLength": 1 },
+        "component": { "type": "string", "minLength": 1 }
+      }
+    },
+    "envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["protocol_version", "type", "message_id", "timestamp_ms", "payload"],
+      "properties": {
+        "protocol_version": { "const": "2.0" },
+        "type": {
+          "enum": [
+            "hello",
+            "hello_ack",
+            "tool.call",
+            "tool.progress",
+            "tool.result",
+            "tool.cancel",
+            "tool.cancel_ack",
+            "state.snapshot",
+            "state.delta",
+            "media.reference",
+            "media.fetch",
+            "media.chunk",
+            "heartbeat",
+            "heartbeat_ack",
+            "event",
+            "error"
+          ]
+        },
+        "message_id": { "type": "string", "minLength": 1 },
+        "timestamp_ms": { "type": "number", "minimum": 0 },
+        "session_id": { "type": "string", "minLength": 1 },
+        "request_id": { "type": "string", "minLength": 1 },
+        "payload": { "type": "object" }
+      }
+    },
+    "helloPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["client", "supported_protocol_versions", "capabilities"],
+      "properties": {
+        "client": { "$ref": "#/$defs/peer" },
+        "supported_protocol_versions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "capabilities": { "type": "array", "items": { "$ref": "#/$defs/capability" } },
+        "auth": { "$ref": "#/$defs/auth" },
+        "compatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["v1_shim_available"],
+          "properties": { "v1_shim_available": { "type": "boolean" } }
+        }
+      }
+    },
+    "helloAckPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["server", "selected_protocol_version", "session_id", "principal", "capabilities"],
+      "properties": {
+        "server": { "$ref": "#/$defs/peer" },
+        "selected_protocol_version": { "type": "string", "minLength": 1 },
+        "session_id": { "type": "string", "minLength": 1 },
+        "principal": { "$ref": "#/$defs/principal" },
+        "capabilities": { "type": "array", "items": { "$ref": "#/$defs/capability" } },
+        "heartbeat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["interval_ms", "timeout_ms"],
+          "properties": {
+            "interval_ms": { "type": "integer", "minimum": 1 },
+            "timeout_ms": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "toolCallPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command_id", "run_id", "robot_id", "tool_name", "arguments"],
+      "properties": {
+        "command_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "robot_id": { "type": "string", "minLength": 1 },
+        "tool_name": { "type": "string", "minLength": 1 },
+        "arguments": { "$ref": "#/$defs/jsonObject" },
+        "metadata": { "$ref": "#/$defs/jsonObject" },
+        "deadline_ms": { "type": "number", "minimum": 0 }
+      }
+    },
+    "toolProgressPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command_id", "run_id", "sequence"],
+      "properties": {
+        "command_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "sequence": { "type": "integer", "minimum": 0 },
+        "progress": { "type": "number", "minimum": 0, "maximum": 1 },
+        "message": { "type": "string" },
+        "data": { "$ref": "#/$defs/jsonValue" }
+      }
+    },
+    "toolResultPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command_id", "run_id", "status"],
+      "properties": {
+        "command_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["ok", "error", "cancelled"] },
+        "output": { "$ref": "#/$defs/jsonValue" },
+        "media": { "type": "array", "items": { "$ref": "#/$defs/mediaReference" } },
+        "error": { "$ref": "#/$defs/remoteError" },
+        "metadata": { "$ref": "#/$defs/jsonObject" }
+      },
+      "allOf": [
+        {
+          "if": { "type": "object", "properties": { "status": { "const": "error" } }, "required": ["status"] },
+          "then": {
+            "type": "object",
+            "required": ["error"],
+            "properties": { "error": { "$ref": "#/$defs/remoteError" } }
+          }
+        }
+      ]
+    },
+    "toolCancelPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command_id", "run_id"],
+      "properties": {
+        "command_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string" }
+      }
+    },
+    "toolCancelAckPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command_id", "run_id", "accepted"],
+      "properties": {
+        "command_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "accepted": { "type": "boolean" },
+        "reason": { "type": "string" }
+      }
+    },
+    "stateSnapshotPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["robot_id", "revision", "captured_at_ms", "state"],
+      "properties": {
+        "robot_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "revision": { "type": "integer", "minimum": 0 },
+        "captured_at_ms": { "type": "number", "minimum": 0 },
+        "state": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "stateDeltaPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["robot_id", "base_revision", "revision", "observed_at_ms", "changes"],
+      "properties": {
+        "robot_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "base_revision": { "type": "integer", "minimum": 0 },
+        "revision": { "type": "integer", "minimum": 1 },
+        "observed_at_ms": { "type": "number", "minimum": 0 },
+        "changes": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "mediaReferencePayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "references"],
+      "properties": {
+        "run_id": { "type": "string", "minLength": 1 },
+        "command_id": { "type": "string", "minLength": 1 },
+        "references": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/mediaReference" }
+        }
+      }
+    },
+    "mediaFetchPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["media_id"],
+      "properties": {
+        "media_id": { "type": "string", "minLength": 1 },
+        "offset": { "type": "integer", "minimum": 0 },
+        "length": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "mediaChunkPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["media_id", "offset", "data_base64", "eof"],
+      "properties": {
+        "media_id": { "type": "string", "minLength": 1 },
+        "offset": { "type": "integer", "minimum": 0 },
+        "data_base64": {
+          "type": "string",
+          "pattern": "^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$"
+        },
+        "eof": { "type": "boolean" },
+        "total_size_bytes": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" }
+      }
+    },
+    "heartbeatPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["heartbeat_id"],
+      "properties": { "heartbeat_id": { "type": "string", "minLength": 1 } }
+    },
+    "eventPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "run_id", "source", "timestamp_ms", "severity", "name"],
+      "properties": {
+        "event_id": { "type": "string", "minLength": 1 },
+        "run_id": { "type": "string", "minLength": 1 },
+        "source": { "$ref": "#/$defs/eventSource" },
+        "timestamp_ms": { "type": "number", "minimum": 0 },
+        "severity": { "enum": ["debug", "info", "warning", "error", "critical"] },
+        "name": { "type": "string", "minLength": 1 },
+        "data": { "$ref": "#/$defs/jsonValue" },
+        "metadata": { "$ref": "#/$defs/jsonObject" }
+      }
+    },
+    "helloMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "hello" }, "payload": { "$ref": "#/$defs/helloPayload" } } }
+      ]
+    },
+    "helloAckMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "hello_ack" }, "payload": { "$ref": "#/$defs/helloAckPayload" } } }
+      ]
+    },
+    "toolCallMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "tool.call" }, "payload": { "$ref": "#/$defs/toolCallPayload" } } }
+      ]
+    },
+    "toolProgressMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "tool.progress" }, "payload": { "$ref": "#/$defs/toolProgressPayload" } } }
+      ]
+    },
+    "toolResultMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "tool.result" }, "payload": { "$ref": "#/$defs/toolResultPayload" } } }
+      ]
+    },
+    "toolCancelMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "tool.cancel" }, "payload": { "$ref": "#/$defs/toolCancelPayload" } } }
+      ]
+    },
+    "toolCancelAckMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "tool.cancel_ack" }, "payload": { "$ref": "#/$defs/toolCancelAckPayload" } } }
+      ]
+    },
+    "stateSnapshotMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "state.snapshot" }, "payload": { "$ref": "#/$defs/stateSnapshotPayload" } } }
+      ]
+    },
+    "stateDeltaMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "state.delta" }, "payload": { "$ref": "#/$defs/stateDeltaPayload" } } }
+      ]
+    },
+    "mediaReferenceMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "media.reference" }, "payload": { "$ref": "#/$defs/mediaReferencePayload" } } }
+      ]
+    },
+    "mediaFetchMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "media.fetch" }, "payload": { "$ref": "#/$defs/mediaFetchPayload" } } }
+      ]
+    },
+    "mediaChunkMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "required": ["request_id"], "properties": { "type": { "const": "media.chunk" }, "payload": { "$ref": "#/$defs/mediaChunkPayload" } } }
+      ]
+    },
+    "heartbeatMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "heartbeat" }, "payload": { "$ref": "#/$defs/heartbeatPayload" } } }
+      ]
+    },
+    "heartbeatAckMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "heartbeat_ack" }, "payload": { "$ref": "#/$defs/heartbeatPayload" } } }
+      ]
+    },
+    "eventMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "event" }, "payload": { "$ref": "#/$defs/eventPayload" } } }
+      ]
+    },
+    "errorMessage": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        { "type": "object", "properties": { "type": { "const": "error" }, "payload": { "$ref": "#/$defs/remoteError" } } }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+- id: clawspine-dsh-adapter
+  disabled: true
+
+- id: clawspine-dsh-domain-tools
+  disabled: false
+
+# Registers only the scoped submit_mission Web ingress. No Agent is opened by
+# this fail-closed overlay and mission-operator has no platform principal.
+- id: clawspine-mission-operator
+  disabled: false
+
+- insert:
+    - id: clawspine-platform-g1-dsh
+      name: '@clawspine/platform-g1-dsh'
+      config:
+        mode: shadow
+        # Add installed Mission/HR plugins with mode: restore-or-create.
+        agents: []
+        principals: []
+        retainRawMedia: false

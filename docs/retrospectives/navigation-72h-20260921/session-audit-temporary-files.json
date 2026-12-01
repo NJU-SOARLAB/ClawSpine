@@ -1,0 +1,87 @@
+[
+  {
+    "path": "/tmp/g1-memory-v2.py",
+    "references": 3,
+    "bytes": 2000
+  },
+  {
+    "path": "/tmp/token-m-edit.py",
+    "references": 2,
+    "bytes": 3942
+  },
+  {
+    "path": "/tmp/make_content_recovery.py",
+    "references": 2,
+    "bytes": 5093
+  },
+  {
+    "path": "/tmp/publish_recovery.py",
+    "references": 2,
+    "bytes": 1561
+  },
+  {
+    "path": "/tmp/submit_recovery.py",
+    "references": 2,
+    "bytes": 3800
+  },
+  {
+    "path": "/tmp/close_recovery.py",
+    "references": 2,
+    "bytes": 4394
+  },
+  {
+    "path": "/tmp/write_recovery_receipt.py",
+    "references": 2,
+    "bytes": 8016
+  },
+  {
+    "path": "/tmp/correct_handoff.py",
+    "references": 2,
+    "bytes": 6610
+  },
+  {
+    "path": "/tmp/finalize_diagnosis.py",
+    "references": 2,
+    "bytes": 8065
+  },
+  {
+    "path": "/tmp/patch_routing.py",
+    "references": 2,
+    "bytes": 8273
+  },
+  {
+    "path": "/tmp/write_evolution_docs.py",
+    "references": 2,
+    "bytes": 23071
+  },
+  {
+    "path": "/tmp/update_current_policy.py",
+    "references": 2,
+    "bytes": 6710
+  },
+  {
+    "path": "/tmp/archival_fix.py",
+    "references": 2,
+    "bytes": 2573
+  },
+  {
+    "path": "/tmp/handoff_fix.py",
+    "references": 2,
+    "bytes": 6663
+  },
+  {
+    "path": "/tmp/projection_fix.py",
+    "references": 2,
+    "bytes": 2744
+  },
+  {
+    "path": "/tmp/update-integrity-dimensions.py",
+    "references": 2,
+    "bytes": 7285
+  },
+  {
+    "path": "/tmp/benchmark_continuation_patch.py",
+    "references": 2,
+    "bytes": 7788
+  }
+]

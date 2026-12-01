@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "required": [
+    "query",
+    "target"
+  ],
+  "properties": {
+    "query": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full description retaining target, landmarks and relations."
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 12
+    },
+    "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500,
+      "default": 0
+    },
+    "before_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Only the target object or visual concept, including its intrinsic appearance attributes. Exclude relational clauses and other landmark objects. If the query has no separable target, repeat query."
+    }
+  },
+  "additionalProperties": false
+}

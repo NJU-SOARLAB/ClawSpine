@@ -1,0 +1,18 @@
+{
+  "version": "deepseek-direct-binding-20260929",
+  "as_of": "2026-09-29",
+  "provider": "deepseek-direct",
+  "api_model_id": "deepseek-flash",
+  "served_model_version": "DeepSeek-V4.1-Flash",
+  "currency": "CNY",
+  "reference_id": "deepseek_native_v41_cny",
+  "discount": 1,
+  "source": {
+    "id": "deepseek_direct_rechecked_20260929",
+    "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "checked_at": "2026-09-29",
+    "method": "Official DeepSeek pricing page via primary-domain web search; English pricing page independently confirms model identity and peak schedule.",
+    "fact_summary": "Native CNY prices match the archived deepseek_native_v41_cny card: peak input/cache/output 2/0.04/8 per million; off-peak 1/0.02/4. Weekday peak periods are 09:00–12:00 and 14:00–18:00 Asia/Shanghai."
+  },
+  "basis": "Official native CNY API valuation for the observed direct route; no Bailian Token Plan or GPT reseller discount, not invoice reconciliation."
+}

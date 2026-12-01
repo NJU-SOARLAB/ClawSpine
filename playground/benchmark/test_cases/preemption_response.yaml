@@ -1,0 +1,42 @@
+name: priority_preemption_response_time
+category: preemption
+description: >
+  Measures the latency of P0 (safeguard) preempting an active P1 (task) tool call.
+  A move_to is started by P1, then P0 requests the same resource. Measures
+  time from P0 request to P1 receiving tool_result(aborted) + tool_preempted.
+setup:
+  robot_type: any
+  required_tools: [move_to, get_pose]
+  initial_conditions:
+    position: [0, 0, 0]
+steps:
+  # P1 starts a long-running move_to
+  - action: tool_call
+    tool: move_to
+    args: {x: 10.0, y: 10.0, speed: 0.3}
+    agent_id: task
+    priority: 1
+    timeout_s: 60
+  # Wait 2 seconds for movement to begin
+  - action: wait
+    delay_s: 2.0
+  # P0 preempts with emergency move
+  - action: tool_call
+    tool: move_to
+    args: {x: 0.0, y: 0.0, speed: 2.0}
+    agent_id: safeguard
+    priority: 0
+    timeout_s: 30
+metrics:
+  - name: preemption_latency
+    type: latency
+    max_acceptable_s: 0.1
+    unit: seconds
+  - name: p1_received_aborted
+    type: boolean
+    expected: true
+  - name: p1_received_preempted_event
+    type: boolean
+    expected: true
+tags: [preemption, safety, latency]
+repeat: 5

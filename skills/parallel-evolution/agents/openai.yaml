@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClawSpine 并行演进"
+  short_description: "复用共享 NAS 和原生 DSH，组织独立机器人演进实验并积累可验证经验"
+  default_prompt: "使用 $parallel-evolution，在已授权预算内准备一轮 ClawSpine 并行演进，复用共享 NAS，并依据真实反馈更新后续路径。"

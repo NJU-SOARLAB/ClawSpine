@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "pricing_version": "openai-sol61-2026-09-30-v1",
+  "checked_at": "2026-09-30",
+  "as_of": "2026-09-30",
+  "effective_date_basis": "checked-date reference snapshot; not a historical invoice tariff",
+  "historical_policy": "Add an exact-model GPT-6.1 Sol reference; preserve earlier model tariffs and saved expense snapshots.",
+  "sources": [
+    {
+      "id": "sol61_model_20260930",
+      "title": "GPT-6.1 Sol Model",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+      "checked_at": "2026-09-30",
+      "method": "official page opened",
+      "facts": "Standard USD per million tokens: input 2, cached input 0.1, cache writes 2.5, output 10. Above 272000 input tokens: input/cache x2, output x1.5. Fast x2; Batch/Flex x0.5."
+    }
+  ],
+  "model": {
+    "model": "gpt-6.1-sol",
+    "reference_provider": "openai_direct_api",
+    "price_kind": "official_api_replacement_reference",
+    "currency": "USD",
+    "unit": "per_1000000_tokens",
+    "region": "global_standard_without_data_residency_uplift",
+    "rates": {
+      "input": 2,
+      "cached_input": 0.1,
+      "cache_write_input": 2.5,
+      "output": 10
+    },
+    "long_context": {
+      "threshold_input_tokens": 272000,
+      "strictly_greater": true,
+      "scope": "full_request",
+      "multipliers": {
+        "input": 2,
+        "cached_input": 2,
+        "cache_write_input": 2,
+        "output": 1.5
+      }
+    },
+    "mode_multipliers": {
+      "standard": 1,
+      "default": 1,
+      "batch": 0.5,
+      "flex": 0.5,
+      "fast": 2,
+      "priority": 2
+    },
+    "data_residency_multiplier": 1.1,
+    "sources": [
+      "sol61_model_20260930"
+    ],
+    "provider_billing": "Official API nominal reference; apply the current user-configured Krill multiplier separately."
+  }
+}

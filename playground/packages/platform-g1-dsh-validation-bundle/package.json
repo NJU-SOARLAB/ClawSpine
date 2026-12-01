@@ -1,0 +1,39 @@
+{
+  "name": "@clawspine/platform-g1-dsh-validation-bundle",
+  "version": "0.1.0",
+  "description": "Offline-model validation overlay for the real ClawSpine G1 DSH composition",
+  "type": "module",
+  "files": [
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "npm test"
+  },
+  "dependencies": {
+    "@clawspine/platform-g1-dsh": "workspace:*",
+    "@clawspine/platform-g1-dsh-bundle": "workspace:*",
+    "@clawspine/platform-g1-dsh-validation": "workspace:*",
+    "rclnodejs": "2.1.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-base": "0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "yaml": "2.9.0"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "license": "LGPL-3.0-or-later",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

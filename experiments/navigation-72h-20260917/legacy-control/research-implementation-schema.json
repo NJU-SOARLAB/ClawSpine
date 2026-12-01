@@ -1,0 +1,178 @@
+{
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "evidence_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "work_remaining": {
+      "type": "boolean"
+    },
+    "next_review_minutes": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 90
+    },
+    "needs_user": {
+      "type": "boolean"
+    },
+    "blocker": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_task_kind": {
+      "type": "string",
+      "enum": [
+        "development",
+        "repair",
+        "science",
+        "analysis",
+        "coordination"
+      ]
+    },
+    "implementation_result": {
+      "type": "object",
+      "properties": {
+        "cycle_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "needs_more_work",
+            "blocked"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "artifact_paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string"
+          }
+        },
+        "validation_paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string"
+          }
+        },
+        "actual_use": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "improved",
+            "no_gain",
+            "inconclusive"
+          ]
+        },
+        "measured_change": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "resource_use": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "finding_updates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "open",
+                  "selected",
+                  "deferred",
+                  "resolved",
+                  "rejected"
+                ]
+              },
+              "explanation": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2500
+              },
+              "evidence_paths": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 12,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "status",
+              "explanation",
+              "evidence_paths"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 6
+        }
+      },
+      "required": [
+        "cycle_id",
+        "status",
+        "summary",
+        "artifact_paths",
+        "validation_paths",
+        "actual_use",
+        "outcome",
+        "measured_change",
+        "resource_use",
+        "finding_updates"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "summary",
+    "evidence_paths",
+    "next_actions",
+    "work_remaining",
+    "next_review_minutes",
+    "needs_user",
+    "blocker",
+    "next_task_kind",
+    "implementation_result"
+  ],
+  "additionalProperties": false
+}

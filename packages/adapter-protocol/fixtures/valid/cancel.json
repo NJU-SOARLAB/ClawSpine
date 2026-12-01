@@ -1,0 +1,13 @@
+{
+  "protocol_version": "2.0",
+  "type": "tool.cancel",
+  "message_id": "msg_cancel_001",
+  "timestamp_ms": 1786766400250,
+  "session_id": "session_001",
+  "request_id": "req_001",
+  "payload": {
+    "command_id": "cmd_001",
+    "run_id": "run_001",
+    "reason": "operator changed the mission"
+  }
+}

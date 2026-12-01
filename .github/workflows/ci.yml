@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Enable Corepack & install workspace dependencies
+        run: |
+          corepack enable
+          corepack pnpm@11.7.0 install --frozen-lockfile
+
+      - name: Architecture, DSH ABI, docs, and secret checks
+        run: |
+          corepack pnpm@11.7.0 check:architecture
+          corepack pnpm@11.7.0 check:dsh
+          corepack pnpm@11.7.0 check:docs
+          corepack pnpm@11.7.0 security:secrets
+
+      - name: Build, typecheck, and run package tests
+        run: |
+          corepack pnpm@11.7.0 typecheck
+          corepack pnpm@11.7.0 test
+          corepack pnpm@11.7.0 test:dsh-profile

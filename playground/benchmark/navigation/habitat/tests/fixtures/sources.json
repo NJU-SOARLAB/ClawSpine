@@ -1,0 +1,218 @@
+[
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "config/tasks/objectnav_locobot_hm3d.yaml",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/config/tasks/objectnav_locobot_hm3d.yaml",
+    "path": "control/habitat/protocol-sources/ovon-main-config__tasks__objectnav_locobot_hm3d.yaml",
+    "sha256": "f2b07f3d5649534083f408ea1fbaae226cde34432ed73675d32fb3cbea56adcc"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "config/tasks/objectnav_stretch_hm3d.yaml",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/config/tasks/objectnav_stretch_hm3d.yaml",
+    "path": "control/habitat/protocol-sources/ovon-main-config__tasks__objectnav_stretch_hm3d.yaml",
+    "sha256": "29b590c0c64ccd379cb69b36c4a387ae5cc07d77fa2a3bb5be04bb5f208f652c"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "ovon/measurements/nav.py",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/ovon/measurements/nav.py",
+    "path": "control/habitat/protocol-sources/ovon-main-ovon__measurements__nav.py",
+    "sha256": "e33b320202744b05ecc520c930e72e2270d9bbc66e96670168886983fd25ea68"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "config/tasks/goat_stretch_hm3d.yaml",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/config/tasks/goat_stretch_hm3d.yaml",
+    "path": "control/habitat/protocol-sources/goat-bench-main-config__tasks__goat_stretch_hm3d.yaml",
+    "sha256": "35a2fe5e19fa9cd37c48e69593c6e4906d9dee8f06de363e4750b84feb9b1136"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "goat_bench/measurements/nav.py",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/goat_bench/measurements/nav.py",
+    "path": "control/habitat/protocol-sources/goat-bench-main-goat_bench__measurements__nav.py",
+    "sha256": "22cbd28d95a7fd47eb04cf327db58c2dbfd4852ac5b1a50f2c986f880557bf3f"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "goat_bench/config.py",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/goat_bench/config.py",
+    "path": "control/habitat/protocol-sources/goat-bench-main-goat_bench__config.py",
+    "sha256": "59d683668136d04954ed5b2563c535632f3c6a5f1654acee2efc0c0c4011290c"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "goat_bench/task/goat_task.py",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/goat_bench/task/goat_task.py",
+    "path": "control/habitat/protocol-sources/goat-bench-main-goat_bench__task__goat_task.py",
+    "sha256": "ca2d0b17caa47e52bae133285fbeed5bed4e68080d4f3cff91473981fe01404e"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/config/benchmark/nav/objectnav/objectnav_hm3d.yaml",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/config/benchmark/nav/objectnav/objectnav_hm3d.yaml",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__config__benchmark__nav__objectnav__objectnav_hm3d.yaml",
+    "sha256": "ca29b853544ddd33df51264735b23c6d198e675153fe2316ec60992dcec2c77f"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/config/benchmark/nav/eqa_mp3d.yaml",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/config/benchmark/nav/eqa_mp3d.yaml",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__config__benchmark__nav__eqa_mp3d.yaml",
+    "sha256": "f60672ecdbbcfe06dd657661cfebd46351382eeec699146e2a4659bd8baff199"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/config/habitat/task/eqa.yaml",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/config/habitat/task/eqa.yaml",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__config__habitat__task__eqa.yaml",
+    "sha256": "4666afb6a8155a089b0383760c1c6231fecb58aab699d4e66389e83cb0a4d879"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/config/habitat/task/objectnav.yaml",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/config/habitat/task/objectnav.yaml",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__config__habitat__task__objectnav.yaml",
+    "sha256": "381a4c9fc1a971df8c5f31fb3962316782e1a43e97b0719b141cec9fceae36d0"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/config/default_structured_configs.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/config/default_structured_configs.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__config__default_structured_configs.py",
+    "sha256": "fe2c33ad2b4dfa39c53be10b015e3b5d5e4a91ef1a4d7f4f462ce3814c23f379"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/tasks/nav/nav.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/tasks/nav/nav.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__tasks__nav__nav.py",
+    "sha256": "085e94ce0f12381c0e974e671917dce5ebfc29a9ee6d6cbcab2797c5c20f4f39"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "d6ed1c0a0e786f16f261de2beafe347f4186d0d8",
+    "source_path": "habitat/config/default.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/d6ed1c0a0e786f16f261de2beafe347f4186d0d8/habitat/config/default.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.1.7-habitat__config__default.py",
+    "sha256": "fcbd0d9026a87eada087e0b073784f720993f8cdc0137c0ba63d1c78cf8349be"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "d6ed1c0a0e786f16f261de2beafe347f4186d0d8",
+    "source_path": "habitat/tasks/nav/nav.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/d6ed1c0a0e786f16f261de2beafe347f4186d0d8/habitat/tasks/nav/nav.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.1.7-habitat__tasks__nav__nav.py",
+    "sha256": "7bc74c490715dd67d42afa93b8703b582eff56d394cd133cce9bfac503b16216"
+  },
+  {
+    "repository": "jacobkrantz/VLN-CE",
+    "revision": "729d141b2ee10628061ada74dd3a5b9f70faeba5",
+    "source_path": "habitat_extensions/task.py",
+    "url": "https://raw.githubusercontent.com/jacobkrantz/VLN-CE/729d141b2ee10628061ada74dd3a5b9f70faeba5/habitat_extensions/task.py",
+    "path": "control/habitat/protocol-sources/VLN-CE-master-habitat_extensions__task.py",
+    "sha256": "e93993eb16e0d1b747e9b0e217fc18c8e6f24953687409acaf5343e2f8a3c4f2"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "ovon/task/sensors.py",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/ovon/task/sensors.py",
+    "path": "control/habitat/protocol-sources/ovon-main-ovon__task__sensors.py",
+    "sha256": "a731d5331515bea68e1db49e186d35e159a608c09efc3ae0d6cc3be7b98da30e"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "setup.sh",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/setup.sh",
+    "path": "control/habitat/protocol-sources/ovon-main-setup.sh",
+    "sha256": "01296aa739bca2afb2d9d26fcf90e8777a57806c3de56781e6d0af53a572a613"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "config/experiments/ver_goat_monolithic.yaml",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/config/experiments/ver_goat_monolithic.yaml",
+    "path": "control/habitat/protocol-sources/goat-bench-main-config__experiments__ver_goat_monolithic.yaml",
+    "sha256": "efb0d5333589d482cb92952608a1c408f236f83b6aab600183740cf0d1f4096f"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "goat_bench/task/goat_task.py",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/goat_bench/task/goat_task.py",
+    "path": "control/habitat/protocol-sources/goat-bench-main-goat_bench__task__goat_task.py",
+    "sha256": "ca2d0b17caa47e52bae133285fbeed5bed4e68080d4f3cff91473981fe01404e"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "goat_bench/task/sensors.py",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/goat_bench/task/sensors.py",
+    "path": "control/habitat/protocol-sources/goat-bench-main-goat_bench__task__sensors.py",
+    "sha256": "7c3e718a18d32f8c80b119d8d2b031698b299b27a0cd9f65ddb3941edefe659c"
+  },
+  {
+    "repository": "Ram81/goat-bench",
+    "revision": "74c41d19d4a4c3608d1575b512087b5a529aee0e",
+    "source_path": "setup.sh",
+    "url": "https://raw.githubusercontent.com/Ram81/goat-bench/74c41d19d4a4c3608d1575b512087b5a529aee0e/setup.sh",
+    "path": "control/habitat/protocol-sources/goat-bench-main-setup.sh",
+    "sha256": "6212bc0535ddf6220c617fb7ece8f51eea45a0bb24f8f2782ce403108d70ee1c"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "2c7519b1baead8d5bc9557dd53d2a01e4aa9c6e5",
+    "source_path": "habitat-lab/habitat/config/habitat/task/objectnav.yaml",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/2c7519b1baead8d5bc9557dd53d2a01e4aa9c6e5/habitat-lab/habitat/config/habitat/task/objectnav.yaml",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.2.3-habitat-lab__habitat__config__habitat__task__objectnav.yaml",
+    "sha256": "32801057f4e9a71017d9394adb154d127a0c6c71bf0030dc4541b2f95ee1f19b"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "2c7519b1baead8d5bc9557dd53d2a01e4aa9c6e5",
+    "source_path": "habitat-lab/habitat/config/default_structured_configs.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/2c7519b1baead8d5bc9557dd53d2a01e4aa9c6e5/habitat-lab/habitat/config/default_structured_configs.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.2.3-habitat-lab__habitat__config__default_structured_configs.py",
+    "sha256": "6c27bed1570fd93642f432aa32dd61e01109cd78f64db3260c66fc9c8c9a281a"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "config/experiments/rnn_dagger.yaml",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/config/experiments/rnn_dagger.yaml",
+    "path": "control/habitat/protocol-sources/ovon-main-config__experiments__rnn_dagger.yaml",
+    "sha256": "41a2dcb42f730b4a1fa72095ba6bff493e01c56f7b217fe5f2c46275c81dd349"
+  },
+  {
+    "repository": "naokiyokoyama/ovon",
+    "revision": "8300fcc9fcd820637ac202cb43db080229f53410",
+    "source_path": "ovon/config.py",
+    "url": "https://raw.githubusercontent.com/naokiyokoyama/ovon/8300fcc9fcd820637ac202cb43db080229f53410/ovon/config.py",
+    "path": "control/habitat/protocol-sources/ovon-main-ovon__config.py",
+    "sha256": "d2c45a1708a807521ab0bcdaeba4cadb355b42ceda0fa541fe06b0957cd6a554"
+  },
+  {
+    "repository": "facebookresearch/habitat-lab",
+    "revision": "094d6be2f9d057e4781a68ae792132895fd4d3d0",
+    "source_path": "habitat-lab/habitat/tasks/eqa/eqa.py",
+    "url": "https://raw.githubusercontent.com/facebookresearch/habitat-lab/094d6be2f9d057e4781a68ae792132895fd4d3d0/habitat-lab/habitat/tasks/eqa/eqa.py",
+    "path": "control/habitat/protocol-sources/habitat-lab-v0.3.3-habitat-lab__habitat__tasks__eqa__eqa.py",
+    "sha256": "f07d391fd25192144efc476b724973faeae0d9594d1faea744595255b87d0628"
+  }
+]

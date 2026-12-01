@@ -1,0 +1,435 @@
+{
+  "version": "resource-pricing-2026-09-28-cluster-hardware",
+  "as_of": "2026-09-28",
+  "checked_at": "2026-09-18T06:35:58.093776Z",
+  "historical_policy": "Version and FX frozen with report; a changed catalog must get a new version and never silently reprice prior snapshots.",
+  "sources": [
+    {
+      "id": "krill_faq_20260918",
+      "url": "https://www.krill-code.com/app/tutorial?tab=faq",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "retrieval": "HTTP 200 public SPA shell; linked TutorialPage-BYRQ6Rrz.js and i18n-CioHi2dY.js inspected without authentication",
+      "public_asset_url": "https://www.krill-code.com/assets/i18n-CioHi2dY.js",
+      "public_asset_sha256": "ed7a2bc541d0f0505c33a86ec9a9b0ba6e52391161f349dfad40ab5f5841aad2",
+      "facts": [
+        "Public FAQ defines multiplier as CNY paid per USD official-model quota.",
+        "Codex packages usually debit official model pricing, with no channel/model multipliers; effective multiplier comes from package purchase price.",
+        "Balance/model-market final pricing is a separate path.",
+        "The FAQ does not establish the exact gpt-6-astra package debit tariff for this account."
+      ],
+      "fact_keys": [
+        "multiplierDescriptionPeople1Official",
+        "codexOfficialChannelMultiplierModel",
+        "balanceUserModelsOfficialQuota"
+      ]
+    },
+    {
+      "id": "krill_user_package_20260918",
+      "url": null,
+      "local_path": "control/maintenance/usage-pricing-20260918T060241Z/USER_CONFIRMED_KRILL_PACKAGE_RULE.md",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "authority": "explicit_user_purchase_and_rule_confirmation",
+      "facts": [
+        "Codex 尊享月卡 purchased for CNY190; quota unit is USD840.",
+        "No extra 0.2 multiplier and no USD/CNY FX for quota-to-CNY allocation.",
+        "Exact package model debit receipt is unavailable; official direct API rate may be used only as an explicit estimate."
+      ]
+    },
+    {
+      "id": "krill_user_market_card_20260918",
+      "url": "https://www.krill-code.com/app/tutorial?tab=faq",
+      "local_path": "control/maintenance/usage-pricing-20260918T060241Z/USER_KRILL_MODEL_CARD_AND_FAQ.md",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "authority": "user_pasted_official_UI",
+      "facts": [
+        "gpt-6-astra market original input/output/cache-write 18/90/22.5 per million; displayed 3.6/18/4.5 and cache-read0.360.",
+        "Original cache-read was not supplied; do not infer it.",
+        "Market original input/output/cache-write conflict with direct OpenAI 10/50/12.5; this does not prove package tariff has a 1.8 multiplier."
+      ]
+    },
+    {
+      "id": "user_hardware_override_20260918",
+      "url": null,
+      "local_path": "control/maintenance/usage-pricing-20260918T060241Z/USER_CONFIRMED_KRILL_H100.md",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "authority": "explicit_user_confirmation",
+      "facts": [
+        "Reported NVIDIA L20Z80GB in this experiment is physical H100; preserve raw report and user-sourced override separately."
+      ]
+    },
+    {
+      "id": "user_gpu_market_proxy_20260918",
+      "url": null,
+      "local_path": "control/maintenance/usage-pricing-20260918T060241Z/USER_GPU_MARKET_REFERENCE_ALLOWED.md",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "authority": "explicit_user_scope_expansion",
+      "facts": [
+        "Comparable public GPU market references from Baidu Cloud, AutoDL or Alibaba Cloud are allowed when exact Alibaba SKU is unavailable.",
+        "H100 may use H80080GB as an explicitly labeled pricing proxy, without claiming hardware equivalence."
+      ]
+    },
+    {
+      "id": "autodl_public_prices_20260918",
+      "url": "https://www.autodl.com/",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "retrieval": "HTTP 200 public SPA shell; home route and public price component source verified",
+      "public_asset_url": "https://www.autodl.com/assets/index.ad3fe4aa.js",
+      "public_asset_sha256": "6fec1d1fa2951f016cc3499a49b64d56162ca0f55a3dc01a02e4c57e44b2bc63",
+      "facts": [
+        "Ordinary-user hourly reference: H80080GB CNY10.50; RTX409024GB CNY1.98; PRO600096GB CNY7.35.",
+        "Public homepage defaults to member_level_3, applies discount0.95, and renders CNY9.98/1.88/6.98; these displayed member prices already include the discount.",
+        "Public card quote does not identify region, exact instance SKU, CPU/RAM allocation or available stock."
+      ],
+      "raw_facts": {
+        "original_price_cny_per_gpu_hour": {
+          "H800_80GB": 10.5,
+          "RTX4090_24GB": 1.98,
+          "PRO6000_96GB": 7.35
+        },
+        "member_discount": 0.95,
+        "default_price_tab": "member_level_3",
+        "ordinary_price_tab": "normal_user"
+      }
+    },
+    {
+      "id": "aliyun_egs_billing_20260918",
+      "url": "https://help.aliyun.com/zh/egs/billing-2/",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "facts": [
+        "ECS GPU instance specification charges include vCPU, RAM and GPU and vary by region.",
+        "PAYG, subscription and spot are different billing modes; storage/network may be additional.",
+        "No exact H100 Shanghai, RTX4090 Beijing or PRO6000 PAYG numeric quote was established here."
+      ]
+    },
+    {
+      "id": "aliyun_ecs_price_attempt_20260918",
+      "url": "https://ecs-buy.aliyun.com/price",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "retrieval": "Public pricing-page fetch unavailable in web tool; official help/search did not establish required exact SKU price",
+      "facts": [
+        "Unverified exact Alibaba SKU prices stay null; do not substitute RDS Custom AI ACU pricing or an unrelated GPU model."
+      ]
+    },
+    {
+      "id": "safe_fx_20260918",
+      "url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "rate_date": "2026-09-18",
+      "facts": [
+        "SAFE official RMB central-parity table, 2026-09-18 USD column675.21 CNY per100USD; normalized rate6.7521 CNY/USD.",
+        "Reference translation rate only, not observed cash settlement or card conversion rate."
+      ]
+    },
+    {
+      "id": "fx_unit_crosscheck_20260918",
+      "url": "https://www.safe.gov.cn/sichuan/file/file/20240227/b4e7abe2a766495daf2882593f63450f.pdf",
+      "checked_at": "2026-09-18T06:35:58.093776Z",
+      "facts": [
+        "SAFE RMB central-parity table defines USD units as CNY per100 foreign-currency units.",
+        "This historical document supports unit normalization only; the actual rate is the independently fetched2026-09-18 SAFE daily table, not the2022 data."
+      ],
+      "retrieval": "Opened official SAFE2022 annual report; PDF index86 / printed page79 tableS10 unit definition"
+    }
+  ],
+  "fx": {
+    "USD_CNY": 6.7521,
+    "rate_date": "2026-09-18",
+    "source_id": "safe_fx_20260918",
+    "url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760",
+    "raw_quote": 675.21,
+    "raw_unit": "CNY per100USD",
+    "normalized_unit": "CNY per1USD",
+    "quote_kind": "central_parity_reference",
+    "apply_to": [
+      "OpenAI_Pro_equivalent_USD",
+      "explicit_comparative_USD_reference"
+    ],
+    "do_not_apply_to": [
+      "Krill_package_USD_quota_to_CNY",
+      "already_CNY_components"
+    ],
+    "actual_settlement_rate": false,
+    "unit_source_id": "fx_unit_crosscheck_20260918"
+  },
+  "krill": {
+    "provider": "krill",
+    "configured_endpoint": "https://api.krill-code.net/codex/v1",
+    "plan_name": "Codex 尊享月卡",
+    "paid_cny": 190,
+    "quota_usd": 840,
+    "cny_per_quota_usd": 0.2261904761904762,
+    "cash_paid_provenance": "user_confirmed_purchase",
+    "cash_paid_separate_from_consumed_equivalent": true,
+    "quota_estimation_basis": "Estimate package USD quota consumed using the versioned direct OpenAI official API reference; exact account package debit receipt/rate has not been observed.",
+    "package_rate_verified": false,
+    "package_rule_verified": true,
+    "package_rule_source_ids": [
+      "krill_faq_20260918",
+      "krill_user_package_20260918"
+    ],
+    "purchase_source": "control/maintenance/usage-pricing-20260918T060241Z/USER_CONFIRMED_KRILL_PACKAGE_RULE.md",
+    "formula": "estimated_package_quota_usd_consumed * 190 / 840",
+    "additional_channel_or_model_multiplier": 1,
+    "apply_market_discount": false,
+    "apply_fx": false,
+    "actual_account_consumed_quota_usd": null,
+    "actual_remaining_quota_usd": null,
+    "quota_reset_expiry": "Not observed; monthly card name and total purchased quota do not establish daily-release or freely pooled expiry rules.",
+    "market_reference": {
+      "role": "balance_channel_comparison_only_not_package_tariff",
+      "model": "gpt-6-astra",
+      "unit": "per_million_tokens_UI_dollar_units",
+      "original": {
+        "input": 18,
+        "output": 90,
+        "cache_write": 22.5,
+        "cache_read": null
+      },
+      "displayed": {
+        "input": 3.6,
+        "output": 18,
+        "cache_write": 4.5,
+        "cache_read": 0.36
+      },
+      "displayed_multiplier": 0.2,
+      "package_multiplier": null,
+      "source_id": "krill_user_market_card_20260918",
+      "conflict": "Market original18/90/22.5 differs from direct API10/50/12.5. Do not assume package1.8 multiplier; cache-read original unknown."
+    },
+    "minimal_missing_evidence": "A legitimate package request/debit receipt or package model tariff resolving actual gpt-6-astra input/output/cache/context/mode deduction; no missing clarification about190/840 or0.2."
+  },
+  "gpu": {
+    "hardware_overrides": [
+      {
+        "reported": "NVIDIA L20Z",
+        "effective": "NVIDIA H100",
+        "basis": "user_confirmation",
+        "source": "control/maintenance/usage-pricing-20260918T060241Z/USER_CONFIRMED_KRILL_H100.md",
+        "source_id": "user_hardware_override_20260918",
+        "preserve_raw": true,
+        "scope": "This experiment user-confirmed L20Z80GB jobs only"
+      }
+    ],
+    "cluster_regions": {
+      "aliyun_sh_h100": "cn-shanghai",
+      "baidu_bj_4090": "cn-beijing",
+      "baidu_bj_rtx6000": "cn-beijing",
+      "huoshan_bj_4090": "cn-beijing",
+      "baidu_bj_a800": "cn-beijing",
+      "huoshan_bj_a800": "cn-beijing",
+      "baidu_bd_a800": "cn-baoding"
+    },
+    "official_references": [
+      {
+        "id": "autodl_h800_as_h100_20260918",
+        "hardware": "NVIDIA H800",
+        "target_hardware": "NVIDIA H100",
+        "target_hardware_aliases": [
+          "NVIDIA H100",
+          "H100"
+        ],
+        "reference_vendor": "AutoDL",
+        "region": "market_unspecified",
+        "applicable_target_regions": [
+          "cn-shanghai"
+        ],
+        "currency": "CNY",
+        "instance_hourly_price": 10.5,
+        "gpu_hourly_price": 10.5,
+        "gpus_per_instance": 1,
+        "unit": "GPU-hour",
+        "normalization_note": "One card price normalized as one accounting unit; not an identified physical ECS instance or its bundled hardware.",
+        "sku": null,
+        "billing_mode": "payg",
+        "quote_kind": "public_homepage_market_reference",
+        "cpu_ram_included": null,
+        "cpu_ram_note": "CPU/RAM allocation and region absent from public card quote; do not claim same configuration or add a fictional CPU/RAM charge.",
+        "source_gpu_memory_gb": 80,
+        "source_ids": [
+          "autodl_public_prices_20260918",
+          "user_gpu_market_proxy_20260918"
+        ],
+        "verified": true,
+        "proxy": true,
+        "same_model_family_only": false,
+        "selected_scenario": "ordinary_user_no_membership_assumed",
+        "membership_discount_already_applied": false,
+        "membership_status": "unknown",
+        "member_scenario": {
+          "gpu_hourly_price": 9.98,
+          "currency": "CNY",
+          "discount": 0.95,
+          "discount_already_applied": true,
+          "status": "alternative_only_membership_not_observed"
+        },
+        "reference_uncertainty": "H800 pricing is a user-authorized H100 market proxy; no performance, interconnect, region, SKU or true-price equivalence claimed."
+      },
+      {
+        "id": "autodl_rtx4090_20260918",
+        "hardware": "NVIDIA RTX 4090",
+        "target_hardware": "NVIDIA RTX 4090",
+        "target_hardware_aliases": [
+          "NVIDIA GeForce RTX 4090",
+          "NVIDIA RTX 4090",
+          "RTX 4090",
+          "4090"
+        ],
+        "reference_vendor": "AutoDL",
+        "region": "market_unspecified",
+        "applicable_target_regions": [
+          "cn-beijing"
+        ],
+        "currency": "CNY",
+        "instance_hourly_price": 1.98,
+        "gpu_hourly_price": 1.98,
+        "gpus_per_instance": 1,
+        "unit": "GPU-hour",
+        "normalization_note": "One card price normalized as one accounting unit; not an identified physical ECS instance or its bundled hardware.",
+        "sku": null,
+        "billing_mode": "payg",
+        "quote_kind": "public_homepage_market_reference",
+        "cpu_ram_included": null,
+        "cpu_ram_note": "CPU/RAM allocation and region absent from public card quote; do not claim same configuration or add a fictional CPU/RAM charge.",
+        "source_gpu_memory_gb": 24,
+        "source_ids": [
+          "autodl_public_prices_20260918",
+          "user_gpu_market_proxy_20260918"
+        ],
+        "verified": true,
+        "proxy": false,
+        "same_model_family_only": false,
+        "selected_scenario": "ordinary_user_no_membership_assumed",
+        "membership_discount_already_applied": false,
+        "membership_status": "unknown",
+        "member_scenario": {
+          "gpu_hourly_price": 1.88,
+          "currency": "CNY",
+          "discount": 0.95,
+          "discount_already_applied": true,
+          "status": "alternative_only_membership_not_observed"
+        },
+        "reference_uncertainty": "Same named card/family market reference; exact region, variant, configuration and actual purchase rate are not observed."
+      },
+      {
+        "id": "autodl_pro6000_20260918",
+        "hardware": "NVIDIA PRO 6000",
+        "target_hardware": "NVIDIA PRO 6000",
+        "target_hardware_aliases": [
+          "NVIDIA PRO 6000",
+          "PRO 6000",
+          "Pro6000",
+          "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+        ],
+        "reference_vendor": "AutoDL",
+        "region": "market_unspecified",
+        "applicable_target_regions": [
+          "cn-shanghai",
+          "cn-beijing"
+        ],
+        "currency": "CNY",
+        "instance_hourly_price": 7.35,
+        "gpu_hourly_price": 7.35,
+        "gpus_per_instance": 1,
+        "unit": "GPU-hour",
+        "normalization_note": "One card price normalized as one accounting unit; not an identified physical ECS instance or its bundled hardware.",
+        "sku": null,
+        "billing_mode": "payg",
+        "quote_kind": "public_homepage_market_reference",
+        "cpu_ram_included": null,
+        "cpu_ram_note": "CPU/RAM allocation and region absent from public card quote; do not claim same configuration or add a fictional CPU/RAM charge.",
+        "source_gpu_memory_gb": 96,
+        "source_ids": [
+          "autodl_public_prices_20260918",
+          "user_gpu_market_proxy_20260918"
+        ],
+        "verified": true,
+        "proxy": false,
+        "same_model_family_only": true,
+        "selected_scenario": "ordinary_user_no_membership_assumed",
+        "membership_discount_already_applied": false,
+        "membership_status": "unknown",
+        "member_scenario": {
+          "gpu_hourly_price": 6.98,
+          "currency": "CNY",
+          "discount": 0.95,
+          "discount_already_applied": true,
+          "status": "alternative_only_membership_not_observed"
+        },
+        "reference_uncertainty": "Same named card/family market reference; exact region, variant, configuration and actual purchase rate are not observed."
+      }
+    ],
+    "official_references_semantics": "Verified first-party advertised market prices; not all references are Alibaba, exact target hardware or actual bills. Inspect reference_vendor/proxy/region.",
+    "selected_reference_policy": "AutoDL ordinary-user reference avoids assuming membership. H100 uses authorized H80080GB market-price proxy; show actual target and source GPU separately.",
+    "unpriced_hardware": [
+      "Unrecognized hardware or unmatched memory/variant/region without an authorized reference"
+    ],
+    "unpriced_exact_alibaba_skus": [
+      {
+        "hardware": "NVIDIA H100",
+        "region": "cn-shanghai",
+        "sku": null,
+        "instance_hourly_price": null
+      },
+      {
+        "hardware": "NVIDIA RTX 4090",
+        "region": "cn-beijing",
+        "sku": null,
+        "instance_hourly_price": null
+      },
+      {
+        "hardware": "NVIDIA PRO 6000",
+        "region": null,
+        "sku": null,
+        "instance_hourly_price": null
+      }
+    ],
+    "formula": "sum(actual_or_allocated_gpu_hours * selected_market_reference_CNY_per_gpu_hour); for real per-instance tariffs divide instance hourly price by GPUs per instance exactly once.",
+    "runtime_policy": "Receipts and bounded elapsed allocation only; no pending time, duplicate imported jobs, or fictitious full eight-GPU charge. Market rates do not convert job runtime into an actual cloud invoice.",
+    "minimal_missing_evidence": "Exact Alibaba SKU/region/PAYG quote and card count would replace market proxy; actual cluster cash rate is not observed and does not block market estimate.",
+    "excluded_wrong_product": "RDS Custom AI Nodes L20 gn8is20.18CNY/ACU-hour is not a generic ECS or H100 GPU-hour rate.",
+    "cluster_hardware": {
+      "baidu_bj_rtx6000": {
+        "model": "NVIDIA RTX 6000",
+        "region": "cn-beijing",
+        "reference_model": "NVIDIA PRO 6000"
+      },
+      "baidu_bj_4090": {
+        "model": "NVIDIA RTX 4090",
+        "region": "cn-beijing"
+      },
+      "huoshan_bj_4090": {
+        "model": "NVIDIA RTX 4090",
+        "region": "cn-beijing"
+      },
+      "baidu_bj_a800": {
+        "model": "NVIDIA A800",
+        "region": "cn-beijing"
+      },
+      "huoshan_bj_a800": {
+        "model": "NVIDIA A800",
+        "region": "cn-beijing"
+      },
+      "baidu_bd_a800": {
+        "model": "NVIDIA A800",
+        "region": "cn-baoding"
+      },
+      "aliyun_sh_h100": {
+        "model": "NVIDIA H100",
+        "region": "cn-shanghai"
+      }
+    },
+    "cluster_hardware_source": "md_ai_kit clusters and submitted job cluster; 2026-09-28 user-authorized hardware identification. Raw bootstrap labels retained; RTX 6000 uses existing PRO 6000 family reference, not a claimed exact generation."
+  },
+  "selected_sum_policy": {
+    "currency": "CNY",
+    "formula": "OpenAI_provider_Pro_equivalent_USD*datedFX + Bailian_generation_Plan_equivalent_CNY + Krill_package_consumed_equivalent_CNY + embedding_workspace_PAYG_equivalent_CNY + GPU_selected_market_equivalent_CNY",
+    "not_additive": [
+      "GPT_direct_API_comparison_on_top_of_Pro_or_Krill",
+      "Bailian_hosted_PAYG_on_top_of_Plan",
+      "Krill_CNY190_cash_payment_on_top_of_consumed_equivalent",
+      "AutoDL_member_and_ordinary_price_scenarios"
+    ],
+    "label": "资源等效（估算；有未定价项则显示已知小计）",
+    "coverage_note": "Request usage coverage is not whole-experiment spend coverage; untracked or unallocated tokens remain separate."
+  }
+}

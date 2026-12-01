@@ -1,0 +1,111 @@
+- id: clawspine-dsh-adapter
+  disabled: true
+
+# DSH validates the Web composer's current selection before Agent-scoped
+# request hooks run. Point that admission check at the offline
+# validation route; clawspine-dsh-runtime still restores each Agent's locked
+# modelRole on every actual request.
+- id: agent-default-model
+  config:
+    provider: clawspine-validation-offline
+    model: scripted-g1-v1
+
+- id: clawspine-dsh-domain-tools
+  disabled: false
+
+# Disable the G1 overlay's original dormant/shadow row. The validation target
+# is reinserted after the offline provider row, so Agent open cannot race model
+# or operator registration.
+- id: clawspine-platform-g1-dsh
+  disabled: true
+
+# Keep terminal RGB/depth URLs alive long enough for the external verifier to
+# fetch both with Cache-Control: no-store after the navigation terminal lands.
+- id: clawspine-dsh-ui
+  config:
+    ttlMs: 60000
+    maxTtlMs: 60000
+
+- id: clawspine-dsh-runtime
+  config:
+    modelRoles:
+      - role: reasoning
+        provider: clawspine-validation-offline
+        model: scripted-g1-v1
+        requiredModalities: [text]
+      - role: maintenance
+        provider: clawspine-validation-offline
+        model: scripted-g1-v1
+        requiredModalities: [text]
+      - role: vision
+        provider: clawspine-validation-offline
+        model: scripted-g1-v1
+        requiredModalities: [text, image]
+      - role: fast-safety
+        provider: clawspine-validation-offline
+        model: scripted-g1-v1
+        requiredModalities: [text]
+
+- insert:
+    - id: clawspine-platform-g1-dsh-validation
+      name: '@clawspine/platform-g1-dsh-validation'
+      config:
+        autorun: true
+        robotId: g1-unit-01
+        resultPath: /tmp/clawspine-navigation-validation-result.json
+        x: 0.25
+        y: 0
+        turn: 15
+        deadlineMs: 30000
+        startupTimeoutMs: 120000
+        sensorRefreshMs: 50
+        # Acceptance default: real rclnodejs sensors + external watchdog.
+        # Only a separate disposable smoke patch may set this true.
+        useFakePlatform: false
+
+    - id: clawspine-platform-g1-dsh-validation-target
+      name: '@clawspine/platform-g1-dsh'
+      # Row order is not a Cordis lifecycle dependency. Wait until the
+      # validation provider has published the selected fake/production factory
+      # before constructing the only actuator authority.
+      inject: [clawspineG1PlatformFactory]
+      config:
+        mode: watchdog
+        watchdogSocketPath: /tmp/clawspine-g1-watchdog.sock
+        agents:
+          - pluginId: mission-operator
+            mode: restore-or-create
+          - pluginId: mission-agent
+            mode: restore-or-create
+          - pluginId: hr-safeguard
+            mode: restore-or-create
+          - pluginId: hr-maintenance
+            mode: restore-or-create
+          - pluginId: hr-navigation
+            mode: restore-or-create
+          - pluginId: vision-observer
+            mode: restore-or-create
+        safetyAgentPluginId: hr-safeguard
+        principals:
+          - pluginId: hr-maintenance
+            principalId: agent:g1-maintenance
+            kind: agent
+            roles: [maintenance]
+            toolAllowlist: [read_health_metrics, idle_robot]
+            classifications: [read, emergency]
+            priorityTier: high-reflex
+          - pluginId: hr-navigation
+            principalId: agent:g1-navigation
+            kind: agent
+            roles: [navigation]
+            toolAllowlist: [read_camera, read_depth, read_pose, walk, turn, idle_robot]
+            classifications: [read, actuate, emergency]
+            priorityTier: high-reflex
+          - pluginId: vision-observer
+            principalId: agent:g1-vision-observer
+            kind: agent
+            roles: [vision]
+            toolAllowlist: [read_camera, read_depth, read_pose]
+            classifications: [read]
+            priorityTier: high-reflex
+        retainRawMedia: false

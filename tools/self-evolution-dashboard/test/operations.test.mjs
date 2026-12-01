@@ -1,0 +1,20 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {normalizeOperations as n,operationsView as v,incidentCopy} from '../src/operations.mjs';
+const now=Date.now(),at=new Date(now).toISOString();
+const issue={id:'nas',status:'NEEDS_EXTERNAL',active:true,requires_external_action:true,title:'NAS 不可写',requested_owner:'存储管理员',requested_action:'恢复挂载',evidence:[{path:'reports/probe.json',observed_at:at}],last_seen_at:at,attempted_actions:['有限重试']};
+const raw=(incidents=[],history=[])=>({schema:'navigation.operations.v1',updated_at:at,summary:{headline:'有作业运行',active_job_count:1},incidents,history});
+test('external action independent of collector health; copy provenance',()=>{const o=v(n(raw([issue])),now);assert.equal(o.actionable.length,1);assert.match(incidentCopy(o.actionable[0]),/存储管理员：恢复挂载/);});
+test('quiet recovery history and cost unknown cannot warn',()=>{const o=v(n({...raw([],[{...issue,status:'RESOLVED',active:false}]),cost:'unknown',closed50:true}),now);assert.equal(o.actionable.length,0);assert.equal(o.stale,false);});
+test('investigation neutral, incomplete external evidence localized',()=>{const o=v(n(raw([{...issue,status:'INVESTIGATING'},{...issue,id:'incomplete',evidence:[]}])));assert.equal(o.actionable.length,0);assert.equal(o.automatic.length,2);});
+test('stable cause dedup',()=>{assert.equal(n(raw([issue,{...issue,id:'other',cause_id:'nas'}])).incidents.length,1);});
+test('stale missing malformed and omitted incident retain unresolved action',()=>{const p=n(raw([issue]));for(const o of [n(null,p),n({...raw(),incidents:[{}]},p),n(raw(),p)])assert.equal(v(o,now+500000).actionable.length,1);assert.equal(v(p,now+500000).stale,true);assert.equal(n(raw(),p).incidents[0].retained_unverified,true);});
+test('only explicit closure clears previous incident',()=>{const p=n(raw([issue]));assert.equal(v(n(raw([],[{...issue,status:'CLOSED',active:false}]),p)).actionable.length,0);});
+test('actual release failure uses same actionable predicate',()=>{assert.equal(v(n(raw([{...issue,id:'unreleased-resource',title:'作业释放失败',severity:'critical'}]))).actionable.length,1);});
+test('old recovery cannot close newer recurrence or different scope/attempt',()=>{
+ const old={...issue,component:'NAS',scope:'developer',attempt:'pod1',status:'RESOLVED',active:false,last_seen_at:new Date(now-10000).toISOString(),evidence:[]};
+ const fresh={...issue,component:'NAS',scope:'developer',attempt:'pod2'};
+ const p=n(raw([fresh]));assert.equal(v(n(raw([],[old]),p)).actionable.length,1);
+ const newerClose={...fresh,status:'RESOLVED',active:false,last_seen_at:new Date(now+10000).toISOString()};
+ const closed=n(raw([],[newerClose]),p);assert.equal(v(closed).actionable.length,0);
+ assert.equal(v(n(raw([fresh]),closed)).actionable.length,0);
+});

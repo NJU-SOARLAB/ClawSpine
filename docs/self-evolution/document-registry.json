@@ -1,0 +1,47 @@
+{
+  "schema": "self-evolution.docs.v2",
+  "updated": "2026-09-21",
+  "entries": [
+    {
+      "path": "README.md",
+      "status": "current",
+      "role": "entry"
+    },
+    {
+      "path": "benchmark-smoke.md",
+      "status": "current",
+      "role": "prebaseline_native_smoke_and_outer_codex_check"
+    },
+    {
+      "path": "v2-implementation.md",
+      "status": "current",
+      "role": "implemented_runtime"
+    },
+    {
+      "path": "hgm-design.md",
+      "status": "current",
+      "role": "search_policy"
+    },
+    {
+      "path": "../retrospectives/navigation-72h-20260921/README.md",
+      "status": "current",
+      "role": "retrospective_and_proposed_design"
+    },
+    {
+      "path": "../retrospectives/navigation-72h-20260921/harness-audit.md",
+      "status": "current",
+      "role": "architecture_audit"
+    },
+    {
+      "path": "navigation-72h-index-20260920.md",
+      "status": "historical",
+      "role": "old_index"
+    },
+    {
+      "path": "document-registry-20260920.json",
+      "status": "historical",
+      "role": "old_registry"
+    }
+  ],
+  "original_run_unchanged": true
+}

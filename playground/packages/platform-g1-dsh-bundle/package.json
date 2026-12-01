@@ -1,0 +1,39 @@
+{
+  "name": "@clawspine/platform-g1-dsh-bundle",
+  "version": "0.1.0",
+  "description": "Provider-neutral DeepSeek Harness bundle for in-process ClawSpine G1",
+  "type": "module",
+  "files": [
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "npm test"
+  },
+  "dependencies": {
+    "@clawspine/dsh-domain-tools": "^0.1.0",
+    "@clawspine/mission-operator": "^0.1.0",
+    "@clawspine/platform-g1-dsh": "workspace:*"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-base": "0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "yaml": "2.9.0"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "license": "LGPL-3.0-or-later",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

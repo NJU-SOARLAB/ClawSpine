@@ -1,0 +1,147 @@
+{
+  "schema": "self-evolution.infra-retrospective.v1",
+  "as_of": "2026-09-24",
+  "commit": "44d1a66f22a0e92812873d9e479ebd465fffaf3a",
+  "campaign": {
+    "schema": "self-evolution.campaign.v1",
+    "plan_sha256": "1343e8a82801ff83db4993c34a52442a7b23b282049eccff9aac940c03547c21",
+    "started_at": "2026-09-23T07:23:49.020698+00:00",
+    "deadline": "2026-09-23T15:23:49.020698+00:00",
+    "phase_index": 2,
+    "status": "finished",
+    "active_root": "/home/user/develop/ClawSpineEvolution/overnight-20260923/clean",
+    "callbacks": {
+      "activate_burn_in": {
+        "at": "2026-09-23T07:30:05.744569+00:00",
+        "returncode": 0
+      },
+      "burn_in": {
+        "at": "2026-09-23T08:23:58.174951+00:00",
+        "returncode": 0
+      },
+      "activate_clean": {
+        "at": "2026-09-23T08:23:58.210159+00:00",
+        "returncode": 0
+      },
+      "clean": {
+        "at": "2026-09-23T15:23:53.871016+00:00",
+        "returncode": 0
+      },
+      "campaign": {
+        "at": "2026-09-23T15:23:53.926671+00:00",
+        "returncode": 0
+      }
+    }
+  },
+  "clean": {
+    "candidate_children": 54,
+    "complete_pairs": 42,
+    "positive_pairs": 6,
+    "task_states": {
+      "done": 144,
+      "unavailable": 14,
+      "cancelled": 3
+    },
+    "attempts": 148,
+    "proposal_attempts": 57,
+    "late25min_proposal_attempts": 12,
+    "late25min_known_input": 4360749,
+    "late25min_known_output": 74856,
+    "late25min_cached_input": 3557888,
+    "last_eval_closed_at": "2026-09-23T14:56:44.720911+00:00",
+    "usage": [
+      {
+        "provider": "bailian-token-plan",
+        "model": "qwen3.8-flash",
+        "input_tokens": 197240714,
+        "output_tokens": 232406,
+        "cached_input_tokens": 190043136,
+        "cost_cny": null,
+        "unknown_requests": 43,
+        "unpriced_requests": 3402,
+        "requests": 3402,
+        "missing_input_tokens_requests": 43,
+        "missing_output_tokens_requests": 43,
+        "missing_cached_input_tokens_requests": 43,
+        "known_cost_cny": 0
+      },
+      {
+        "provider": "bailian-native",
+        "model": "tongyi-embedding-vision-flash-2026-03-06",
+        "input_tokens": 3380734,
+        "output_tokens": 8993,
+        "cached_input_tokens": null,
+        "cost_cny": null,
+        "unknown_requests": 0,
+        "unpriced_requests": 1636,
+        "requests": 1636,
+        "missing_input_tokens_requests": 0,
+        "missing_output_tokens_requests": 0,
+        "missing_cached_input_tokens_requests": 1636,
+        "known_cost_cny": 0
+      },
+      {
+        "provider": "krill",
+        "model": "gpt-6-astra",
+        "input_tokens": 23356139,
+        "output_tokens": 420828,
+        "cached_input_tokens": 19120768,
+        "cost_cny": null,
+        "unknown_requests": 3,
+        "unpriced_requests": 66,
+        "requests": 66,
+        "missing_input_tokens_requests": 3,
+        "missing_output_tokens_requests": 3,
+        "missing_cached_input_tokens_requests": 7,
+        "known_cost_cny": 0
+      }
+    ]
+  },
+  "dashboard": {
+    "wire_snapshot_bytes": 5669697,
+    "poll_seconds": 10,
+    "provider_requests_display": 0,
+    "codex_sessions_display": 0,
+    "actual_index_sessions": 60,
+    "usage_units": 5104,
+    "full_iteration_complete": false,
+    "resources": {
+      "reserved_gpu_hours": 0,
+      "unsettled_gpu_hours_upper": 8.139271603094206,
+      "measured_gpu_hours": 0,
+      "unknown_gpu_attempts": 88,
+      "registered_jobs": 88,
+      "active_jobs": 0,
+      "running_jobs": 0,
+      "queued_jobs": 0,
+      "terminal_jobs": 88,
+      "unknown_status_jobs": 0,
+      "running_requested_gpus": 0,
+      "observed_gpu_hours": null,
+      "gpu_hours_known_jobs": 0,
+      "gpu_hours_unknown_jobs": 88,
+      "submitted_lifecycle_gpu_hours_upper_bound": 8.139271603094205,
+      "hardware_known_jobs": 88,
+      "hardware_unknown_jobs": 0,
+      "registry_status": "connected",
+      "scheduler_success_is_task_success": false,
+      "local_attempts_excluded": 60,
+      "gpu_hours_basis": "只汇总实测运行时长；提交至结束的生命周期上界单列，含排队和收集，不能视为实际GPU用时。"
+    },
+    "sync": {
+      "status": "synced",
+      "last_synced_at": "2026-09-23T15:26:37.881022+00:00",
+      "last_snapshot_id": "6b6917af12ba3c4d02c9",
+      "document_url": "https://example.feishu.cn/docx/K7sWdRDOdovMAIxc3VCceddFnif",
+      "current_snapshot_synced": true,
+      "identity": "user",
+      "note": "已确认以 soarlab 用户身份发布；同步时点与当前快照分别保留。",
+      "error": null
+    }
+  },
+  "limitations": [
+    "GPU lifecycle is not allocation runtime or utilization",
+    "Existing scores remain historical; one stream-idle error needs a separately annotated corrected analytical view",
+    "Single DEV and selection unit; no repeatedseed or independentholdout evidence"
+  ]
+}

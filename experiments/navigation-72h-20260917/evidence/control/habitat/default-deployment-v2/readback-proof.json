@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "entrypoint": "control/habitat/prepare_future_pair.py",
+  "default_selected_without_override": true,
+  "dry_namespace": "future-pair-a81637a4a9524a03b79985ea6fb2832f",
+  "rows": [
+    {
+      "row": 0,
+      "full_source_tree_members": 28946,
+      "source_runtime_candidate_config_bindings": "PASS",
+      "required_env": "exclusive",
+      "one_gpu_allocation": true,
+      "individual_instance_root": "/tmp/n72-1a421d705648498f",
+      "absent_env": "APPLIED_EXCLUSIVE",
+      "conflicting_env": "REJECTED",
+      "wrong_gpu_allocation": "REJECTED"
+    },
+    {
+      "row": 1,
+      "full_source_tree_members": 28946,
+      "source_runtime_candidate_config_bindings": "PASS",
+      "required_env": "exclusive",
+      "one_gpu_allocation": true,
+      "individual_instance_root": "/tmp/n72-16a94a39690f4761",
+      "absent_env": "APPLIED_EXCLUSIVE",
+      "conflicting_env": "REJECTED",
+      "wrong_gpu_allocation": "REJECTED"
+    }
+  ],
+  "explicit_unvalidated_package": "REJECTED_REQUIRE_SEPARATE_VALIDATION",
+  "explicit_accepted_package": "PASS",
+  "dry_submission": "REJECTED_BEFORE_SCHEDULER",
+  "new_gpu_or_model_calls": 0,
+  "registered_dry_jobs": 0,
+  "frozen_a60_acceptance_and_a61_inputs": "UNCHANGED",
+  "recipe_binding": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/default-deployment-v2/recipe.json",
+    "sha256": "d03c451383968c9e1ab83651bdacf13478080bd64041a84de09dd67ab6474472"
+  },
+  "package_binding": {
+    "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/default-deployment-v2/package.json",
+    "sha256": "623aead55675a48d752a6601c2ad8bdc3259772e48f1979e3972eb047ed381a8"
+  },
+  "limits": "CPU artifact validation only; no new worker health inferred. Current worker acquisition checks remain mandatory."
+}

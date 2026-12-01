@@ -1,0 +1,15 @@
+[Unit]
+Description=Read-only Evolution Dashboard regression checks (zero model calls)
+After=network-online.target
+
+[Service]
+Type=simple
+# Deployment fills paths and URL explicitly; no inference of a writable run root.
+EnvironmentFile=%h/.config/clawspine/dashboard-monitor.env
+ExecStart=/bin/sh -c 'exec "$DASHBOARD_NODE" "$DASHBOARD_PACKAGE/scripts/dashboard-monitor.mjs" --base-url "$DASHBOARD_URL" --output-dir "$DASHBOARD_MONITOR_OUTPUT" --browser --chromium-path "$DASHBOARD_CHROMIUM" --serve'
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=45
+
+[Install]
+WantedBy=default.target

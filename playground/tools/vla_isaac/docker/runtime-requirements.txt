@@ -1,0 +1,11 @@
+# CPython 3.11 Linux x86_64 overlay on the verified a4499360 Arena image.
+# Only these nine missing distributions are installed; no dependency upgrades.
+rsl-rl-lib==3.1.2 --hash=sha256:406867356b70920e99ed8fd12c5b3463a64895407cc3ed96c917fddb9bfae06d
+tensordict==0.14.2 --hash=sha256:002ce1387d1b6bb2ee29affbb68aaae4c79fa8773137bef88534fc2fadefca2f
+GitPython==3.1.62 --hash=sha256:7002251225e10e29d2e1f49e6532613fe5d5d9f0b6f1f02997a52b38fe56899e
+gitdb==4.0.12 --hash=sha256:67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf
+pyvers==0.2.3 --hash=sha256:6f5b5612f2f4bd08caa49baa70fc5f875fc7da701a5385c13e244eea6b8114dd
+importlib_metadata==9.0.1 --hash=sha256:bba5600596a7e21f3eef53281cf28d6a5195634d2f2b78ff9501a3272c6eaab0
+orjson==3.12.0 --hash=sha256:9caf3d09f47c3c70c4451ada20ef9bc4a4cdffa26f49862cf0a253b329aae2d5
+smmap==5.0.3 --hash=sha256:c106e05d5a61449cf6ba9a1e650227ecfb141590d2a98412103ff35d89fc7b2f
+zipp==4.1.0 --hash=sha256:25ad4e16390cd314347dd8f1de67a2ac538ae658ed4ab9db16029c07c188e97f

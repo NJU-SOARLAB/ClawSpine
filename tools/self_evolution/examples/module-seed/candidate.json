@@ -1,0 +1,16 @@
+{
+  "schema": "self-evolution.candidate.v1",
+  "change_kind": "module",
+  "mechanism": "A bounded per-session public-evidence ledger avoids repeatedly reconstructing navigation state.",
+  "prediction": "Repeated observation and orientation checks decrease without losing task success.",
+  "falsification": "When the ledger is actually called, redundant checks persist or success regresses.",
+  "plugins": [{"id": "route-notes", "entry": "modules/route-notes.mjs", "tools": ["route_notes"], "config": {"maxEntries": 12}}],
+  "context_policy": {"threshold_ratio": 0.23, "retain_ratio": 0.08, "summary_tokens": 4096},
+  "research": {
+    "sources": [{"url": "https://github.com/metauto-ai/HGM", "title": "Huxley-Godel Machine", "idea": "Evolve executable source and retain tested descendant mechanisms.", "license_or_usage_note": "Reference only; this small example is independently implemented."}],
+    "search_queries": [],
+    "rejected_alternatives": [],
+    "note": "Unscored implementation seed, not a claim of navigation improvement. Each proposal researches the actual DEV failure."
+  },
+  "validation": {"commands": ["node --test tests/route-notes.test.mjs"], "results": []}
+}

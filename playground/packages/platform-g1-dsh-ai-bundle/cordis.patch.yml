@@ -1,0 +1,57 @@
+# Opt-in production model routes. This file carries one credential reference,
+# never the credential value. Export QWEN_TOKEN_PLAN_CN_API_KEY before launch
+# or store that reference through the DSH credential service.
+#
+# The provider key names the *route*, not the model: ClawSpine binds semantic
+# roles to models, so switching model id must not require renaming the provider
+# every deployment refers to.
+- id: llm-pi-ai
+  config:
+    providers:
+      dashscope-qwen:
+        displayName: DashScope Qwen (OpenAI-compatible)
+        apiKeyEnv: QWEN_TOKEN_PLAN_CN_API_KEY
+        api: openai-completions
+        baseURL: https://dashscope.aliyuncs.com/compatible-mode/v1
+        compat:
+          thinkingFormat: qwen
+        defaultContextWindow: 262144
+        defaultMaxTokens: 32768
+        defaultInput: [text, image]
+        models:
+          - id: qwen3.6-27b
+            name: Qwen3.6 27B
+            input: [text, image]
+
+# DSH validates the Web composer's current selection before the managed-Agent
+# request hook restores its locked semantic role. Keep this on a real route.
+- id: agent-default-model
+  config:
+    provider: dashscope-qwen
+    model: qwen3.6-27b
+
+- id: clawspine-dsh-runtime
+  config:
+    modelRoles:
+      - role: reasoning
+        provider: dashscope-qwen
+        model: qwen3.6-27b
+        requiredModalities: [text]
+        maxTokens: 8192
+      # If this model turns out to be text-only, the vision role must fail
+      # loudly here rather than let an image be dropped silently downstream.
+      - role: vision
+        provider: dashscope-qwen
+        model: qwen3.6-27b
+        requiredModalities: [text, image]
+        maxTokens: 4096
+      - role: fast-safety
+        provider: dashscope-qwen
+        model: qwen3.6-27b
+        requiredModalities: [text]
+        maxTokens: 128
+      - role: maintenance
+        provider: dashscope-qwen
+        model: qwen3.6-27b
+        requiredModalities: [text]
+        maxTokens: 2048

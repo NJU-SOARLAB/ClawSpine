@@ -1,0 +1,19 @@
+{
+  "protocol_version": "2.0",
+  "type": "tool.call",
+  "message_id": "msg_call_001",
+  "timestamp_ms": 1786766400100,
+  "session_id": "session_001",
+  "request_id": "req_001",
+  "payload": {
+    "command_id": "cmd_001",
+    "run_id": "run_001",
+    "robot_id": "robot-g1-01",
+    "tool_name": "robot.get_camera_rgb",
+    "arguments": {
+      "quality": 85,
+      "include_depth": false
+    },
+    "deadline_ms": 1786766430100
+  }
+}

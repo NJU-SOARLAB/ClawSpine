@@ -1,0 +1,148 @@
+{
+  "schema": "clawspine.engineering-review-archive.v1",
+  "archived_at": "2026-10-01T14:54:55.873495+00:00",
+  "run_id": "tree-pipeline-deepseek-12h-20260930-r2",
+  "status": "engineering_artifacts_only_not_runtime_integrated",
+  "new_work_implemented": false,
+  "patches": [
+    {
+      "file": "outer-bridge-condition-epoch.patch",
+      "original_path": "/home/user/develop/ClawSpineEvolution/runs/tree-pipeline-deepseek-12h-20260930-r2/navigation/attempts/t-7fc31d997cb04d5e-1/episodes/c7fd978ef074/delivery/outer-bridge-condition-epoch.patch",
+      "sha256": "fd4171ef56f7210af52e7dbc139d878aea2d158606d50e0cddfcad8738f82882",
+      "bytes": 83260,
+      "copied_without_modification": true
+    },
+    {
+      "file": "landmark-worker-startup-r12.patch",
+      "original_path": "/home/user/develop/ClawSpineEvolution/runs/tree-pipeline-deepseek-12h-20260930-r2/navigation/workspaces/bridge-status-deadline-r12/worker-client.patch",
+      "sha256": "1097c79b9ab839845bfc949961f6c5b57bc04a1cdfe670bc3d79764bb50868b0",
+      "bytes": 2616,
+      "copied_without_modification": true
+    }
+  ],
+  "outer_patch_base": {
+    "runtime_revision": "a4f53e7cfe95a16fb9b1-25b6c2bc",
+    "base_manifest_sha256": "9a28a8f48aa189ab74e755c8bbcf3b6bdaf5cdc3871846e0632d9e60b5765667",
+    "original_loaded_runtime_revision": "c22d7847683e39694002-25b6c2bc",
+    "resulting_source_sha256": "08bfe3b804f8a5eae53dce31e952d4c970437004527788a0d5fa1a6c82640351",
+    "files": [
+      {
+        "path": "docs/README.md",
+        "base_sha256": "90cd8e81ef5a62caffb92abd292eaa6f5bcd8fed39493f4c71406585788fb1d1",
+        "artifact_sha256": "5c4b9b6cd0c41358f25cccdee031d84206d3f5b765ba974bcb13b15bf3e2f796"
+      },
+      {
+        "path": "docs/benchmarks/reports/2026-10-01-local-model-bridge-condition-epoch.txt",
+        "base_sha256": null,
+        "artifact_sha256": "75f17a85a795fb3624b6af2a79b9eb13c36a76e97a3210921496966d45d3d4a3"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/local-model-runtime.mjs",
+        "base_sha256": null,
+        "artifact_sha256": "8213c58ad29f57eff060f03eb86d9c0115ed4138f1a8804164064cb5f4c42249"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/local-model-service.py",
+        "base_sha256": null,
+        "artifact_sha256": "c209896dcf34ef8f8da793244c8cd641eaa49e003160355215fcb9e7f5a1b035"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/tests/local-model-runtime.test.mjs",
+        "base_sha256": null,
+        "artifact_sha256": "fd7ef1bdbda530fac21d7aa71aac149f33f59ee0f779067f17a328268412745b"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/tests/socket-service-integration.py",
+        "base_sha256": null,
+        "artifact_sha256": "68c281914c210329c73a67cc166abe7067b5fb57cbf82e5bec35bfe867fc3e22"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/tests/test_local_model_service.py",
+        "base_sha256": null,
+        "artifact_sha256": "6730f2884184d013b791ed3d3655202c9e1a3614a42fe37fd1a9b6983bbee8f3"
+      },
+      {
+        "path": "playground/benchmark/navigation/habitat/trial-worker.mjs",
+        "base_sha256": "9055f0cc056f0d9e6990407330fbfc5be69872dadc570ddaca368523e1f4f32a",
+        "artifact_sha256": "8df09d91a76bdf81f0c6f8504b2c10af4cbbcfefd5516955deb3d8871b540874"
+      },
+      {
+        "path": "tools/self_evolution/__main__.py",
+        "base_sha256": "2a676a12829545bc3a4e69f9cc993b7631821ae361699fc84f0c903f0f1ae14d",
+        "artifact_sha256": "e934ad416c13b8cc48cc264a9a2f841dca5f9e3bfc014a1b8943a1a4307d46c4"
+      },
+      {
+        "path": "tools/self_evolution/condition_epoch.py",
+        "base_sha256": null,
+        "artifact_sha256": "4885258452a0054a28c026b7ddec05956b0702e7004c64e13116e92389072155"
+      },
+      {
+        "path": "tools/self_evolution/store.py",
+        "base_sha256": "76383661080183191444547a749dff71068f0a94e37aeeb70613bfb980b3e3d0",
+        "artifact_sha256": "fe362499de5fd122c02440c1c042c93174be47b7cd5617858b13ea875c781f5c"
+      },
+      {
+        "path": "tools/self_evolution/tests/__main__.py",
+        "base_sha256": "473eef6d557b5c4cfac6f37d74e459db0aedfe18fc7027b6c1498bf29cd39b42",
+        "artifact_sha256": "553266fc852cddd8a949cc41d05e6511d4e018629427c3654817b543e96999cd"
+      },
+      {
+        "path": "tools/self_evolution/tests/test_condition_epoch.py",
+        "base_sha256": null,
+        "artifact_sha256": "4d40426bfcea411e0a858669f4e7bf93be15fcfdecae129d750c4461d3c16ff4"
+      },
+      {
+        "path": "tools/self_evolution/tests/test_structured_engineering.py",
+        "base_sha256": null,
+        "artifact_sha256": "938ceff25bbab98a9e8a35f6765c619ac984f724a0563934e61a5d4bc2f5bed4"
+      },
+      {
+        "path": "tools/self_evolution/worker.py",
+        "base_sha256": "8f139da1cb26ab35457da8e7718ef64ec8423f056ca2fad076f17de674651fb5",
+        "artifact_sha256": "21f7b108eedbf9d03bd2d18315fb410b3e5a34561a796aa95c8645a963b67416"
+      }
+    ]
+  },
+  "client_patch_base": {
+    "artifact": "reports/bridge-full-dsh-r11/payload/detector",
+    "path": "modules/landmark-grounding/worker-client.mjs",
+    "base_sha256": "7985004a6d9395a4ef1921d5c8feaf7c8cff9428e09ca708d88d8ff584efbc87",
+    "r12_sha256": "e6318465052c9a068b0f5f4f6ec9e2606fbbdec044536c8e0c7ded957eead7ba"
+  },
+  "historical_validation": {
+    "patch_roundtrip_manifest_equal": true,
+    "cpu_engineering_required_checks": "passed_with_explicit_broader_acceptance_limits",
+    "r12_real_dsh_cases": 4,
+    "r12_actual_local_inference_events": 4,
+    "r12_scheduler_job_id": 60289,
+    "r12_scheduler_state": "SUCCEEDED",
+    "r12_scheduler_released": true,
+    "r12_foundation_sha256": "137c030405f0104c69951769085b386349f7e395415c6703a7bcee4fab4f3c1b",
+    "scored_navigation_measurements": 0,
+    "gpu_peak_bytes": null,
+    "source_receipt": "/home/user/develop/ClawSpineEvolution/runs/tree-pipeline-deepseek-12h-20260930-r2/navigation/reports/owner31-bridge-r12-result-review.json"
+  },
+  "remaining": {
+    "formal_scoring_epoch_admission": "CONDITION_EPOCH_ADMISSION_UNSUPPORTED",
+    "condition_epoch_implementation": "preparation-only; no new scientific cohort admission",
+    "complete_same_condition_baseline": "not produced for this new foundation",
+    "navigation_benefit": "unmeasured",
+    "embedded_performance": "unmeasured",
+    "production_release_ready": false
+  },
+  "excluded": [
+    "weights",
+    "dependencies",
+    "full_source_archive",
+    "provider_configuration",
+    "credentials",
+    "raw_scored_or_selection_traces"
+  ],
+  "secret_scan": {
+    "private_key_markers": 0,
+    "token_prefix_matches": 0,
+    "credential_literal_matches": 0,
+    "literal_private_is_a_unit_test_fixture": true
+  },
+  "integration_warning": "Historical patch is relative to its recorded base. Review and port individual changes; applying the complete patch to current main is not an approved release or completed condition-epoch implementation."
+}

@@ -1,0 +1,3032 @@
+[
+  {
+    "path": "/home/user/.codex/sessions/2026/09/17/rollout-2026-09-17T00-47-23-01a0ab1d-ab24-7263-bdcc-841037329f60.jsonl",
+    "bytes": 3666601,
+    "session_id": "01a0a9ab-0b5f-74d0-82c6-afde6bd9b48e",
+    "timestamp": "2026-09-16T16:47:23.428Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0a9ab-0b5f-74d0-82c6-afde6bd9b48e",
+          "depth": 1,
+          "agent_path": "/root/codex_subscription_audit",
+          "agent_nickname": "Confucius",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai",
+    "last": "2026-09-16T18:40:36.114Z",
+    "lines": 822,
+    "types": {
+      "session_meta": 2,
+      "event_msg": 347,
+      "response_item": 326,
+      "item:message": 31,
+      "world_state": 9,
+      "turn_context": 14,
+      "inter_agent_communication_metadata": 9,
+      "item:agent_message": 9,
+      "item:custom_tool_call": 67,
+      "token_usage_record": 115,
+      "item:custom_tool_call_output": 67,
+      "item:reasoning": 74,
+      "item:function_call": 39,
+      "item:function_call_output": 39
+    },
+    "bytes_by_type": {
+      "session_meta": 80778,
+      "event_msg": 2370247,
+      "response_item": 1048932,
+      "world_state": 28785,
+      "turn_context": 19300,
+      "inter_agent_communication_metadata": 1178,
+      "token_usage_record": 102287
+    },
+    "tools": {
+      "exec": 67,
+      "send_message": 21,
+      "sleep": 17,
+      "wait": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 14
+    },
+    "unique_response_usage_records": 115,
+    "sum_usage": {
+      "input_tokens": 17961600,
+      "cached_input_tokens": 17728768,
+      "output_tokens": 47495,
+      "total_tokens": 18009095,
+      "reasoning_output_tokens": 11221
+    },
+    "input_distribution": {
+      "min": 23047,
+      "median": 183774,
+      "max": 234504,
+      "gt100k": 91,
+      "gt180k": 60
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T00-22-58-01a0b02d-ad73-75f1-8b23-a14b2181a87d.jsonl",
+    "bytes": 3378841,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T16:22:58.675Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-17T17:55:12.921Z",
+    "lines": 967,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 417,
+      "response_item": 388,
+      "item:message": 45,
+      "world_state": 10,
+      "turn_context": 7,
+      "item:custom_tool_call": 49,
+      "token_usage_record": 99,
+      "item:custom_tool_call_output": 49,
+      "item:function_call": 46,
+      "item:function_call_output": 46,
+      "item:reasoning": 108,
+      "inter_agent_communication_metadata": 45,
+      "item:agent_message": 45
+    },
+    "bytes_by_type": {
+      "session_meta": 40169,
+      "event_msg": 1517467,
+      "response_item": 1331561,
+      "world_state": 46023,
+      "turn_context": 31492,
+      "token_usage_record": 88169,
+      "inter_agent_communication_metadata": 5934
+    },
+    "tools": {
+      "exec": 49,
+      "spawn_agent": 5,
+      "request_user_input": 4,
+      "send_message": 22,
+      "followup_task": 11,
+      "request_user_input_async": 1,
+      "wait_agent": 2,
+      "list_agents": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 7
+    },
+    "unique_response_usage_records": 99,
+    "sum_usage": {
+      "input_tokens": 17152644,
+      "cached_input_tokens": 16797824,
+      "output_tokens": 66981,
+      "total_tokens": 17219625,
+      "reasoning_output_tokens": 20909
+    },
+    "input_distribution": {
+      "min": 23409,
+      "median": 168563,
+      "max": 305231,
+      "gt100k": 81,
+      "gt180k": 46
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T01-56-58-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b083-bc16-7790-9e31-582f8efb9822.jsonl",
+    "bytes": 10014467,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T17:56:58.518Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-17T19:14:01.879Z",
+    "lines": 1245,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 548,
+      "turn_context": 6,
+      "response_item": 497,
+      "item:message": 46,
+      "item:custom_tool_call": 87,
+      "token_usage_record": 132,
+      "item:custom_tool_call_output": 87,
+      "item:reasoning": 145,
+      "item:function_call": 40,
+      "item:function_call_output": 40,
+      "world_state": 8,
+      "inter_agent_communication_metadata": 52,
+      "item:agent_message": 52,
+      "compacted": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 40320,
+      "event_msg": 2582273,
+      "turn_context": 13313,
+      "response_item": 4083779,
+      "token_usage_record": 118699,
+      "world_state": 37913,
+      "inter_agent_communication_metadata": 6916,
+      "compacted": 2459582
+    },
+    "tools": {
+      "exec": 87,
+      "spawn_agent": 6,
+      "followup_task": 3,
+      "send_message": 30,
+      "list_agents": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 6
+    },
+    "unique_response_usage_records": 132,
+    "sum_usage": {
+      "input_tokens": 30133767,
+      "cached_input_tokens": 29712640,
+      "output_tokens": 90884,
+      "total_tokens": 30224651,
+      "reasoning_output_tokens": 29657
+    },
+    "input_distribution": {
+      "min": 29689,
+      "median": 227292.0,
+      "max": 423627,
+      "gt100k": 118,
+      "gt180k": 86
+    },
+    "compactions": [
+      "2026-09-17T18:29:14.197Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-14-16-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b0ca-8284-7bb3-9ef0-2c6385b7211f.jsonl",
+    "bytes": 24265121,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-17T19:14:16.836Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T18:58:23.721Z",
+    "lines": 6022,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 2691,
+      "turn_context": 24,
+      "response_item": 2560,
+      "item:message": 231,
+      "item:custom_tool_call": 439,
+      "token_usage_record": 646,
+      "item:custom_tool_call_output": 439,
+      "item:reasoning": 1015,
+      "item:function_call": 184,
+      "item:function_call_output": 184,
+      "inter_agent_communication_metadata": 68,
+      "item:agent_message": 68,
+      "world_state": 29,
+      "compacted": 3
+    },
+    "bytes_by_type": {
+      "session_meta": 40323,
+      "event_msg": 8412913,
+      "turn_context": 53086,
+      "response_item": 11173816,
+      "token_usage_record": 583567,
+      "inter_agent_communication_metadata": 9044,
+      "world_state": 141228,
+      "compacted": 3140816
+    },
+    "tools": {
+      "exec": 439,
+      "followup_task": 16,
+      "request_user_input_async": 4,
+      "send_message": 27,
+      "list_agents": 2,
+      "wait_agent": 1,
+      "sleep": 129,
+      "spawn_agent": 2,
+      "wait": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 22,
+      "gpt-6-astra/xhigh": 2
+    },
+    "unique_response_usage_records": 646,
+    "sum_usage": {
+      "input_tokens": 162184756,
+      "cached_input_tokens": 158793472,
+      "output_tokens": 639359,
+      "total_tokens": 162824115,
+      "reasoning_output_tokens": 392686
+    },
+    "input_distribution": {
+      "min": 30772,
+      "median": 232309.0,
+      "max": 577953,
+      "gt100k": 553,
+      "gt180k": 438
+    },
+    "compactions": [
+      "2026-09-18T05:17:46.163Z",
+      "2026-09-18T10:42:43.815Z",
+      "2026-09-18T17:43:25.580Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T03-28-20-01a0b0d7-615a-7951-b143-cb9b7dd73663.jsonl",
+    "bytes": 13501291,
+    "session_id": "01a0b0d7-615a-7951-b143-cb9b7dd73663",
+    "timestamp": "2026-09-17T19:28:20.314Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T02:48:17.968Z",
+    "lines": 4595,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 1934,
+      "response_item": 1879,
+      "item:message": 100,
+      "world_state": 37,
+      "turn_context": 17,
+      "token_usage_record": 444,
+      "item:custom_tool_call": 316,
+      "item:custom_tool_call_output": 316,
+      "item:reasoning": 627,
+      "item:function_call": 119,
+      "item:function_call_output": 119,
+      "inter_agent_communication_metadata": 282,
+      "item:agent_message": 282,
+      "compacted": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 22238,
+      "event_msg": 6488773,
+      "response_item": 5610050,
+      "world_state": 84668,
+      "turn_context": 14170,
+      "token_usage_record": 399308,
+      "inter_agent_communication_metadata": 37433,
+      "compacted": 544496
+    },
+    "tools": {
+      "exec": 316,
+      "list_agents": 5,
+      "spawn_agent": 24,
+      "send_message": 74,
+      "followup_task": 15,
+      "request_user_input_async": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 17
+    },
+    "unique_response_usage_records": 444,
+    "sum_usage": {
+      "input_tokens": 112817857,
+      "output_tokens": 331230,
+      "total_tokens": 113149087,
+      "cached_input_tokens": 110566400,
+      "reasoning_output_tokens": 146773
+    },
+    "input_distribution": {
+      "min": 16783,
+      "median": 235520.5,
+      "max": 579548,
+      "gt100k": 408,
+      "gt180k": 291
+    },
+    "compactions": [
+      "2026-09-18T00:51:06.109Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-45-50-01a0b267-eee3-7ce3-99a1-8df995a4a7be.jsonl",
+    "bytes": 3724673,
+    "session_id": "01a0b267-eee3-7ce3-99a1-8df995a4a7be",
+    "timestamp": "2026-09-18T02:45:50.947Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T03:15:40.321Z",
+    "lines": 619,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 261,
+      "response_item": 248,
+      "item:message": 16,
+      "world_state": 4,
+      "turn_context": 1,
+      "item:custom_tool_call": 56,
+      "token_usage_record": 73,
+      "item:custom_tool_call_output": 56,
+      "item:function_call": 16,
+      "item:function_call_output": 16,
+      "inter_agent_communication_metadata": 31,
+      "item:agent_message": 31,
+      "item:reasoning": 57
+    },
+    "bytes_by_type": {
+      "session_meta": 22238,
+      "event_msg": 1373598,
+      "response_item": 2071000,
+      "world_state": 13932,
+      "turn_context": 831,
+      "token_usage_record": 64874,
+      "inter_agent_communication_metadata": 4087
+    },
+    "tools": {
+      "exec": 56,
+      "spawn_agent": 3,
+      "send_message": 10,
+      "followup_task": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 1
+    },
+    "unique_response_usage_records": 73,
+    "sum_usage": {
+      "input_tokens": 8171539,
+      "output_tokens": 41150,
+      "total_tokens": 8212689,
+      "cached_input_tokens": 7988608,
+      "reasoning_output_tokens": 10274
+    },
+    "input_distribution": {
+      "min": 18004,
+      "median": 118325,
+      "max": 179531,
+      "gt100k": 43,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T10-53-20-01a0b26e-cc24-71f1-b23e-7291fb429e9d.jsonl",
+    "bytes": 26568796,
+    "session_id": "01a0b26e-cc24-71f1-b23e-7291fb429e9d",
+    "timestamp": "2026-09-18T02:53:20.804Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T10:54:19.272Z",
+    "lines": 6892,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 3011,
+      "response_item": 2769,
+      "item:message": 172,
+      "world_state": 36,
+      "turn_context": 18,
+      "item:custom_tool_call": 598,
+      "token_usage_record": 777,
+      "item:custom_tool_call_output": 598,
+      "item:reasoning": 800,
+      "item:function_call": 162,
+      "item:function_call_output": 162,
+      "inter_agent_communication_metadata": 277,
+      "item:agent_message": 277,
+      "compacted": 3
+    },
+    "bytes_by_type": {
+      "session_meta": 22238,
+      "event_msg": 15666182,
+      "response_item": 8241415,
+      "world_state": 97923,
+      "turn_context": 15020,
+      "token_usage_record": 699662,
+      "inter_agent_communication_metadata": 36800,
+      "compacted": 1294684
+    },
+    "tools": {
+      "exec": 598,
+      "spawn_agent": 17,
+      "send_message": 88,
+      "followup_task": 49,
+      "list_agents": 5,
+      "sleep": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 12,
+      "gpt-6-astra/medium": 6
+    },
+    "unique_response_usage_records": 777,
+    "sum_usage": {
+      "input_tokens": 236815227,
+      "output_tokens": 412268,
+      "total_tokens": 237227495,
+      "cached_input_tokens": 204688768,
+      "reasoning_output_tokens": 135720
+    },
+    "input_distribution": {
+      "min": 17586,
+      "median": 315395,
+      "max": 579912,
+      "gt100k": 676,
+      "gt180k": 531
+    },
+    "compactions": [
+      "2026-09-18T07:05:50.432Z",
+      "2026-09-18T09:52:00.930Z",
+      "2026-09-18T10:41:27.994Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-19-26-01a0b2f4-8d0e-75d3-a051-fea6119dfac6.jsonl",
+    "bytes": 4209443,
+    "session_id": "01a0b2f4-8d0e-75d3-a051-fea6119dfac6",
+    "timestamp": "2026-09-18T05:19:26.478Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T06:07:30.137Z",
+    "lines": 659,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 285,
+      "response_item": 260,
+      "item:message": 28,
+      "world_state": 9,
+      "turn_context": 3,
+      "item:custom_tool_call": 59,
+      "token_usage_record": 74,
+      "item:custom_tool_call_output": 59,
+      "item:function_call": 12,
+      "item:function_call_output": 12,
+      "item:reasoning": 63,
+      "inter_agent_communication_metadata": 27,
+      "item:agent_message": 27
+    },
+    "bytes_by_type": {
+      "session_meta": 22238,
+      "event_msg": 1820134,
+      "response_item": 2200136,
+      "world_state": 29982,
+      "turn_context": 2497,
+      "token_usage_record": 65792,
+      "inter_agent_communication_metadata": 3562
+    },
+    "tools": {
+      "exec": 59,
+      "spawn_agent": 6,
+      "send_message": 6
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 3
+    },
+    "unique_response_usage_records": 74,
+    "sum_usage": {
+      "input_tokens": 9260277,
+      "output_tokens": 73961,
+      "total_tokens": 9334238,
+      "cached_input_tokens": 8054912,
+      "reasoning_output_tokens": 15963
+    },
+    "input_distribution": {
+      "min": 17970,
+      "median": 117386.0,
+      "max": 221874,
+      "gt100k": 44,
+      "gt180k": 18
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-31-26-01a0b2ff-8975-7341-bc69-9eb883867c1d.jsonl",
+    "bytes": 1014586,
+    "session_id": "01a0b2ff-8975-7341-bc69-9eb883867c1d",
+    "timestamp": "2026-09-18T05:31:26.453Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T05:34:46.655Z",
+    "lines": 152,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 65,
+      "response_item": 66,
+      "item:message": 11,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:reasoning": 21,
+      "item:custom_tool_call": 17,
+      "token_usage_record": 18,
+      "item:custom_tool_call_output": 17
+    },
+    "bytes_by_type": {
+      "session_meta": 34526,
+      "event_msg": 720533,
+      "response_item": 211536,
+      "world_state": 27259,
+      "turn_context": 2214,
+      "token_usage_record": 15831
+    },
+    "tools": {
+      "exec": 17
+    },
+    "model_effort_turns": {
+      "gpt-5.6-sol/high": 1
+    },
+    "unique_response_usage_records": 18,
+    "sum_usage": {
+      "input_tokens": 705658,
+      "cached_input_tokens": 662656,
+      "output_tokens": 6095,
+      "reasoning_output_tokens": 3322,
+      "total_tokens": 711753
+    },
+    "input_distribution": {
+      "min": 20900,
+      "median": 44464.0,
+      "max": 51146,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T13-34-12-01a0b302-1217-7a20-bf96-a6975fe47f6e.jsonl",
+    "bytes": 73008,
+    "session_id": "01a0b302-1217-7a20-bf96-a6975fe47f6e",
+    "timestamp": "2026-09-18T05:34:12.503Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T05:34:18.793Z",
+    "lines": 13,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 5,
+      "response_item": 4,
+      "item:message": 4,
+      "world_state": 1,
+      "turn_context": 1,
+      "token_usage_record": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 18474,
+      "event_msg": 2042,
+      "response_item": 25653,
+      "world_state": 24906,
+      "turn_context": 908,
+      "token_usage_record": 849
+    },
+    "tools": {},
+    "model_effort_turns": {
+      "codex-auto-review/high": 1
+    },
+    "unique_response_usage_records": 1,
+    "sum_usage": {
+      "input_tokens": 16371,
+      "output_tokens": 5,
+      "total_tokens": 16376
+    },
+    "input_distribution": {
+      "min": 16371,
+      "median": 16371,
+      "max": 16371,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-02-41-01a0b31c-2663-7863-b7e2-5255f988e558.jsonl",
+    "bytes": 4692665,
+    "session_id": "01a0b31c-2663-7863-b7e2-5255f988e558",
+    "timestamp": "2026-09-18T06:02:41.636Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T06:52:34.962Z",
+    "lines": 902,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 354,
+      "response_item": 368,
+      "item:message": 21,
+      "world_state": 11,
+      "turn_context": 3,
+      "item:custom_tool_call": 80,
+      "token_usage_record": 113,
+      "item:custom_tool_call_output": 80,
+      "item:function_call": 32,
+      "item:function_call_output": 32,
+      "item:reasoning": 71,
+      "inter_agent_communication_metadata": 52,
+      "item:agent_message": 52
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 2742699,
+      "response_item": 1695444,
+      "world_state": 17392,
+      "turn_context": 2497,
+      "token_usage_record": 100499,
+      "inter_agent_communication_metadata": 6861
+    },
+    "tools": {
+      "exec": 80,
+      "spawn_agent": 9,
+      "send_message": 19,
+      "followup_task": 2,
+      "list_agents": 2
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 3
+    },
+    "unique_response_usage_records": 113,
+    "sum_usage": {
+      "input_tokens": 17310439,
+      "output_tokens": 60448,
+      "total_tokens": 17370887,
+      "cached_input_tokens": 14746752,
+      "reasoning_output_tokens": 7067
+    },
+    "input_distribution": {
+      "min": 18424,
+      "median": 162961,
+      "max": 239073,
+      "gt100k": 88,
+      "gt180k": 43
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T14-38-14-01a0b33c-b0ea-74c1-a167-013e251a2f95.jsonl",
+    "bytes": 1250622,
+    "session_id": "01a0b33c-b0ea-74c1-a167-013e251a2f95",
+    "timestamp": "2026-09-18T06:38:14.251Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T06:54:19.374Z",
+    "lines": 204,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 96,
+      "response_item": 79,
+      "item:message": 12,
+      "world_state": 2,
+      "turn_context": 1,
+      "item:custom_tool_call": 21,
+      "token_usage_record": 23,
+      "item:custom_tool_call_output": 21,
+      "item:reasoning": 21,
+      "item:function_call": 1,
+      "item:function_call_output": 1,
+      "inter_agent_communication_metadata": 2,
+      "item:agent_message": 2
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 696397,
+      "response_item": 381388,
+      "world_state": 14095,
+      "turn_context": 831,
+      "token_usage_record": 20278,
+      "inter_agent_communication_metadata": 262
+    },
+    "tools": {
+      "exec": 21,
+      "spawn_agent": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 1
+    },
+    "unique_response_usage_records": 23,
+    "sum_usage": {
+      "input_tokens": 1710800,
+      "output_tokens": 22073,
+      "total_tokens": 1732873,
+      "reasoning_output_tokens": 2959,
+      "cached_input_tokens": 1160576
+    },
+    "input_distribution": {
+      "min": 17095,
+      "median": 83679,
+      "max": 102616,
+      "gt100k": 2,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-00-23-01a0b350-fabb-7310-bce7-cb78b4d083a5.jsonl",
+    "bytes": 2886155,
+    "session_id": "01a0b350-fabb-7310-bce7-cb78b4d083a5",
+    "timestamp": "2026-09-18T07:00:23.867Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T07:28:31.820Z",
+    "lines": 552,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 227,
+      "response_item": 222,
+      "item:message": 13,
+      "world_state": 4,
+      "turn_context": 1,
+      "item:custom_tool_call": 48,
+      "token_usage_record": 66,
+      "item:custom_tool_call_output": 48,
+      "item:reasoning": 48,
+      "item:function_call": 17,
+      "item:function_call_output": 17,
+      "inter_agent_communication_metadata": 31,
+      "item:agent_message": 31
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1419525,
+      "response_item": 1263271,
+      "world_state": 14572,
+      "turn_context": 831,
+      "token_usage_record": 58621,
+      "inter_agent_communication_metadata": 4088
+    },
+    "tools": {
+      "exec": 48,
+      "spawn_agent": 3,
+      "send_message": 11,
+      "followup_task": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 1
+    },
+    "unique_response_usage_records": 66,
+    "sum_usage": {
+      "input_tokens": 7077038,
+      "cached_input_tokens": 5563648,
+      "output_tokens": 30959,
+      "total_tokens": 7107997,
+      "reasoning_output_tokens": 4126
+    },
+    "input_distribution": {
+      "min": 18502,
+      "median": 115901.5,
+      "max": 161352,
+      "gt100k": 42,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T15-11-57-01a0b35b-909d-7003-957c-8e1023a7fc88.jsonl",
+    "bytes": 4339686,
+    "session_id": "01a0b35b-909d-7003-957c-8e1023a7fc88",
+    "timestamp": "2026-09-18T07:11:57.598Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T07:45:32.650Z",
+    "lines": 608,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 268,
+      "response_item": 238,
+      "item:message": 20,
+      "world_state": 4,
+      "turn_context": 1,
+      "item:custom_tool_call": 51,
+      "token_usage_record": 69,
+      "item:custom_tool_call_output": 51,
+      "item:reasoning": 55,
+      "item:function_call": 17,
+      "item:function_call_output": 17,
+      "inter_agent_communication_metadata": 27,
+      "item:agent_message": 27
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 2249764,
+      "response_item": 1850438,
+      "world_state": 14554,
+      "turn_context": 831,
+      "token_usage_record": 61329,
+      "inter_agent_communication_metadata": 3562
+    },
+    "tools": {
+      "exec": 51,
+      "spawn_agent": 3,
+      "send_message": 11,
+      "followup_task": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 1
+    },
+    "unique_response_usage_records": 69,
+    "sum_usage": {
+      "input_tokens": 8820826,
+      "output_tokens": 36754,
+      "total_tokens": 8857580,
+      "cached_input_tokens": 6768768,
+      "reasoning_output_tokens": 5866
+    },
+    "input_distribution": {
+      "min": 18002,
+      "median": 129991,
+      "max": 193031,
+      "gt100k": 50,
+      "gt180k": 10
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-42-50-01a0b3e5-b3dd-73e2-a3a5-45c7d1a6e215.jsonl",
+    "bytes": 22360482,
+    "session_id": "01a0b3e5-b3dd-73e2-a3a5-45c7d1a6e215",
+    "timestamp": "2026-09-18T09:42:50.590Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T18:51:08.287Z",
+    "lines": 2089,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 947,
+      "response_item": 831,
+      "item:message": 83,
+      "world_state": 8,
+      "turn_context": 13,
+      "item:custom_tool_call": 274,
+      "token_usage_record": 286,
+      "item:custom_tool_call_output": 274,
+      "item:reasoning": 200,
+      "compacted": 3
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 5877519,
+      "response_item": 10621680,
+      "world_state": 80075,
+      "turn_context": 10856,
+      "token_usage_record": 254936,
+      "compacted": 4946537
+    },
+    "tools": {
+      "exec": 274
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 12,
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 286,
+    "sum_usage": {
+      "input_tokens": 29689272,
+      "output_tokens": 187610,
+      "total_tokens": 29876882,
+      "cached_input_tokens": 24916608,
+      "reasoning_output_tokens": 16014
+    },
+    "input_distribution": {
+      "min": 17913,
+      "median": 114090.5,
+      "max": 180538,
+      "gt100k": 162,
+      "gt180k": 1
+    },
+    "compactions": [
+      "2026-09-18T10:21:21.252Z",
+      "2026-09-18T11:16:14.273Z",
+      "2026-09-18T17:18:02.613Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T17-42-50-01a0b3e5-b3e2-74d2-ac19-b605a5a6f64c.jsonl",
+    "bytes": 1548051,
+    "session_id": "01a0b3e5-b3e2-74d2-ac19-b605a5a6f64c",
+    "timestamp": "2026-09-18T09:42:50.594Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T10:01:46.424Z",
+    "lines": 306,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 138,
+      "response_item": 125,
+      "item:message": 14,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 36,
+      "token_usage_record": 40,
+      "item:custom_tool_call_output": 36,
+      "item:reasoning": 33,
+      "item:function_call": 3,
+      "item:function_call_output": 3
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 916094,
+      "response_item": 515629,
+      "world_state": 13316,
+      "turn_context": 833,
+      "token_usage_record": 35393
+    },
+    "tools": {
+      "exec": 36,
+      "wait": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 1
+    },
+    "unique_response_usage_records": 40,
+    "sum_usage": {
+      "input_tokens": 3432577,
+      "output_tokens": 24785,
+      "total_tokens": 3457362,
+      "cached_input_tokens": 3142912,
+      "reasoning_output_tokens": 1792
+    },
+    "input_distribution": {
+      "min": 17850,
+      "median": 83716.5,
+      "max": 127598,
+      "gt100k": 16,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-43-44-01a0b41d-74cb-7623-9c5a-e1cf5af44fa1.jsonl",
+    "bytes": 6787147,
+    "session_id": "01a0b41d-74cb-7623-9c5a-e1cf5af44fa1",
+    "timestamp": "2026-09-18T10:43:44.459Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T18:51:51.736Z",
+    "lines": 1037,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 457,
+      "response_item": 440,
+      "item:message": 49,
+      "world_state": 2,
+      "turn_context": 3,
+      "item:custom_tool_call": 101,
+      "token_usage_record": 134,
+      "item:custom_tool_call_output": 101,
+      "item:reasoning": 129,
+      "item:function_call": 30,
+      "item:function_call_output": 30
+    },
+    "bytes_by_type": {
+      "session_meta": 40416,
+      "event_msg": 1400327,
+      "response_item": 5037226,
+      "world_state": 26447,
+      "turn_context": 6912,
+      "token_usage_record": 120926
+    },
+    "tools": {
+      "exec": 101,
+      "sleep": 30
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 2,
+      "gpt-6-astra/xhigh": 1
+    },
+    "unique_response_usage_records": 134,
+    "sum_usage": {
+      "input_tokens": 18524338,
+      "cached_input_tokens": 18153856,
+      "output_tokens": 55634,
+      "total_tokens": 18579972,
+      "reasoning_output_tokens": 24572
+    },
+    "input_distribution": {
+      "min": 33584,
+      "median": 134327.0,
+      "max": 226466,
+      "gt100k": 100,
+      "gt180k": 36
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-44-33-01a0b41e-32d0-7e71-9ad5-cd33a5f71e11.jsonl",
+    "bytes": 5746231,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T10:44:33.105Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/g1_resource_audit",
+          "agent_nickname": "Dalton",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai",
+    "last": "2026-09-18T17:47:09.332Z",
+    "lines": 651,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 298,
+      "response_item": 247,
+      "item:message": 29,
+      "world_state": 4,
+      "turn_context": 10,
+      "inter_agent_communication_metadata": 16,
+      "item:agent_message": 16,
+      "item:reasoning": 72,
+      "item:custom_tool_call": 50,
+      "token_usage_record": 75,
+      "item:custom_tool_call_output": 50,
+      "item:function_call": 15,
+      "item:function_call_output": 15
+    },
+    "bytes_by_type": {
+      "session_meta": 22540,
+      "event_msg": 3889203,
+      "response_item": 1456112,
+      "world_state": 51922,
+      "turn_context": 9128,
+      "inter_agent_communication_metadata": 2100,
+      "token_usage_record": 66601
+    },
+    "tools": {
+      "exec": 50,
+      "send_message": 15
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/ultra": 10
+    },
+    "unique_response_usage_records": 75,
+    "sum_usage": {
+      "input_tokens": 14438179,
+      "cached_input_tokens": 14079360,
+      "output_tokens": 40987,
+      "reasoning_output_tokens": 10383,
+      "total_tokens": 14479166
+    },
+    "input_distribution": {
+      "min": 21154,
+      "median": 197429,
+      "max": 350497,
+      "gt100k": 57,
+      "gt180k": 42
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-47-03-01a0b420-7f0d-7a91-90c9-b926963aa0c5.jsonl",
+    "bytes": 6180009,
+    "session_id": "01a0b420-7f0d-7a91-90c9-b926963aa0c5",
+    "timestamp": "2026-09-18T10:47:03.694Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T14:24:30.549Z",
+    "lines": 667,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 295,
+      "response_item": 272,
+      "item:message": 28,
+      "world_state": 3,
+      "turn_context": 3,
+      "item:custom_tool_call": 87,
+      "token_usage_record": 92,
+      "item:custom_tool_call_output": 87,
+      "item:reasoning": 66,
+      "compacted": 1,
+      "item:function_call": 2,
+      "item:function_call_output": 2
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 4387479,
+      "response_item": 1079645,
+      "world_state": 34987,
+      "turn_context": 2503,
+      "token_usage_record": 81663,
+      "compacted": 498386
+    },
+    "tools": {
+      "exec": 87,
+      "sleep": 2
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 3
+    },
+    "unique_response_usage_records": 92,
+    "sum_usage": {
+      "input_tokens": 8168140,
+      "cached_input_tokens": 7280896,
+      "output_tokens": 46673,
+      "total_tokens": 8214813,
+      "reasoning_output_tokens": 3534
+    },
+    "input_distribution": {
+      "min": 16287,
+      "median": 77303.5,
+      "max": 174712,
+      "gt100k": 35,
+      "gt180k": 0
+    },
+    "compactions": [
+      "2026-09-18T14:11:41.518Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-51-22-01a0b424-72f9-7c11-8ad4-470216f1b125.jsonl",
+    "bytes": 2219507,
+    "session_id": "01a0b424-72f9-7c11-8ad4-470216f1b125",
+    "timestamp": "2026-09-18T10:51:22.745Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T11:19:36.353Z",
+    "lines": 432,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 194,
+      "response_item": 177,
+      "item:message": 17,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 55,
+      "token_usage_record": 58,
+      "item:custom_tool_call_output": 55,
+      "item:reasoning": 46,
+      "item:function_call": 2,
+      "item:function_call_output": 2
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1473886,
+      "response_item": 643615,
+      "world_state": 13924,
+      "turn_context": 833,
+      "token_usage_record": 51490
+    },
+    "tools": {
+      "exec": 55,
+      "sleep": 2
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 1
+    },
+    "unique_response_usage_records": 58,
+    "sum_usage": {
+      "input_tokens": 5666995,
+      "output_tokens": 33914,
+      "total_tokens": 5700909,
+      "cached_input_tokens": 4868992,
+      "reasoning_output_tokens": 5701
+    },
+    "input_distribution": {
+      "min": 16220,
+      "median": 106889.0,
+      "max": 134371,
+      "gt100k": 34,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-55-33-01a0b428-45e7-7462-ad69-bb4cf4b4ccc9.jsonl",
+    "bytes": 7120708,
+    "session_id": "01a0b428-45e7-7462-ad69-bb4cf4b4ccc9",
+    "timestamp": "2026-09-18T10:55:33.352Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T14:31:33.317Z",
+    "lines": 824,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 362,
+      "response_item": 340,
+      "item:message": 33,
+      "world_state": 2,
+      "turn_context": 3,
+      "item:custom_tool_call": 110,
+      "token_usage_record": 115,
+      "item:custom_tool_call_output": 110,
+      "item:reasoning": 83,
+      "item:function_call": 2,
+      "item:function_call_output": 2,
+      "compacted": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 2494099,
+      "response_item": 2577035,
+      "world_state": 27850,
+      "turn_context": 2503,
+      "token_usage_record": 102187,
+      "compacted": 1846965
+    },
+    "tools": {
+      "exec": 110,
+      "sleep": 2
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 3
+    },
+    "unique_response_usage_records": 115,
+    "sum_usage": {
+      "input_tokens": 10383794,
+      "output_tokens": 56584,
+      "total_tokens": 10440378,
+      "cached_input_tokens": 9088768,
+      "reasoning_output_tokens": 5339
+    },
+    "input_distribution": {
+      "min": 16424,
+      "median": 83063,
+      "max": 177369,
+      "gt100k": 39,
+      "gt180k": 0
+    },
+    "compactions": [
+      "2026-09-18T14:16:48.351Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-55-33-01a0b428-4602-7322-a7ca-e64fbba8baaf.jsonl",
+    "bytes": 1340068,
+    "session_id": "01a0b428-4602-7322-a7ca-e64fbba8baaf",
+    "timestamp": "2026-09-18T10:55:33.378Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T11:10:13.529Z",
+    "lines": 333,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 143,
+      "response_item": 140,
+      "item:message": 17,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 43,
+      "token_usage_record": 47,
+      "item:custom_tool_call_output": 43,
+      "item:reasoning": 31,
+      "item:function_call": 3,
+      "item:function_call_output": 3
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 815342,
+      "response_item": 408533,
+      "world_state": 13924,
+      "turn_context": 833,
+      "token_usage_record": 41542
+    },
+    "tools": {
+      "exec": 43,
+      "sleep": 3
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 1
+    },
+    "unique_response_usage_records": 47,
+    "sum_usage": {
+      "input_tokens": 3250376,
+      "output_tokens": 15195,
+      "total_tokens": 3265571,
+      "cached_input_tokens": 3077504,
+      "reasoning_output_tokens": 1668
+    },
+    "input_distribution": {
+      "min": 16423,
+      "median": 74290,
+      "max": 92053,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T18-56-21-01a0b429-03b5-7e90-9910-952b54f7bb7c.jsonl",
+    "bytes": 235643888,
+    "session_id": "01a0b429-03b5-7e90-9910-952b54f7bb7c",
+    "timestamp": "2026-09-18T10:56:21.942Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-20T16:39:22.167Z",
+    "lines": 31682,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 14205,
+      "response_item": 12782,
+      "item:message": 1226,
+      "world_state": 77,
+      "turn_context": 200,
+      "item:custom_tool_call": 4045,
+      "token_usage_record": 4348,
+      "item:custom_tool_call_output": 4045,
+      "item:reasoning": 3260,
+      "compacted": 69,
+      "item:function_call": 103,
+      "item:function_call_output": 103
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 90318702,
+      "response_item": 41832724,
+      "world_state": 1044895,
+      "turn_context": 166666,
+      "token_usage_record": 3917097,
+      "compacted": 94010293
+    },
+    "tools": {
+      "exec": 4045,
+      "sleep": 96,
+      "wait": 7
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 35,
+      "gpt-6-astra/high": 152,
+      "gpt-6-astra/xhigh": 13
+    },
+    "unique_response_usage_records": 4348,
+    "sum_usage": {
+      "input_tokens": 550896223,
+      "output_tokens": 2466261,
+      "total_tokens": 553362484,
+      "cached_input_tokens": 465268224,
+      "reasoning_output_tokens": 373732
+    },
+    "input_distribution": {
+      "min": 17452,
+      "median": 128393.5,
+      "max": 183625,
+      "gt100k": 3376,
+      "gt180k": 8
+    },
+    "compactions": [
+      "2026-09-18T11:52:28.618Z",
+      "2026-09-18T14:55:33.416Z",
+      "2026-09-18T16:54:13.246Z",
+      "2026-09-18T17:37:49.709Z",
+      "2026-09-18T18:29:51.629Z",
+      "2026-09-18T19:14:08.002Z",
+      "2026-09-18T19:42:09.949Z",
+      "2026-09-18T20:09:57.140Z",
+      "2026-09-18T21:05:29.371Z",
+      "2026-09-18T21:32:44.723Z",
+      "2026-09-18T22:00:29.254Z",
+      "2026-09-18T22:27:22.546Z",
+      "2026-09-18T23:02:26.418Z",
+      "2026-09-18T23:30:17.671Z",
+      "2026-09-18T23:59:16.410Z",
+      "2026-09-19T00:26:04.427Z",
+      "2026-09-19T00:59:06.973Z",
+      "2026-09-19T01:38:15.945Z",
+      "2026-09-19T02:03:38.998Z",
+      "2026-09-19T02:34:08.291Z",
+      "2026-09-19T03:04:20.485Z",
+      "2026-09-19T03:40:29.629Z",
+      "2026-09-19T04:12:07.345Z",
+      "2026-09-19T04:39:03.050Z",
+      "2026-09-19T05:14:42.103Z",
+      "2026-09-19T05:58:49.230Z",
+      "2026-09-19T06:28:36.658Z",
+      "2026-09-19T06:51:31.418Z",
+      "2026-09-19T07:25:17.737Z",
+      "2026-09-19T07:50:25.883Z",
+      "2026-09-19T08:23:10.807Z",
+      "2026-09-19T09:02:03.831Z",
+      "2026-09-19T09:32:04.121Z",
+      "2026-09-19T10:03:36.723Z",
+      "2026-09-19T10:31:53.947Z",
+      "2026-09-19T10:54:15.067Z",
+      "2026-09-19T11:10:35.500Z",
+      "2026-09-19T11:42:40.755Z",
+      "2026-09-19T12:07:08.700Z",
+      "2026-09-19T12:31:49.722Z",
+      "2026-09-19T12:57:22.684Z",
+      "2026-09-19T13:30:48.170Z",
+      "2026-09-19T13:57:10.930Z",
+      "2026-09-19T14:35:31.365Z",
+      "2026-09-19T15:20:59.210Z",
+      "2026-09-19T16:04:12.826Z",
+      "2026-09-19T16:42:41.962Z",
+      "2026-09-19T17:17:34.315Z",
+      "2026-09-19T18:06:33.861Z",
+      "2026-09-19T18:29:29.687Z",
+      "2026-09-19T19:42:24.274Z",
+      "2026-09-20T02:37:20.801Z",
+      "2026-09-20T03:02:24.061Z",
+      "2026-09-20T04:10:46.543Z",
+      "2026-09-20T07:26:38.939Z",
+      "2026-09-20T07:44:15.101Z",
+      "2026-09-20T08:18:27.293Z",
+      "2026-09-20T08:42:39.879Z",
+      "2026-09-20T09:03:01.354Z",
+      "2026-09-20T09:26:41.222Z",
+      "2026-09-20T10:07:07.625Z",
+      "2026-09-20T10:39:48.044Z",
+      "2026-09-20T11:22:16.582Z",
+      "2026-09-20T11:56:44.760Z",
+      "2026-09-20T12:26:40.916Z",
+      "2026-09-20T13:11:39.155Z",
+      "2026-09-20T13:34:51.189Z",
+      "2026-09-20T14:11:28.546Z",
+      "2026-09-20T14:48:27.004Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T19-01-04-01a0b42d-51e8-7eb3-89c7-9601b0f30550.jsonl",
+    "bytes": 2295198,
+    "session_id": "01a0b42d-51e8-7eb3-89c7-9601b0f30550",
+    "timestamp": "2026-09-18T11:01:04.104Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T11:13:42.208Z",
+    "lines": 171,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 77,
+      "response_item": 68,
+      "item:message": 14,
+      "world_state": 1,
+      "turn_context": 2,
+      "item:custom_tool_call": 20,
+      "token_usage_record": 22,
+      "item:custom_tool_call_output": 20,
+      "item:reasoning": 14
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1821332,
+      "response_item": 278189,
+      "world_state": 13924,
+      "turn_context": 1668,
+      "token_usage_record": 19285
+    },
+    "tools": {
+      "exec": 20
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 2
+    },
+    "unique_response_usage_records": 22,
+    "sum_usage": {
+      "input_tokens": 1228708,
+      "output_tokens": 19098,
+      "total_tokens": 1247806,
+      "cached_input_tokens": 997376,
+      "reasoning_output_tokens": 634
+    },
+    "input_distribution": {
+      "min": 16420,
+      "median": 60245.5,
+      "max": 78964,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/18/rollout-2026-09-18T22-03-25-01a0b4d4-44b1-7050-a926-0e41ccb456b0.jsonl",
+    "bytes": 9304244,
+    "session_id": "01a0b4d4-44b1-7050-a926-0e41ccb456b0",
+    "timestamp": "2026-09-18T14:03:25.233Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T18:56:00.990Z",
+    "lines": 1365,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 603,
+      "response_item": 561,
+      "item:message": 66,
+      "world_state": 7,
+      "turn_context": 8,
+      "item:custom_tool_call": 166,
+      "token_usage_record": 183,
+      "item:custom_tool_call_output": 166,
+      "item:reasoning": 145,
+      "item:function_call": 9,
+      "item:function_call_output": 9,
+      "compacted": 2
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 6038682,
+      "response_item": 1947869,
+      "world_state": 59690,
+      "turn_context": 6657,
+      "token_usage_record": 163102,
+      "compacted": 849061
+    },
+    "tools": {
+      "exec": 166,
+      "sleep": 9
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 2,
+      "gpt-6-astra/high": 6
+    },
+    "unique_response_usage_records": 183,
+    "sum_usage": {
+      "input_tokens": 18698039,
+      "output_tokens": 133949,
+      "total_tokens": 18831988,
+      "cached_input_tokens": 16194944,
+      "reasoning_output_tokens": 19462
+    },
+    "input_distribution": {
+      "min": 16332,
+      "median": 105697,
+      "max": 170607,
+      "gt100k": 95,
+      "gt180k": 0
+    },
+    "compactions": [
+      "2026-09-18T17:57:58.870Z",
+      "2026-09-18T18:41:43.809Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T00-45-58-01a0b569-17a5-7b31-82e9-6af99ea05e1a.jsonl",
+    "bytes": 922083,
+    "session_id": "01a0b569-17a5-7b31-82e9-6af99ea05e1a",
+    "timestamp": "2026-09-18T16:45:58.565Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T17:05:18.944Z",
+    "lines": 171,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 78,
+      "response_item": 66,
+      "item:message": 15,
+      "world_state": 1,
+      "turn_context": 2,
+      "item:custom_tool_call": 21,
+      "token_usage_record": 23,
+      "item:custom_tool_call_output": 21,
+      "item:reasoning": 9
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 557492,
+      "response_item": 266142,
+      "world_state": 13316,
+      "turn_context": 1668,
+      "token_usage_record": 20180
+    },
+    "tools": {
+      "exec": 21
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 2
+    },
+    "unique_response_usage_records": 23,
+    "sum_usage": {
+      "input_tokens": 1305156,
+      "output_tokens": 15839,
+      "total_tokens": 1320995,
+      "cached_input_tokens": 1158528,
+      "reasoning_output_tokens": 497
+    },
+    "input_distribution": {
+      "min": 16274,
+      "median": 60352,
+      "max": 76264,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-11-40-01a0b580-9f18-77d0-8ac9-ed2961b2b94e.jsonl",
+    "bytes": 2431593,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:11:40.568Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T17:41:00.258Z",
+    "lines": 352,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 155,
+      "response_item": 147,
+      "item:message": 23,
+      "world_state": 1,
+      "turn_context": 3,
+      "item:custom_tool_call": 43,
+      "token_usage_record": 45,
+      "item:custom_tool_call_output": 43,
+      "item:reasoning": 36,
+      "item:function_call": 1,
+      "item:function_call_output": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 40169,
+      "event_msg": 1054491,
+      "response_item": 1192703,
+      "world_state": 26152,
+      "turn_context": 6658,
+      "token_usage_record": 39827
+    },
+    "tools": {
+      "exec": 43,
+      "request_user_input_async": 1
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 3
+    },
+    "unique_response_usage_records": 45,
+    "sum_usage": {
+      "input_tokens": 4056317,
+      "cached_input_tokens": 3851136,
+      "output_tokens": 40475,
+      "total_tokens": 4096792,
+      "reasoning_output_tokens": 5722
+    },
+    "input_distribution": {
+      "min": 21261,
+      "median": 96007,
+      "max": 142496,
+      "gt100k": 18,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-41-26-01a0b580-9f18-77d0-8ac9-ed2961b2b94e_01a0b59b-e130-7d70-a25f-d4081a7efd49.jsonl",
+    "bytes": 723133,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:41:26.960Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-18T17:53:02.973Z",
+    "lines": 202,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 93,
+      "turn_context": 2,
+      "response_item": 83,
+      "item:message": 10,
+      "item:custom_tool_call": 22,
+      "token_usage_record": 23,
+      "item:custom_tool_call_output": 22,
+      "item:reasoning": 29
+    },
+    "bytes_by_type": {
+      "session_meta": 40320,
+      "event_msg": 361762,
+      "turn_context": 4440,
+      "response_item": 281466,
+      "token_usage_record": 20543
+    },
+    "tools": {
+      "exec": 22
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 2
+    },
+    "unique_response_usage_records": 23,
+    "sum_usage": {
+      "input_tokens": 4072138,
+      "cached_input_tokens": 3948160,
+      "output_tokens": 19658,
+      "total_tokens": 4091796,
+      "reasoning_output_tokens": 7607
+    },
+    "input_distribution": {
+      "min": 142704,
+      "median": 180286,
+      "max": 196960,
+      "gt100k": 23,
+      "gt180k": 12
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T01-53-18-01a0b580-9f18-77d0-8ac9-ed2961b2b94e_01a0b5a6-bdd5-74b0-8544-3d1590b92ee7.jsonl",
+    "bytes": 1268494,
+    "session_id": "01a0b580-9f18-77d0-8ac9-ed2961b2b94e",
+    "timestamp": "2026-09-18T17:53:18.805Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-19T15:13:42.133Z",
+    "lines": 344,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 155,
+      "turn_context": 4,
+      "response_item": 142,
+      "item:reasoning": 49,
+      "item:message": 19,
+      "token_usage_record": 41,
+      "item:custom_tool_call": 37,
+      "item:custom_tool_call_output": 37,
+      "world_state": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 40319,
+      "event_msg": 663450,
+      "turn_context": 8948,
+      "response_item": 464045,
+      "token_usage_record": 36736,
+      "world_state": 8761
+    },
+    "tools": {
+      "exec": 37
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 4
+    },
+    "unique_response_usage_records": 41,
+    "sum_usage": {
+      "input_tokens": 9989868,
+      "cached_input_tokens": 9395584,
+      "output_tokens": 40498,
+      "reasoning_output_tokens": 16930,
+      "total_tokens": 10030366
+    },
+    "input_distribution": {
+      "min": 198168,
+      "median": 243477,
+      "max": 281437,
+      "gt100k": 41,
+      "gt180k": 41
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-03-20-01a0b5af-eaa1-7893-9b45-cca0430923ac.jsonl",
+    "bytes": 64628,
+    "session_id": "01a0b5af-eaa1-7893-9b45-cca0430923ac",
+    "timestamp": "2026-09-18T18:03:20.097Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T18:03:43.813Z",
+    "lines": 17,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 6,
+      "response_item": 7,
+      "item:message": 6,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:reasoning": 1,
+      "token_usage_record": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 18499,
+      "event_msg": 7670,
+      "response_item": 22769,
+      "world_state": 13922,
+      "turn_context": 833,
+      "token_usage_record": 861
+    },
+    "tools": {},
+    "model_effort_turns": {
+      "gpt-5.6-sol/medium": 1
+    },
+    "unique_response_usage_records": 1,
+    "sum_usage": {
+      "input_tokens": 14557,
+      "output_tokens": 552,
+      "reasoning_output_tokens": 115,
+      "total_tokens": 15109
+    },
+    "input_distribution": {
+      "min": 14557,
+      "median": 14557,
+      "max": 14557,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-03-33-01a0b5b0-1de6-7c03-b3d6-54c58f9392fb.jsonl",
+    "bytes": 67791,
+    "session_id": "01a0b5b0-1de6-7c03-b3d6-54c58f9392fb",
+    "timestamp": "2026-09-18T18:03:33.222Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T18:03:56.228Z",
+    "lines": 17,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 6,
+      "response_item": 7,
+      "item:message": 6,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:reasoning": 1,
+      "token_usage_record": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 18501,
+      "event_msg": 8916,
+      "response_item": 24708,
+      "world_state": 13928,
+      "turn_context": 833,
+      "token_usage_record": 861
+    },
+    "tools": {},
+    "model_effort_turns": {
+      "gpt-5.6-terra/high": 1
+    },
+    "unique_response_usage_records": 1,
+    "sum_usage": {
+      "input_tokens": 14562,
+      "output_tokens": 962,
+      "reasoning_output_tokens": 345,
+      "total_tokens": 15524
+    },
+    "input_distribution": {
+      "min": 14562,
+      "median": 14562,
+      "max": 14562,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-20-42-01a0b5bf-d369-7f62-8b19-57a3c4c935fb.jsonl",
+    "bytes": 832423,
+    "session_id": "01a0b5bf-d369-7f62-8b19-57a3c4c935fb",
+    "timestamp": "2026-09-18T18:20:42.729Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T18:23:49.949Z",
+    "lines": 85,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 36,
+      "response_item": 37,
+      "item:message": 10,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:reasoning": 11,
+      "item:custom_tool_call": 8,
+      "token_usage_record": 9,
+      "item:custom_tool_call_output": 8
+    },
+    "bytes_by_type": {
+      "session_meta": 18501,
+      "event_msg": 536700,
+      "response_item": 245058,
+      "world_state": 15104,
+      "turn_context": 833,
+      "token_usage_record": 7894
+    },
+    "tools": {
+      "exec": 8
+    },
+    "model_effort_turns": {
+      "gpt-5.6-terra/high": 1
+    },
+    "unique_response_usage_records": 9,
+    "sum_usage": {
+      "input_tokens": 346744,
+      "output_tokens": 7790,
+      "reasoning_output_tokens": 2296,
+      "total_tokens": 354534,
+      "cached_input_tokens": 283648
+    },
+    "input_distribution": {
+      "min": 14906,
+      "median": 41109,
+      "max": 58268,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T02-58-35-01a0b02d-ad73-75f1-8b23-a14b2181a87d_01a0b5e2-8342-7b93-b183-c594f403396b.jsonl",
+    "bytes": 11608683,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T18:58:35.970Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-21T08:27:45.598Z",
+    "lines": 2882,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 1317,
+      "turn_context": 5,
+      "response_item": 1260,
+      "item:message": 60,
+      "item:custom_tool_call": 218,
+      "token_usage_record": 276,
+      "item:custom_tool_call_output": 218,
+      "item:reasoning": 645,
+      "compacted": 2,
+      "world_state": 10,
+      "item:function_call": 54,
+      "item:function_call_output": 54,
+      "inter_agent_communication_metadata": 11,
+      "item:agent_message": 11
+    },
+    "bytes_by_type": {
+      "session_meta": 40323,
+      "event_msg": 4875135,
+      "turn_context": 11164,
+      "response_item": 4870360,
+      "token_usage_record": 250207,
+      "compacted": 1010760,
+      "world_state": 65354,
+      "inter_agent_communication_metadata": 1467
+    },
+    "tools": {
+      "exec": 218,
+      "spawn_agent": 5,
+      "send_message": 5,
+      "followup_task": 3,
+      "list_agents": 2,
+      "sleep": 39
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/xhigh": 2,
+      "gpt-6-astra/ultra": 3
+    },
+    "unique_response_usage_records": 276,
+    "sum_usage": {
+      "input_tokens": 81650463,
+      "cached_input_tokens": 79716096,
+      "output_tokens": 361294,
+      "total_tokens": 82011757,
+      "reasoning_output_tokens": 267087
+    },
+    "input_distribution": {
+      "min": 30166,
+      "median": 286639.5,
+      "max": 624780,
+      "gt100k": 252,
+      "gt180k": 201
+    },
+    "compactions": [
+      "2026-09-18T19:11:31.271Z",
+      "2026-09-21T06:17:16.028Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-12-23-01a0b5ef-223e-78c0-96a2-644414651f47.jsonl",
+    "bytes": 1062775,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T19:12:23.102Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/gpu_fragment_audit",
+          "agent_nickname": "Herschel",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai",
+    "last": "2026-09-18T19:27:59.577Z",
+    "lines": 148,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 61,
+      "response_item": 62,
+      "item:message": 13,
+      "world_state": 2,
+      "turn_context": 3,
+      "inter_agent_communication_metadata": 4,
+      "item:agent_message": 4,
+      "item:reasoning": 19,
+      "item:custom_tool_call": 13,
+      "token_usage_record": 15,
+      "item:custom_tool_call_output": 13
+    },
+    "bytes_by_type": {
+      "session_meta": 22546,
+      "event_msg": 634314,
+      "response_item": 334175,
+      "world_state": 33761,
+      "turn_context": 2776,
+      "inter_agent_communication_metadata": 521,
+      "token_usage_record": 13198
+    },
+    "tools": {
+      "exec": 13
+    },
+    "model_effort_turns": {
+      "gpt-5.6-terra/high": 3
+    },
+    "unique_response_usage_records": 15,
+    "sum_usage": {
+      "input_tokens": 928156,
+      "cached_input_tokens": 849152,
+      "output_tokens": 13351,
+      "reasoning_output_tokens": 3412,
+      "total_tokens": 941507
+    },
+    "input_distribution": {
+      "min": 24553,
+      "median": 68638,
+      "max": 87677,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-12-33-01a0b5ef-4a80-7000-8475-3870b615d763.jsonl",
+    "bytes": 1228001,
+    "session_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+    "timestamp": "2026-09-18T19:12:33.408Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a0b02d-ad73-75f1-8b23-a14b2181a87d",
+          "depth": 1,
+          "agent_path": "/root/navigation_contract_audit",
+          "agent_nickname": "Sagan",
+          "agent_role": null
+        }
+      }
+    },
+    "thread_source": "subagent",
+    "model_provider": "openai",
+    "last": "2026-09-18T19:29:20.292Z",
+    "lines": 175,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 69,
+      "response_item": 73,
+      "item:message": 7,
+      "world_state": 2,
+      "turn_context": 2,
+      "inter_agent_communication_metadata": 5,
+      "item:agent_message": 5,
+      "item:custom_tool_call": 18,
+      "token_usage_record": 23,
+      "item:custom_tool_call_output": 18,
+      "item:reasoning": 17,
+      "item:function_call": 4,
+      "item:function_call_output": 4
+    },
+    "bytes_by_type": {
+      "session_meta": 22554,
+      "event_msg": 767898,
+      "response_item": 371369,
+      "world_state": 33757,
+      "turn_context": 1854,
+      "inter_agent_communication_metadata": 655,
+      "token_usage_record": 20214
+    },
+    "tools": {
+      "exec": 18,
+      "send_message": 4
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 2
+    },
+    "unique_response_usage_records": 23,
+    "sum_usage": {
+      "input_tokens": 1520199,
+      "cached_input_tokens": 1431680,
+      "output_tokens": 10213,
+      "total_tokens": 1530412,
+      "reasoning_output_tokens": 487
+    },
+    "input_distribution": {
+      "min": 21019,
+      "median": 72708,
+      "max": 100514,
+      "gt100k": 2,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T03-26-41-01a0b5fc-3bd1-7363-9b3a-5afec36f0c2e.jsonl",
+    "bytes": 4685469,
+    "session_id": "01a0b5fc-3bd1-7363-9b3a-5afec36f0c2e",
+    "timestamp": "2026-09-18T19:26:41.617Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-18T20:08:50.232Z",
+    "lines": 561,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 261,
+      "response_item": 220,
+      "item:message": 21,
+      "world_state": 2,
+      "turn_context": 3,
+      "item:custom_tool_call": 70,
+      "token_usage_record": 73,
+      "item:custom_tool_call_output": 70,
+      "item:reasoning": 59,
+      "compacted": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 2368718,
+      "response_item": 1251028,
+      "world_state": 28986,
+      "turn_context": 2491,
+      "token_usage_record": 64846,
+      "compacted": 768173
+    },
+    "tools": {
+      "exec": 70
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 3
+    },
+    "unique_response_usage_records": 73,
+    "sum_usage": {
+      "input_tokens": 6506880,
+      "output_tokens": 68581,
+      "total_tokens": 6575461,
+      "cached_input_tokens": 5331328,
+      "reasoning_output_tokens": 7441
+    },
+    "input_distribution": {
+      "min": 17707,
+      "median": 82064,
+      "max": 171626,
+      "gt100k": 29,
+      "gt180k": 0
+    },
+    "compactions": [
+      "2026-09-18T19:55:22.758Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T12-22-48-01a0b7e7-10d7-72b2-ba87-d9646743142d.jsonl",
+    "bytes": 8795167,
+    "session_id": "01a0b7e7-10d7-72b2-ba87-d9646743142d",
+    "timestamp": "2026-09-19T04:22:48.791Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-19T11:21:34.792Z",
+    "lines": 1741,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 773,
+      "response_item": 737,
+      "item:message": 78,
+      "world_state": 4,
+      "turn_context": 6,
+      "item:custom_tool_call": 164,
+      "token_usage_record": 220,
+      "item:custom_tool_call_output": 164,
+      "item:reasoning": 231,
+      "item:function_call": 50,
+      "item:function_call_output": 50
+    },
+    "bytes_by_type": {
+      "session_meta": 40421,
+      "event_msg": 4708855,
+      "response_item": 3557162,
+      "world_state": 35093,
+      "turn_context": 13393,
+      "token_usage_record": 197275
+    },
+    "tools": {
+      "exec": 164,
+      "sleep": 50
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 1,
+      "gpt-6-astra/xhigh": 5
+    },
+    "unique_response_usage_records": 220,
+    "sum_usage": {
+      "input_tokens": 52751318,
+      "cached_input_tokens": 51754624,
+      "output_tokens": 125775,
+      "total_tokens": 52877093,
+      "reasoning_output_tokens": 66486
+    },
+    "input_distribution": {
+      "min": 21654,
+      "median": 247671.0,
+      "max": 437837,
+      "gt100k": 206,
+      "gt180k": 128
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T18-02-50-01a0b91e-603b-7a91-8eea-335580ab530f.jsonl",
+    "bytes": 3731593,
+    "session_id": "01a0b91e-603b-7a91-8eea-335580ab530f",
+    "timestamp": "2026-09-19T10:02:50.812Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-19T10:50:00.277Z",
+    "lines": 544,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 242,
+      "response_item": 220,
+      "item:message": 25,
+      "world_state": 2,
+      "turn_context": 4,
+      "item:custom_tool_call": 70,
+      "token_usage_record": 74,
+      "item:custom_tool_call_output": 70,
+      "item:reasoning": 55,
+      "compacted": 1
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 2122175,
+      "response_item": 902674,
+      "world_state": 28986,
+      "turn_context": 3322,
+      "token_usage_record": 65674,
+      "compacted": 460508
+    },
+    "tools": {
+      "exec": 70
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 4
+    },
+    "unique_response_usage_records": 74,
+    "sum_usage": {
+      "input_tokens": 7375012,
+      "cached_input_tokens": 5980160,
+      "output_tokens": 67621,
+      "total_tokens": 7442633,
+      "reasoning_output_tokens": 8576
+    },
+    "input_distribution": {
+      "min": 16778,
+      "median": 110688.0,
+      "max": 169085,
+      "gt100k": 42,
+      "gt180k": 0
+    },
+    "compactions": [
+      "2026-09-19T10:45:26.770Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T18-56-43-01a0b94f-b27c-76e0-b064-dfbcc794d65d.jsonl",
+    "bytes": 3134475,
+    "session_id": "01a0b94f-b27c-76e0-b064-dfbcc794d65d",
+    "timestamp": "2026-09-19T10:56:43.132Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-19T11:22:33.410Z",
+    "lines": 427,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 197,
+      "response_item": 171,
+      "item:message": 17,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 55,
+      "token_usage_record": 56,
+      "item:custom_tool_call_output": 55,
+      "item:reasoning": 44
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1684132,
+      "response_item": 1293621,
+      "world_state": 14492,
+      "turn_context": 829,
+      "token_usage_record": 49717
+    },
+    "tools": {
+      "exec": 55
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 56,
+    "sum_usage": {
+      "input_tokens": 5178639,
+      "cached_input_tokens": 4384512,
+      "output_tokens": 28295,
+      "total_tokens": 5206934,
+      "reasoning_output_tokens": 4922
+    },
+    "input_distribution": {
+      "min": 16620,
+      "median": 97544.0,
+      "max": 129839,
+      "gt100k": 25,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/19/rollout-2026-09-19T23-02-44-01a0ba30-eeff-76f1-9e9c-77015dc4fb07.jsonl",
+    "bytes": 10361147,
+    "session_id": "01a0ba30-eeff-76f1-9e9c-77015dc4fb07",
+    "timestamp": "2026-09-19T15:02:44.224Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-20T13:26:14.704Z",
+    "lines": 2599,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 1193,
+      "response_item": 1132,
+      "item:message": 87,
+      "world_state": 3,
+      "turn_context": 9,
+      "item:custom_tool_call": 197,
+      "token_usage_record": 261,
+      "item:custom_tool_call_output": 197,
+      "item:reasoning": 539,
+      "item:function_call": 56,
+      "item:function_call_output": 56
+    },
+    "bytes_by_type": {
+      "session_meta": 42326,
+      "event_msg": 4480646,
+      "response_item": 5271437,
+      "world_state": 34461,
+      "turn_context": 20274,
+      "token_usage_record": 234747
+    },
+    "tools": {
+      "exec": 197,
+      "wait": 5,
+      "sleep": 51
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/medium": 3,
+      "gpt-6-astra/xhigh": 6
+    },
+    "unique_response_usage_records": 261,
+    "sum_usage": {
+      "input_tokens": 83270917,
+      "cached_input_tokens": 81404800,
+      "output_tokens": 298012,
+      "total_tokens": 83568929,
+      "reasoning_output_tokens": 223990
+    },
+    "input_distribution": {
+      "min": 21597,
+      "median": 291542,
+      "max": 611686,
+      "gt100k": 245,
+      "gt180k": 218
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T00-18-53-01a0ba76-a8f6-7261-8dc1-698c720e4945.jsonl",
+    "bytes": 10948139,
+    "session_id": "01a0ba76-a8f6-7261-8dc1-698c720e4945",
+    "timestamp": "2026-09-19T16:18:53.814Z",
+    "cwd": "/home/user/develop/ClawSpineDev",
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "thread_source": "user",
+    "model_provider": "openai",
+    "last": "2026-09-20T04:58:45.712Z",
+    "lines": 1769,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 848,
+      "response_item": 717,
+      "item:message": 71,
+      "world_state": 4,
+      "turn_context": 9,
+      "item:custom_tool_call": 165,
+      "token_usage_record": 190,
+      "item:custom_tool_call_output": 165,
+      "item:reasoning": 282,
+      "item:function_call": 17,
+      "item:function_call_output": 17
+    },
+    "bytes_by_type": {
+      "session_meta": 42326,
+      "event_msg": 6179420,
+      "response_item": 4026252,
+      "world_state": 50673,
+      "turn_context": 20270,
+      "token_usage_record": 170635
+    },
+    "tools": {
+      "exec": 165,
+      "sleep": 17
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/xhigh": 9
+    },
+    "unique_response_usage_records": 190,
+    "sum_usage": {
+      "input_tokens": 65222458,
+      "cached_input_tokens": 62322176,
+      "output_tokens": 232878,
+      "total_tokens": 65455336,
+      "reasoning_output_tokens": 113440
+    },
+    "input_distribution": {
+      "min": 21351,
+      "median": 303081.0,
+      "max": 611674,
+      "gt100k": 181,
+      "gt180k": 163
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T01-47-17-01a0bac7-94a5-71f0-a8b2-b5a7e6817ec0.jsonl",
+    "bytes": 1792980,
+    "session_id": "01a0bac7-94a5-71f0-a8b2-b5a7e6817ec0",
+    "timestamp": "2026-09-19T17:47:17.029Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-19T18:00:43.353Z",
+    "lines": 204,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 96,
+      "response_item": 80,
+      "item:message": 13,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 24,
+      "token_usage_record": 25,
+      "item:custom_tool_call_output": 24,
+      "item:reasoning": 19
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1190964,
+      "response_item": 446752,
+      "world_state": 14492,
+      "turn_context": 829,
+      "token_usage_record": 22040
+    },
+    "tools": {
+      "exec": 24
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 25,
+    "sum_usage": {
+      "input_tokens": 1654107,
+      "output_tokens": 19201,
+      "total_tokens": 1673308,
+      "cached_input_tokens": 1300480,
+      "reasoning_output_tokens": 3077
+    },
+    "input_distribution": {
+      "min": 16171,
+      "median": 75549,
+      "max": 92856,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T03-11-14-01a0bb14-71eb-72e1-b18f-968964cdd5ac.jsonl",
+    "bytes": 1514188,
+    "session_id": "01a0bb14-71eb-72e1-b18f-968964cdd5ac",
+    "timestamp": "2026-09-19T19:11:14.411Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-19T19:25:10.060Z",
+    "lines": 227,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 104,
+      "response_item": 91,
+      "item:message": 12,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 28,
+      "token_usage_record": 29,
+      "item:custom_tool_call_output": 28,
+      "item:reasoning": 23
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1021620,
+      "response_item": 409082,
+      "world_state": 14492,
+      "turn_context": 829,
+      "token_usage_record": 25616
+    },
+    "tools": {
+      "exec": 28
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 29,
+    "sum_usage": {
+      "input_tokens": 1802993,
+      "output_tokens": 20671,
+      "total_tokens": 1823664,
+      "cached_input_tokens": 1643520,
+      "reasoning_output_tokens": 2487
+    },
+    "input_distribution": {
+      "min": 16200,
+      "median": 69262,
+      "max": 79315,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T03-27-14-01a0bb23-1889-7bb1-b9b9-3e8eeb3cdce2.jsonl",
+    "bytes": 1977257,
+    "session_id": "01a0bb23-1889-7bb1-b9b9-3e8eeb3cdce2",
+    "timestamp": "2026-09-19T19:27:14.569Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-19T19:31:06.080Z",
+    "lines": 96,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 44,
+      "response_item": 37,
+      "item:message": 9,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 11,
+      "token_usage_record": 12,
+      "item:custom_tool_call_output": 11,
+      "item:reasoning": 6
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1685993,
+      "response_item": 214756,
+      "world_state": 14492,
+      "turn_context": 829,
+      "token_usage_record": 10486
+    },
+    "tools": {
+      "exec": 11
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 12,
+    "sum_usage": {
+      "input_tokens": 449418,
+      "output_tokens": 4859,
+      "total_tokens": 454277,
+      "cached_input_tokens": 396928,
+      "reasoning_output_tokens": 362
+    },
+    "input_distribution": {
+      "min": 15681,
+      "median": 43417.5,
+      "max": 50546,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T10-30-30-01a0bca6-99f8-7791-b3db-4963e729b672.jsonl",
+    "bytes": 16239286,
+    "session_id": "01a0bca6-99f8-7791-b3db-4963e729b672",
+    "timestamp": "2026-09-20T02:30:30.152Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "clawspine_oversight",
+    "source": "vscode",
+    "thread_source": null,
+    "model_provider": "krill",
+    "last": "2026-09-20T18:03:31.074Z",
+    "lines": 3453,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 1799,
+      "response_item": 1178,
+      "item:message": 242,
+      "world_state": 5,
+      "turn_context": 58,
+      "item:custom_tool_call": 345,
+      "token_usage_record": 410,
+      "item:custom_tool_call_output": 345,
+      "item:reasoning": 230,
+      "item:function_call": 8,
+      "item:function_call_output": 8,
+      "compacted": 2
+    },
+    "bytes_by_type": {
+      "session_meta": 3996,
+      "event_msg": 8689965,
+      "response_item": 4605916,
+      "world_state": 52371,
+      "turn_context": 55806,
+      "token_usage_record": 365219,
+      "compacted": 1524211
+    },
+    "tools": {
+      "exec": 345,
+      "sleep": 8
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/low": 6,
+      "gpt-6-astra/xhigh": 52
+    },
+    "unique_response_usage_records": 410,
+    "sum_usage": {
+      "input_tokens": 96246529,
+      "output_tokens": 202528,
+      "total_tokens": 96449057,
+      "cached_input_tokens": 77540352,
+      "reasoning_output_tokens": 30315
+    },
+    "input_distribution": {
+      "min": 15692,
+      "median": 222431.5,
+      "max": 479196,
+      "gt100k": 343,
+      "gt180k": 248
+    },
+    "compactions": [
+      "2026-09-20T11:06:12.672Z",
+      "2026-09-20T15:06:50.305Z"
+    ]
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T10-38-25-01a0bcad-d9cf-73a3-8b4a-15e37f89930f.jsonl",
+    "bytes": 632248,
+    "session_id": "01a0bcad-d9cf-73a3-8b4a-15e37f89930f",
+    "timestamp": "2026-09-20T02:38:25.231Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-20T02:42:10.320Z",
+    "lines": 83,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 38,
+      "response_item": 32,
+      "item:message": 9,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 9,
+      "token_usage_record": 10,
+      "item:custom_tool_call_output": 9,
+      "item:reasoning": 5
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 413756,
+      "response_item": 157966,
+      "world_state": 14492,
+      "turn_context": 829,
+      "token_usage_record": 8724
+    },
+    "tools": {
+      "exec": 9
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/high": 1
+    },
+    "unique_response_usage_records": 10,
+    "sum_usage": {
+      "input_tokens": 334368,
+      "output_tokens": 4792,
+      "total_tokens": 339160,
+      "cached_input_tokens": 183424,
+      "reasoning_output_tokens": 683
+    },
+    "input_distribution": {
+      "min": 15540,
+      "median": 38318.0,
+      "max": 43807,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T16-34-47-01a0bdf4-2034-7441-9490-1915769526fd.jsonl",
+    "bytes": 2668127,
+    "session_id": "01a0bdf4-2034-7441-9490-1915769526fd",
+    "timestamp": "2026-09-20T08:34:47.991Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-20T09:01:27.145Z",
+    "lines": 287,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 139,
+      "response_item": 111,
+      "item:message": 16,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 33,
+      "token_usage_record": 34,
+      "item:custom_tool_call_output": 33,
+      "item:reasoning": 29
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1764908,
+      "response_item": 753060,
+      "world_state": 14492,
+      "turn_context": 831,
+      "token_usage_record": 30125
+    },
+    "tools": {
+      "exec": 33
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/xhigh": 1
+    },
+    "unique_response_usage_records": 34,
+    "sum_usage": {
+      "input_tokens": 3599478,
+      "output_tokens": 42122,
+      "total_tokens": 3641600,
+      "cached_input_tokens": 2968576,
+      "reasoning_output_tokens": 6790
+    },
+    "input_distribution": {
+      "min": 16566,
+      "median": 121112.0,
+      "max": 156818,
+      "gt100k": 21,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T17-02-55-01a0be0d-df6d-78c3-a354-de1d514d7de3.jsonl",
+    "bytes": 2569344,
+    "session_id": "01a0be0d-df6d-78c3-a354-de1d514d7de3",
+    "timestamp": "2026-09-20T09:02:55.341Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-20T09:22:50.016Z",
+    "lines": 299,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 138,
+      "response_item": 121,
+      "item:message": 15,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 37,
+      "token_usage_record": 37,
+      "item:custom_tool_call_output": 37,
+      "item:reasoning": 32
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1774918,
+      "response_item": 701639,
+      "world_state": 14492,
+      "turn_context": 831,
+      "token_usage_record": 32822
+    },
+    "tools": {
+      "exec": 37
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/xhigh": 1
+    },
+    "unique_response_usage_records": 37,
+    "sum_usage": {
+      "input_tokens": 3693414,
+      "output_tokens": 30342,
+      "total_tokens": 3723756,
+      "cached_input_tokens": 3275520,
+      "reasoning_output_tokens": 6548
+    },
+    "input_distribution": {
+      "min": 16208,
+      "median": 111007,
+      "max": 140817,
+      "gt100k": 21,
+      "gt180k": 0
+    },
+    "compactions": []
+  },
+  {
+    "path": "/home/user/.codex/sessions/2026/09/20/rollout-2026-09-20T17-46-19-01a0be35-9d55-7ee1-9421-80ad53f39fda.jsonl",
+    "bytes": 1459886,
+    "session_id": "01a0be35-9d55-7ee1-9421-80ad53f39fda",
+    "timestamp": "2026-09-20T09:46:19.863Z",
+    "cwd": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z",
+    "originator": "codex_exec",
+    "source": "exec",
+    "thread_source": "user",
+    "model_provider": "krill",
+    "last": "2026-09-20T09:56:17.044Z",
+    "lines": 165,
+    "types": {
+      "session_meta": 1,
+      "event_msg": 75,
+      "response_item": 67,
+      "item:message": 11,
+      "world_state": 1,
+      "turn_context": 1,
+      "item:custom_tool_call": 20,
+      "token_usage_record": 20,
+      "item:custom_tool_call_output": 20,
+      "item:reasoning": 16
+    },
+    "bytes_by_type": {
+      "session_meta": 22237,
+      "event_msg": 1042061,
+      "response_item": 361915,
+      "world_state": 14492,
+      "turn_context": 831,
+      "token_usage_record": 17601
+    },
+    "tools": {
+      "exec": 20
+    },
+    "model_effort_turns": {
+      "gpt-6-astra/xhigh": 1
+    },
+    "unique_response_usage_records": 20,
+    "sum_usage": {
+      "input_tokens": 1192510,
+      "cached_input_tokens": 931200,
+      "output_tokens": 14330,
+      "total_tokens": 1206840,
+      "reasoning_output_tokens": 2733
+    },
+    "input_distribution": {
+      "min": 16127,
+      "median": 70741.0,
+      "max": 80812,
+      "gt100k": 0,
+      "gt180k": 0
+    },
+    "compactions": []
+  }
+]

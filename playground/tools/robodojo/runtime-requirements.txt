@@ -1,0 +1,11 @@
+# Additions for the pinned Isaac 5.1 image. Never replace its torch/numpy/USD.
+shapely==2.0.7
+transforms3d==0.4.2
+websockets==15.0.1
+msgpack-numpy==0.4.8
+cuda-core==0.7.0
+cuda-bindings==12.9.4
+# cuda-core 0.7.0 requires >=1.4.2 (_optional_cuda_import).
+cuda-pathfinder==1.4.2
+yourdfpy==0.0.58
+numpy-quaternion==2024.0.9

@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS integrity_epochs(id TEXT PRIMARY KEY, scope TEXT NOT NULL, signature TEXT NOT NULL, body TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS integrity_epoch_scope ON integrity_epochs(scope);
+CREATE TABLE IF NOT EXISTS integrity_calls(id TEXT PRIMARY KEY, epoch_id TEXT NOT NULL, run_id TEXT, at TEXT NOT NULL, state_at_execution TEXT NOT NULL, state TEXT NOT NULL, eligible_for_science INTEGER NOT NULL DEFAULT 0, eligible_for_self_evolution INTEGER NOT NULL DEFAULT 0, body TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS integrity_call_epoch ON integrity_calls(epoch_id,at);
+CREATE INDEX IF NOT EXISTS integrity_call_run ON integrity_calls(run_id);
+CREATE TABLE IF NOT EXISTS integrity_verifications(id INTEGER PRIMARY KEY, epoch_id TEXT NOT NULL, at TEXT NOT NULL, body TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS integrity_probes(id INTEGER PRIMARY KEY, epoch_id TEXT NOT NULL, at TEXT NOT NULL, body TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS integrity_audit(id INTEGER PRIMARY KEY, epoch_id TEXT, at TEXT NOT NULL, body TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS integrity_candidates(id TEXT PRIMARY KEY, state TEXT NOT NULL, body TEXT NOT NULL);
+CREATE VIEW IF NOT EXISTS integrity_evolution_calls AS SELECT * FROM integrity_calls WHERE eligible_for_self_evolution = 1;

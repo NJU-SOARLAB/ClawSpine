@@ -1,0 +1,84 @@
+# Multirotor Drone Embodied Skill definition
+# PX4 ROS 2 topics: /fmu/out/* (sensor data), /fmu/in/* (commands)
+
+reflexes:
+  - name: geofence_guard
+    data_handler:
+      subscribe: /fmu/out/vehicle_global_position
+      code: |
+        def handle(msg, ctx):
+            alt = msg.get('alt', 0)
+            max_alt = 120.0
+            if alt > max_alt:
+                ctx.emit('geofence_breach', {
+                    'altitude': alt,
+                    'limit': max_alt,
+                    'type': 'altitude_exceeded'
+                })
+      emits: [geofence_breach]
+    event_handler:
+      trigger: geofence_breach
+      code: |
+        def handle(event, ctx):
+            ctx.notify_agent({
+                'alert': 'GEOFENCE_BREACH',
+                'data': event['data']
+            })
+    lifecycle: persistent
+
+  - name: battery_failsafe
+    data_handler:
+      subscribe: /fmu/out/battery_status
+      code: |
+        def handle(msg, ctx):
+            remaining = msg.get('remaining', 1.0)
+            if remaining < 0.15:
+                ctx.emit('battery_critical', {
+                    'remaining_pct': remaining * 100,
+                    'action': 'return_to_launch'
+                })
+            elif remaining < 0.30:
+                ctx.emit('battery_low', {
+                    'remaining_pct': remaining * 100,
+                    'action': 'reduce_mission_scope'
+                })
+      emits: [battery_critical, battery_low]
+    event_handler:
+      trigger: battery_critical
+      code: |
+        def handle(event, ctx):
+            ctx.notify_agent({
+                'alert': 'BATTERY_CRITICAL',
+                'action': 'IMMEDIATE_RTL',
+                'remaining_pct': event['data']['remaining_pct']
+            })
+    lifecycle: persistent
+
+  - name: wind_monitor
+    data_handler:
+      subscribe: /fmu/out/vehicle_local_position
+      code: |
+        def handle(msg, ctx):
+            vx = msg.get('vx', 0)
+            vy = msg.get('vy', 0)
+            speed = (vx**2 + vy**2) ** 0.5
+            if speed > 12.0:
+                ctx.emit('high_wind', {'ground_speed': speed})
+      emits: [high_wind]
+    event_handler:
+      trigger: high_wind
+      code: |
+        def handle(event, ctx):
+            ctx.notify_agent({
+                'alert': 'HIGH_WIND',
+                'ground_speed': event['data']['ground_speed']
+            })
+    lifecycle: persistent
+
+safety:
+  emergency_stop:
+    action: emergency_land
+    description: "Immediate landing at current position"
+  return_to_launch:
+    action: rtl
+    description: "Return to launch position and land"

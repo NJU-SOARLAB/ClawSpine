@@ -1,0 +1,79 @@
+- id: agent-default-model
+  # The Web API gateway requires the selection service even when a
+  # deployment has not installed any model route. These reserved identifiers
+  # deliberately resolve to no provider; ClawSpine Agents use modelRoles only.
+  config:
+    provider: clawspine-unconfigured
+    model: clawspine-unconfigured
+
+- id: llm-deepseek
+  disabled: true
+
+- id: web
+  # Standard coding presets inject the abstract Web registry. Keep it mounted
+  # without any provider so their native tool plugins can initialize normally.
+  disabled: false
+  config: {}
+
+- id: web-search-deepseek
+  disabled: true
+  config: {}
+
+- id: web-fetch-http
+  disabled: true
+
+- id: tool-web
+  disabled: true
+  config: {}
+
+- id: llm-pi-ai
+  config:
+    providers: {}
+
+- insert:
+    - id: clawspine-dsh-runtime
+      name: '@clawspine/dsh-runtime'
+      config:
+        modelRoles: []
+
+    - id: clawspine-hr-safeguard
+      name: '@clawspine/hr-safeguard'
+
+    - id: clawspine-hr-maintenance
+      name: '@clawspine/hr-maintenance'
+
+    - id: clawspine-hr-navigation
+      name: '@clawspine/hr-navigation'
+
+    - id: clawspine-mission-agent
+      name: '@clawspine/mission-agent'
+
+    # Installed but inert until a deployment supplies an absolute path. The
+    # adapter still rejects mission-agent configuration when no durable store exists.
+    - id: clawspine-mission-store-json
+      name: '@clawspine/mission-store-json'
+
+    # Remote and in-process tool providers own the same public semantic names;
+    # a deployment overlay must enable exactly one of them.
+    - id: clawspine-dsh-domain-tools
+      name: '@clawspine/dsh-domain-tools'
+      disabled: true
+
+    # A separate Web command ingress, never an authority-bearing Mission Agent.
+    # It requires the in-process domain row and an explicitly opened
+    # mission-operator Agent, so the host-neutral bundle keeps it dormant.
+    - id: clawspine-mission-operator
+      name: '@clawspine/mission-operator'
+      disabled: true
+      config:
+        maxMissionDurationMs: 300000
+
+    - id: clawspine-dsh-adapter
+      name: '@clawspine/dsh-adapter'
+      disabled: true
+      config:
+        endpoint: 'ws://127.0.0.1:9090/ws'
+        agents: []
+
+    - id: clawspine-dsh-ui
+      name: '@clawspine/dsh-ui'

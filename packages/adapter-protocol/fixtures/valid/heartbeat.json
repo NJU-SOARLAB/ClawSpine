@@ -1,0 +1,10 @@
+{
+  "protocol_version": "2.0",
+  "type": "heartbeat",
+  "message_id": "msg_heartbeat_001",
+  "timestamp_ms": 1786766410000,
+  "session_id": "session_001",
+  "payload": {
+    "heartbeat_id": "hb_001"
+  }
+}

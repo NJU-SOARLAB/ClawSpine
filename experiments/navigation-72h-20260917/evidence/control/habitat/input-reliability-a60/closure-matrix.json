@@ -1,0 +1,47 @@
+{
+  "at": "2026-09-19T13:23:49.193542+00:00",
+  "status": "ACCEPTED_UNDER_STATED_DEPLOYMENT_CONDITIONS",
+  "full_repair_accepted": true,
+  "default_promoted": true,
+  "defects": [
+    {
+      "defect": "Bad/sparse/striped/sentinel RGBD and renderer contention",
+      "cause": "Actual bad readback verified; original hardware root cause remains unknown",
+      "repair": "Owned current sensor draw/readback, bounded same-state renderer rebuild, configurable exclusive renderer lifetime lease",
+      "validation": "A58two workers40/40cases across2DEVscenes,2actualsame-state recoveries; unchanged component coverage explicitly hash-bound toA60. A59 independently40/40. A60 fresh native first-frame and all step source/actor joins PASS.",
+      "limit": "At most one live renderer per GPU; sameGPU competing processes queue; no arbitraryduallive support."
+    },
+    {
+      "defect": "Slow getter skips fallback; STOP depends on sensing; error overwritten",
+      "repair": "Separate soft redraw budget from bounded rebuild; STOP/release independent; preservefirstcause",
+      "validation": "A58real22.08s slow-recoverycase reached rebuild; CPU failure/STOP/lifecycle regressions; A60bothnativeSTOPandactualrelease",
+      "limit": "5s is soft between getters; scheduler/subprocess caps are the hard boundary."
+    },
+    {
+      "defect": "Native service DI and compaction envelope/pressure failure",
+      "repair": "Declared service context, same-instance compaction envelope; nativeauto:true pressure andoverflow handling",
+      "validation": "A60Qwen9/DeepSeek7committed nativecompactions;1/7rejected summaries retained and followedbytools; bothSTOPaftercompaction; no native turnerrors",
+      "limit": "Nonshrinking summaries may still reject; SDK preserves history and continues. Repeatedrejections addlatency, not silentlycountedascompactions."
+    },
+    {
+      "defect": "Actual image/memory/provider/context delivery",
+      "repair": "Preserved image padding/attachments/memory path; nativehistorycompaction",
+      "validation": "Both41successful tools; exactmodelmemorysearch+inspect; actualstore/providerbytes andjob/session/sourcejoinsPASS; currentstepRGBD/actoragreementPASS. Peakrequestimages13/14, peakprompttokens33745/38416.",
+      "limit": "ControlledDEVtwo-model longsession interfacevalidation; not semantic benchmarkgain."
+    },
+    {
+      "defect": "FutureCLI still uses unvalidated old input path",
+      "repair": "Acceptedsource defaultpointer consumed by existingCLI with binding checks",
+      "validation": "Actual CLI selectsA60without--runtime-package; unaccepted/changed evidence negativechecks; freshconfiguration mustfreeze selectedsource",
+      "limit": "Historicalrowsunchanged; everynewworker stillneeds currentreadiness."
+    }
+  ],
+  "evidence": [
+    "control/habitat/input-reliability-a60/acceptance.json",
+    "control/habitat/input-reliability-a60/current-chain.json",
+    "control/habitat/input-reliability-a60/sensor-coverage-reuse.json",
+    "control/habitat/input-reliability-a60/step-evidence.json",
+    "control/habitat/input-reliability-a60/default-cli-readback.json",
+    "control/habitat/input-reliability-a60/repair-budget.json"
+  ]
+}

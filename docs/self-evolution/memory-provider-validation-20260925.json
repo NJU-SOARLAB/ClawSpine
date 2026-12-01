@@ -1,0 +1,423 @@
+{
+  "schema": "self-evolution.memory-provider-validation.v1",
+  "tested_at": "2026-09-25",
+  "validation_scope": "direct live HTTP protocol probes; not Hindsight engine integration, load, retrieval quality, or independent model identity attestation",
+  "synthetic_payload_only": true,
+  "production_configuration_changed": false,
+  "credentials_persisted": false,
+  "provider_summary": {
+    "bailian-token-plan": {
+      "requests": 3,
+      "passed": 2,
+      "input_tokens_reported": 384,
+      "output_tokens_reported": 51,
+      "total_tokens_reported": 435,
+      "requests_with_usage": 2
+    },
+    "bailian-workspace": {
+      "requests": 2,
+      "passed": 1,
+      "input_tokens_reported": 48,
+      "output_tokens_reported": 2,
+      "total_tokens_reported": 50,
+      "requests_with_usage": 1
+    },
+    "krill": {
+      "requests": 6,
+      "passed": 5,
+      "input_tokens_reported": 8693,
+      "output_tokens_reported": 128,
+      "total_tokens_reported": 8821,
+      "requests_with_usage": 5
+    }
+  },
+  "requests": [
+    {
+      "name": "bailian_generation",
+      "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "requested_model": "qwen3.8-flash",
+      "at_epoch": 1790350847.4430323,
+      "protocol": "chat.completions",
+      "http_status": 200,
+      "response_model": "qwen3.8-flash",
+      "request_id": "chatcmpl-7a60a66c-18ae-4678-8cad-9840975f9136",
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 79,
+        "completion_tokens": 16,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 63
+        }
+      },
+      "parsed_output": {
+        "fact": "restart fixed stale connection",
+        "status": "observed"
+      },
+      "passed": true,
+      "elapsed_seconds": 0.978
+    },
+    {
+      "name": "bailian_generation_tools",
+      "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "requested_model": "qwen3.8-flash",
+      "at_epoch": 1790350910.589213,
+      "protocol": "chat.completions",
+      "http_status": 200,
+      "response_model": "qwen3.8-flash",
+      "request_id": "chatcmpl-41d1ce38-2f9f-464e-82aa-ae3d482b5121",
+      "usage": {
+        "prompt_tokens": 321,
+        "total_tokens": 356,
+        "completion_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 321
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "record_fact",
+          "arguments": {
+            "fact": "Restart fixed stale connection.",
+            "status": "observed"
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 1.332
+    },
+    {
+      "name": "bailian_token_plan_embedding",
+      "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/embeddings",
+      "requested_model": "tongyi-embedding-vision-flash-2026-03-06",
+      "at_epoch": 1790350847.752505,
+      "protocol": "embedding",
+      "http_status": 404,
+      "error": "{'code': 'InvalidParameter', 'message': 'Model not exist.', 'request_id': '8e5caf2b-372e-4d2e-9bd4-315f20e335c7'}",
+      "passed": false,
+      "elapsed_seconds": 0.167
+    },
+    {
+      "name": "bailian_workspace_embedding_native",
+      "endpoint": "https://ws-ti1x6kpmds87lygs.cn-beijing.maas.aliyuncs.com/api/v1/services/embeddings/multimodal-embedding/multimodal-embedding",
+      "requested_model": "tongyi-embedding-vision-flash-2026-03-06",
+      "at_epoch": 1790350910.5885727,
+      "protocol": "embedding",
+      "http_status": 200,
+      "response_model": null,
+      "request_id": "76dfb236-ce7c-9524-86fa-8ec6e214bf74",
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 48
+        },
+        "output_tokens": 2,
+        "total_tokens": 50
+      },
+      "vector_count": 2,
+      "dimensions": [
+        768,
+        768
+      ],
+      "finite": true,
+      "indexes": [
+        0,
+        1
+      ],
+      "passed": true,
+      "elapsed_seconds": 0.333
+    },
+    {
+      "name": "bailian_workspace_embedding_openai",
+      "endpoint": "https://ws-ti1x6kpmds87lygs.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/embeddings",
+      "requested_model": "tongyi-embedding-vision-flash-2026-03-06",
+      "at_epoch": 1790350847.4437063,
+      "protocol": "embedding",
+      "http_status": 404,
+      "error": "{'message': 'Unsupported model `tongyi-embedding-vision-flash-2026-03-06` for OpenAI compatibility mode.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_supported'}",
+      "passed": false,
+      "elapsed_seconds": 0.309
+    },
+    {
+      "name": "krill_chat_strict_schema",
+      "endpoint": "https://api.krill-code.net/codex/v1/chat/completions",
+      "requested_model": "gpt-6-astra",
+      "at_epoch": 1790350992.9103818,
+      "protocol": "chat.completions",
+      "http_status": 200,
+      "response_model": "gpt-6-astra",
+      "request_id": "resp_0e87c2cf49ad67fe016ab696928cf887d086b79930aa7a4be0",
+      "usage": {
+        "prompt_tokens": 74,
+        "completion_tokens": 21,
+        "total_tokens": 95,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "parsed_output": {
+        "fact": "restart fixed stale connection",
+        "status": "observed"
+      },
+      "passed": true,
+      "elapsed_seconds": 6.068
+    },
+    {
+      "name": "krill_chat_tools",
+      "endpoint": "https://api.krill-code.net/codex/v1/chat/completions",
+      "requested_model": "gpt-6-astra",
+      "at_epoch": 1790350992.911048,
+      "protocol": "chat.completions",
+      "http_status": 200,
+      "response_model": "gpt-6-astra",
+      "request_id": "resp_0e6b3ca3b480de58016ab696937bac87d0b7fd580d694689e8",
+      "usage": {
+        "prompt_tokens": 139,
+        "completion_tokens": 27,
+        "total_tokens": 166,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "record_fact",
+          "arguments": {
+            "status": "observed",
+            "fact": "restart fixed stale connection."
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 4.729
+    },
+    {
+      "name": "krill_codex_embedding",
+      "endpoint": "https://api.krill-code.net/codex/v1/embeddings",
+      "requested_model": "text-embedding-3-small",
+      "at_epoch": 1790350847.9195812,
+      "protocol": "embedding",
+      "http_status": 404,
+      "error": "",
+      "passed": false,
+      "elapsed_seconds": 0.917
+    },
+    {
+      "name": "krill_generation_chat",
+      "endpoint": "https://api.krill-code.net/codex/v1/chat/completions",
+      "requested_model": "gpt-6-astra",
+      "at_epoch": 1790350910.9221234,
+      "protocol": "chat.completions",
+      "http_status": 200,
+      "response_model": "gpt-6-astra",
+      "request_id": "resp_0e02deec93ec47d4016ab69640c7c087d09c43c7a37ec9a0ff",
+      "usage": {
+        "prompt_tokens": 39,
+        "completion_tokens": 20,
+        "total_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "parsed_output": {
+        "fact": "restart fixed stale connection",
+        "status": "observed"
+      },
+      "passed": true,
+      "elapsed_seconds": 4.333
+    },
+    {
+      "name": "krill_generation_responses",
+      "endpoint": "https://api.krill-code.net/codex/v1/responses",
+      "requested_model": "gpt-6-astra",
+      "at_epoch": 1790350847.4434788,
+      "protocol": "responses",
+      "http_status": 200,
+      "response_model": "gpt-6-astra",
+      "request_id": "resp_01ebd4dcbb2dd14b016ab696008ddc87d0849e75a422afbd38",
+      "usage": {
+        "attribution": {
+          "items": {
+            "msg_01ebd4dcbb2dd14b016ab69600988487d09c27edea2afd37a9": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "content": [
+                {
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "input_tokens": 37,
+                  "output_tokens": 0
+                }
+              ],
+              "input_tokens": 37,
+              "output_tokens": 0
+            },
+            "msg_01ebd4dcbb2dd14b016ab69601cf9487d0a2a0283521e44fb7": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "content": [
+                {
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "input_tokens": 2,
+                  "output_tokens": 21
+                }
+              ],
+              "input_tokens": 2,
+              "output_tokens": 21
+            }
+          },
+          "request_fields": {
+            "text.format": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "input_tokens": 35,
+              "output_tokens": 0
+            },
+            "instructions": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "input_tokens": 4114,
+              "output_tokens": 0
+            }
+          }
+        },
+        "input_tokens": 4188,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 21,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4209
+      },
+      "parsed_output": {
+        "fact": "restart fixed stale connection",
+        "status": "observed"
+      },
+      "passed": true,
+      "elapsed_seconds": 3.223
+    },
+    {
+      "name": "krill_generation_tools",
+      "endpoint": "https://api.krill-code.net/codex/v1/responses",
+      "requested_model": "gpt-6-astra",
+      "at_epoch": 1790350910.5896766,
+      "protocol": "responses",
+      "http_status": 200,
+      "response_model": "gpt-6-astra",
+      "request_id": "resp_05ae3459e03efab2016ab69640a94087d0b7b74118a6d93159",
+      "usage": {
+        "attribution": {
+          "items": {
+            "msg_05ae3459e03efab2016ab69640b44087d08f0220c28116fb25": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "content": [
+                {
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "input_tokens": 16,
+                  "output_tokens": 0
+                }
+              ],
+              "input_tokens": 16,
+              "output_tokens": 0
+            },
+            "msg_05ae3459e03efab2016ab6964208c087d084ee653bf6728a1e": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "content": [
+                {
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "input_tokens": 2,
+                  "output_tokens": 11
+                }
+              ],
+              "input_tokens": 2,
+              "output_tokens": 11
+            },
+            "fc_05ae3459e03efab2016ab696429a4c87d08b2c5b01f1bf66dc": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 28
+            }
+          },
+          "request_fields": {
+            "tools": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "input_tokens": 121,
+              "output_tokens": 0
+            },
+            "instructions": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "input_tokens": 4114,
+              "output_tokens": 0
+            }
+          }
+        },
+        "input_tokens": 4253,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 39,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4292
+      },
+      "tool_calls": [
+        {
+          "name": "record_fact",
+          "arguments": {
+            "status": "observed",
+            "fact": "restart fixed stale connection"
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 4.985
+    }
+  ],
+  "runtime_notes": {
+    "hindsight_installed": false,
+    "docker_access": "permission_denied_for_current_user",
+    "system_permissions_changed": false,
+    "probe_directory": "/home/user/develop/ClawSpineEvolution/hindsight-provider-smoke-20260925"
+  },
+  "usage_notes": [
+    "Provider-reported usage only; actual billed charge not independently queried.",
+    "Krill Responses returned instructions attribution of 4114 input tokens per request although probe did not send instructions; Chat Completions reported different counts. No inference about actual hidden content or billing.",
+    "Failed HTTP requests without usage are unknown billing, not confirmed zero."
+  ]
+}

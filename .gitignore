@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+agent-workspace/
+# Node.js
+node_modules/
+packages/*/dist/
+packages/*/coverage/
+pnpm-debug.log*
+# Agent workspace (runtime-generated, not tracked)
+workspaces/
+# Logs (runtime)
+# Pytest cache
+.pytest_cache/

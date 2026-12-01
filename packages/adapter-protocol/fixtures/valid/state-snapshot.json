@@ -1,0 +1,17 @@
+{
+  "protocol_version": "2.0",
+  "type": "state.snapshot",
+  "message_id": "msg_state_snapshot_001",
+  "timestamp_ms": 1786766400500,
+  "session_id": "session_001",
+  "payload": {
+    "robot_id": "robot-g1-01",
+    "run_id": "run_001",
+    "revision": 20,
+    "captured_at_ms": 1786766400490,
+    "state": {
+      "mode": "autonomous",
+      "battery_percent": 82
+    }
+  }
+}

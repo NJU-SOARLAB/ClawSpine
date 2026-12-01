@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scene-grounded Robot Task Designer"
+  short_description: "Design diverse robot missions with scene evidence and audits"
+  default_prompt: "Use $design-scene-tasks to inspect the chosen 3D scene, design diverse multi-step mobile-manipulation tasks, and review difficulty and feasibility before freezing a benchmark."
+policy:
+  allow_implicit_invocation: true

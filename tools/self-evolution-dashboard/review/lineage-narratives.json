@@ -1,0 +1,1069 @@
+{
+  "P1-progress": {
+    "title": "识别重复视野，限制原地扫描",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 在动作后记录最近视野、尝试方向和路线阶段；一次完整扫描或重复转圈无新证据时，转向观察到的开口或物理返回有效路口。",
+    "problem": "检验有界扫描能否减少只转不走，同时保留到达能力。",
+    "parent_diff": "相对 B0 替换动作后恢复段，加入新证据检查、整圈扫描上限和真实回退；不增加控制器动作或任务预算。",
+    "flow": [
+      "观察并记录最近不同视野、尝试方向和路线阶段",
+      "检测完整扫描或重复转圈是否产生新证据",
+      "无新证据则沿可见空间换方向或物理回退",
+      "重新核对目标，按原预算执行与停止"
+    ],
+    "signature": {
+      "parent": "B0",
+      "prompt": "9dfcdbe020c48d6e2712e62c79ec400210b58cb58271c34ac12bda96b9fe90a1",
+      "condition": null,
+      "modules": [
+        [
+          "memory-plugin.mjs",
+          "7769de27563e3fe3e17dffa2429f9abee2c84fcccc9825346f6b7bb83504dfe7"
+        ],
+        [
+          "habitat/native-trial.mjs",
+          "4953803ac3aa4a5c3033ff08e4f48245ead76fc131493ec78128f63c76cef7c3"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "75d1fc7ec8a8a4061bacf1532bd80b5a8e5fff733b94606327a3ce747da0aaa4"
+        ],
+        [
+          "habitat/memory-remote-plugin.mjs",
+          "ddc06914d9f692ec7fe59560d405054726c4e5e5efbb5ca00afa1dcf8a6bab80"
+        ],
+        [
+          "habitat/suite_env.py",
+          "ece1d758d4c358998159b4741a2d9f0fef1320927c22d5666a8e156e15e9594c"
+        ],
+        [
+          "habitat/backend.py",
+          "2ef1a74a50df895215de0d46f1203b863ed93181a7a29955c242410750f159b3"
+        ],
+        [
+          "habitat/runtime_contract.py",
+          "b7ce3cb80e15a487a6f507bf3cd28f80d901e17fd12c374486b9ec6839f8b1f6"
+        ],
+        [
+          "habitat/batch_worker.py",
+          "b8537b4b9db9748f171a19a0ae49f955d9bf97f7837dc0738d48cc97fba1c24e"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/prompt-authoring-a1/hypothesis.json",
+        "sha256": "b892ca2601644d6d114735c6bd22782cc521c5ae8b5119561d4103e0599fe8f5"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a1/decision.json",
+        "sha256": "babf2d1cc13bc0c7d4061302f12bae2cd93b61aef0e55a47cb7b17d926ab7522"
+      },
+      {
+        "path": "native-source/source/playground/benchmark/navigation/prompts/P1-progress.md",
+        "archive_path": "control/habitat/prompt-authoring-a1/source.tgz",
+        "sha256": "9dfcdbe020c48d6e2712e62c79ec400210b58cb58271c34ac12bda96b9fe90a1"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676478+00:00"
+  },
+  "B0": {
+    "title": "共享导航控制提示词",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "建立两种模型共用的行为对照，区分请求被接受与实际执行成功。",
+    "parent_diff": "独立开发对照根；没有原始父版本，不构造父版本收益。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": null,
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": null,
+      "modules": [
+        [
+          "memory-plugin.mjs",
+          "7769de27563e3fe3e17dffa2429f9abee2c84fcccc9825346f6b7bb83504dfe7"
+        ],
+        [
+          "habitat/native-trial.mjs",
+          "4953803ac3aa4a5c3033ff08e4f48245ead76fc131493ec78128f63c76cef7c3"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "75d1fc7ec8a8a4061bacf1532bd80b5a8e5fff733b94606327a3ce747da0aaa4"
+        ],
+        [
+          "habitat/memory-remote-plugin.mjs",
+          "ddc06914d9f692ec7fe59560d405054726c4e5e5efbb5ca00afa1dcf8a6bab80"
+        ],
+        [
+          "habitat/suite_env.py",
+          "ece1d758d4c358998159b4741a2d9f0fef1320927c22d5666a8e156e15e9594c"
+        ],
+        [
+          "habitat/backend.py",
+          "2ef1a74a50df895215de0d46f1203b863ed93181a7a29955c242410750f159b3"
+        ],
+        [
+          "habitat/runtime_contract.py",
+          "b7ce3cb80e15a487a6f507bf3cd28f80d901e17fd12c374486b9ec6839f8b1f6"
+        ],
+        [
+          "habitat/batch_worker.py",
+          "b8537b4b9db9748f171a19a0ae49f955d9bf97f7837dc0738d48cc97fba1c24e"
+        ],
+        [
+          "memory-plugin.mjs",
+          "7769de27563e3fe3e17dffa2429f9abee2c84fcccc9825346f6b7bb83504dfe7"
+        ],
+        [
+          "habitat/native-trial.mjs",
+          "dfd0c239e812d2e9a8d36dfd3013b17922512f53ec5e71d102ebb9e692b06618"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "75d1fc7ec8a8a4061bacf1532bd80b5a8e5fff733b94606327a3ce747da0aaa4"
+        ],
+        [
+          "habitat/memory-remote-plugin.mjs",
+          "ddc06914d9f692ec7fe59560d405054726c4e5e5efbb5ca00afa1dcf8a6bab80"
+        ],
+        [
+          "habitat/suite_env.py",
+          "ece1d758d4c358998159b4741a2d9f0fef1320927c22d5666a8e156e15e9594c"
+        ],
+        [
+          "habitat/backend.py",
+          "2ef1a74a50df895215de0d46f1203b863ed93181a7a29955c242410750f159b3"
+        ],
+        [
+          "habitat/runtime_contract.py",
+          "b7ce3cb80e15a487a6f507bf3cd28f80d901e17fd12c374486b9ec6839f8b1f6"
+        ],
+        [
+          "habitat/batch_worker.py",
+          "b8537b4b9db9748f171a19a0ae49f955d9bf97f7837dc0738d48cc97fba1c24e"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/prompt-authoring-a1/hypothesis.json",
+        "sha256": "b892ca2601644d6d114735c6bd22782cc521c5ae8b5119561d4103e0599fe8f5"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a1/decision.json",
+        "sha256": "babf2d1cc13bc0c7d4061302f12bae2cd93b61aef0e55a47cb7b17d926ab7522"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a2/hypothesis.json",
+        "sha256": "44ef4b70272d2fa10c2842c9019ba364fa078faf67646e6f61a0cc898990d0ec"
+      },
+      {
+        "path": "native-source/source/playground/benchmark/navigation/prompts/B0.md",
+        "archive_path": "control/habitat/prompt-authoring-a2/source.tgz",
+        "sha256": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676592+00:00"
+  },
+  "P2-route-recovery": {
+    "title": "围绕当前路标进行保守恢复",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 同一动作两次没有可见位移，或旋转重复视野时，才触发恢复；仍追踪同一个待完成路标，不仅因分支未访问就改道。",
+    "problem": "检验更严格的无进展触发和路线约束是否避免 P1 式偏离。",
+    "parent_diff": "原始父节点是 B0，而不是 P1。替换恢复段：两次无进展门槛、保留路标顺序、恢复后重查当前指令。",
+    "flow": [
+      "观察动作结果与当前指令路标",
+      "两次无位移或重复视野才触发恢复",
+      "尝试到同一路标的新路径，或返回已确认路线阶段",
+      "获取新观察并重查当前指令，不跳过路标顺序"
+    ],
+    "signature": {
+      "parent": "B0",
+      "prompt": "76368997e2ee898c96ca9020641df7f33943abcda6b88138f9b20b676e3ffa0f",
+      "condition": null,
+      "modules": [
+        [
+          "memory-plugin.mjs",
+          "7769de27563e3fe3e17dffa2429f9abee2c84fcccc9825346f6b7bb83504dfe7"
+        ],
+        [
+          "habitat/native-trial.mjs",
+          "dfd0c239e812d2e9a8d36dfd3013b17922512f53ec5e71d102ebb9e692b06618"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "75d1fc7ec8a8a4061bacf1532bd80b5a8e5fff733b94606327a3ce747da0aaa4"
+        ],
+        [
+          "habitat/memory-remote-plugin.mjs",
+          "ddc06914d9f692ec7fe59560d405054726c4e5e5efbb5ca00afa1dcf8a6bab80"
+        ],
+        [
+          "habitat/suite_env.py",
+          "ece1d758d4c358998159b4741a2d9f0fef1320927c22d5666a8e156e15e9594c"
+        ],
+        [
+          "habitat/backend.py",
+          "2ef1a74a50df895215de0d46f1203b863ed93181a7a29955c242410750f159b3"
+        ],
+        [
+          "habitat/runtime_contract.py",
+          "b7ce3cb80e15a487a6f507bf3cd28f80d901e17fd12c374486b9ec6839f8b1f6"
+        ],
+        [
+          "habitat/batch_worker.py",
+          "b8537b4b9db9748f171a19a0ae49f955d9bf97f7837dc0738d48cc97fba1c24e"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/prompt-authoring-a2/hypothesis.json",
+        "sha256": "44ef4b70272d2fa10c2842c9019ba364fa078faf67646e6f61a0cc898990d0ec"
+      },
+      {
+        "path": "native-source/source/playground/benchmark/navigation/prompts/P2-route-recovery.md",
+        "archive_path": "control/habitat/prompt-authoring-a2/source.tgz",
+        "sha256": "76368997e2ee898c96ca9020641df7f33943abcda6b88138f9b20b676e3ffa0f"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676634+00:00"
+  },
+  "B0-local-v1": {
+    "title": "把 B0 固定为本地套件基线",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "在冻结任务、模型、预算和本地条件下获得 R2R/RxR 分项测量。",
+    "parent_diff": "提示词保持 B0；变化是本地执行条件、源码/任务绑定和正式准入，不是新导航算法。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "memory-plugin.mjs",
+          "7769de27563e3fe3e17dffa2429f9abee2c84fcccc9825346f6b7bb83504dfe7"
+        ],
+        [
+          "habitat/native-trial.mjs",
+          "dfd0c239e812d2e9a8d36dfd3013b17922512f53ec5e71d102ebb9e692b06618"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "f94b727f168933f67da31fff7c565448daff028ee36abc9e6fd7cd995902b255"
+        ],
+        [
+          "habitat/memory-remote-plugin.mjs",
+          "ddc06914d9f692ec7fe59560d405054726c4e5e5efbb5ca00afa1dcf8a6bab80"
+        ],
+        [
+          "habitat/suite_env.py",
+          "ece1d758d4c358998159b4741a2d9f0fef1320927c22d5666a8e156e15e9594c"
+        ],
+        [
+          "habitat/backend.py",
+          "2ef1a74a50df895215de0d46f1203b863ed93181a7a29955c242410750f159b3"
+        ],
+        [
+          "habitat/runtime_contract.py",
+          "b7ce3cb80e15a487a6f507bf3cd28f80d901e17fd12c374486b9ec6839f8b1f6"
+        ],
+        [
+          "habitat/batch_worker.py",
+          "f10591efdef1cfbf55c5b941fdc57a66c60d64e11679790dba5e55afb6f00437"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-b0-v1/freeze-receipt.json",
+        "sha256": "3cdb017fcd6b74bb308617972dfdba14f5d858aa0037bb838803db44c9b0020c"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676668+00:00"
+  },
+  "P3-execution-terminal": {
+    "title": "把执行与终止接口写成明确约束",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 明确要求同一轮真实执行；计划或口头到达不能结束任务。有预算且目标未解决时继续行动，完成或耗尽预算均调用声明的终止接口并核对释放。",
+    "problem": "检验能否减少行动前结束文本轮次、或没有 STOP 的提前结束。",
+    "parent_diff": "相对 B0-local-v1 加入一个执行/终止段；不修改路线策略。收益按完整 DEV 对照解释，服务错误混杂另列。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "B0-local-v1",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/prompt-authoring-a3/hypothesis.json",
+        "sha256": "cf20ebc2e662905a70c0387a66aa46621e9c76dc30ad5a73f1502129ba6b78d8"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a3/freeze-receipt.json",
+        "sha256": "6cc54ed76e207ce7fde9267ca445099298a8d4474386f4c7bc424e2a34401583"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a3/P3-execution-terminal.md",
+        "sha256": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a3/P3-execution-terminal.md",
+        "sha256": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676797+00:00"
+  },
+  "P3-local-v1": {
+    "title": "固定 P3，验证跨 VLN 选择集表现",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 复用 P3 的即时执行和明确终止要求。",
+    "problem": "把开发阶段保留的假设放到原始 R2R 与 RxR 选择集，检查两个模型能否同时受益。",
+    "parent_diff": "相对真实父节点 P3-execution-terminal，提示词不变；增加冻结选择集验证。测评对照是 B0-local-v1，不是父节点开发数据。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "P3-execution-terminal",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/p3-selection-v1/freeze-receipt.json",
+        "sha256": "f42d94d8de5a3b89ad62ef29b2d1639bcf5618e5f113a5f307284fca15df3c51"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a3/decision.json",
+        "sha256": "ebe95d43255eaecaae5fccf2899fe0e425d9afd8272b9d5dde74759421870922"
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a3/P3-execution-terminal.md",
+        "sha256": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf"
+      },
+      {
+        "path": "control/habitat/p3-rxr-selection-v1/freeze-receipt.json",
+        "sha256": "73b59eba60f187dff6aa3f46a75cf9f79d98cef496de7e21f506f56048ce942f"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676950+00:00",
+    "comparison_scopes": [
+      {
+        "suite": "R2R-CE",
+        "split": "selection",
+        "control": "B0-local-v1",
+        "binding_source": "control/habitat/p3-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      },
+      {
+        "suite": "RxR-CE",
+        "split": "selection",
+        "control": "B0-local-v1",
+        "binding_source": "control/habitat/p3-rxr-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      }
+    ]
+  },
+  "B0-local-objectnav-v1": {
+    "title": "ObjectNav 完整目标目录与准入绑定",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "在原始 ObjectNav DEV8/selection4 范围运行两种模型，保留对象搜索的停止语义。",
+    "parent_diff": "相对 B0-local-v1 保持 B0 提示词，suite_env/freeze 增加 ObjectNav 用途门禁、完整目标目录及冻结条件核对；不能与 VLN 成功率相减。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "habitat/freeze.py",
+          "3c8ef15096cba5f4df705adb05857c6d8c0d9f1db808d3f0a89189cd0818ecfd"
+        ],
+        [
+          "habitat/suite_env.py",
+          "b19636663de830317c6252932c738ffd08e5f5d3eeb90db40d516f54ca1d22fa"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-objectnav-b0-v1/freeze-receipt.json",
+        "sha256": "6700bf3eb8de50d16cd67cc44dcf5c32419fd03748c4d15c1f01d0c796d04d9c"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.676987+00:00"
+  },
+  "B0-ovon-native-a1-r2": {
+    "title": "OVON 原生任务适配检查",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "先在两个模型各自的首个原始 DEV 任务验证真实原生调度和执行证据。",
+    "parent_diff": "相对 ObjectNav 基线未改变提示词或封存执行源码；切换为 OVON 适配任务，未计分观察不替代完整基线。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-objectnav-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": null,
+      "modules": [
+        [
+          "habitat/native-trial.mjs",
+          "dfd0c239e812d2e9a8d36dfd3013b17922512f53ec5e71d102ebb9e692b06618"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "f94b727f168933f67da31fff7c565448daff028ee36abc9e6fd7cd995902b255"
+        ],
+        [
+          "habitat/suite_env.py",
+          "b19636663de830317c6252932c738ffd08e5f5d3eeb90db40d516f54ca1d22fa"
+        ],
+        [
+          "habitat/evaluator.py",
+          "d7d7ca19a20e8cc6de53b8e7de8b1d4ba6c30e5317320398a5ce8ffe720d613f"
+        ],
+        [
+          "habitat/freeze.py",
+          "3c8ef15096cba5f4df705adb05857c6d8c0d9f1db808d3f0a89189cd0818ecfd"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-objectnav-b0-v1/freeze-receipt.json",
+        "sha256": "6700bf3eb8de50d16cd67cc44dcf5c32419fd03748c4d15c1f01d0c796d04d9c"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677026+00:00"
+  },
+  "B0-local-ovon-v1": {
+    "title": "OVON 开放词汇条件冻结",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "在 OVON DEV16/selection8 原始范围建立可审计的本地基线。",
+    "parent_diff": "相对 ObjectNav 源码绑定开放词汇套件、派生 RGBD 声明与真实原始读回；仍使用 B0 提示词，不声称跨套件算法收益。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-objectnav-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "habitat/freeze.py",
+          "486bb94ef3fbcfbb756fceb74791fcce1baadb40b75c0069207140d94ae1d641"
+        ],
+        [
+          "habitat/suite_env.py",
+          "aa1ca8cbd28a68513405ff0af1865ebad4658a29a319590620c441540bac6df0"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-ovon-b0-v1/freeze-receipt.json",
+        "sha256": "ebf615bbb672c59c162989dd5fffed35f8f67ca4e512faeda06d06cd9470d749"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677070+00:00"
+  },
+  "M1-measured-action-feedback": {
+    "title": "把动作请求与测量结果分开反馈",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 新模块返回实际执行基础动作数对应的名义运动量，以及公开估计位姿的净位移和最短净旋转；跟踪断裂、来源或序列异常明确返回缺失。",
+    "problem": "检验显式无进展反馈能否减少重复动作并提高 ObjectNav 成功率。",
+    "parent_diff": "相对 B0-local-objectnav-v1 新增 action_feedback.py，最小集成到 backend/plugin/setup；B0 提示词不变。净位移不是路程，整圈旋转可能净角度为零。",
+    "flow": [
+      "读取动作前与每个已执行基础动作后的公开估计位姿",
+      "实际执行数量 × 冻结尺度得到名义运动",
+      "计算净位移/最短净旋转；跟踪断裂返回明确缺失",
+      "反馈给原 B0 决策，不加入新的运动策略"
+    ],
+    "signature": {
+      "parent": "B0-local-objectnav-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "habitat/action_feedback.py",
+          "4afcf8e1127fbc7a6dd3c77fbc75905f80927750f617e2868ea8ca06bee844b6"
+        ],
+        [
+          "habitat/backend.py",
+          "ed8bdc0d049ef4488f53408a53f1f11f2c9cb542d5abb6cfe481b0661566828d"
+        ],
+        [
+          "habitat/plugin.mjs",
+          "348345b545a340964350bd93630943cb0e4deed57c04c1eedaa3807ae9b2210e"
+        ],
+        [
+          "habitat/trial_setup.py",
+          "4a640ef10ddc110bebed0d88bb1fadd855f9930e1e6aae9f22b46016554a77ed"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/action-feedback-m1/hypothesis.json",
+        "sha256": "1b3eeb82711fd5107a17fcc5df37301451335ea29ed0eaf69358e05d1d833970"
+      },
+      {
+        "path": "control/habitat/action-feedback-m1/freeze-receipt.json",
+        "sha256": "f1cc44cc413eb5dd120c57d54e244770491db3623590b66c9399e22839cf736a"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677134+00:00"
+  },
+  "B0-local-goat-v1": {
+    "title": "GOAT 原始序列与多模态输入冻结",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "按原始子目标序列和完整分母评估多目标导航。",
+    "parent_diff": "相对 OVON 技术父节点增加完整 GOAT 目录、原始文字/图像输入与序列终止门禁；仍用 B0。不能把新增套件绑定称为算法提升。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-ovon-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "habitat/freeze.py",
+          "2d2fd51d631cae586c4e4a46b1438bb7c58aa0cca2ed4fec779310a2b91b558d"
+        ],
+        [
+          "habitat/suite_env.py",
+          "94a2f3a67c19518fc8f8dbc2fd5b8545d591acabe3cd13f337324b7dd1313b71"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-goat-b0-v1/freeze-receipt.json",
+        "sha256": "cd82c827e03a693aba33a5a65e39fbe4cb1c48677aa1af22d6b5adaa3b22c511"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677186+00:00"
+  },
+  "B0-local-eqa-v1": {
+    "title": "EQA 问题与回答词表冻结",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "在原始 DEV8/selection4 问题与预算下测量导航问答。",
+    "parent_diff": "相对 OVON 技术父节点增加 EQA 词表、问题、答案接口和冻结校验；保持 B0 提示词。严格条件下准入前失败仍留在原分母。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-ovon-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": [
+        [
+          "habitat/freeze.py",
+          "2d2fd51d631cae586c4e4a46b1438bb7c58aa0cca2ed4fec779310a2b91b558d"
+        ],
+        [
+          "habitat/suite_env.py",
+          "94a2f3a67c19518fc8f8dbc2fd5b8545d591acabe3cd13f337324b7dd1313b71"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/local-eqa-b0-v1/freeze-receipt.json",
+        "sha256": "9a31901ccf91789e75aa5c48d04c75f8cf9207a38d5561b840e6ccb964d785d7"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677236+00:00"
+  },
+  "EQA-aux-distance-authoring-v1": {
+    "title": "显式容许辅助距离缺失的 EQA 诊断",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "确认辅助测地距离不可用时，任务能否在单独条件下执行，且保留缺失标记。",
+    "parent_diff": "相对 B0-local-eqa-v1 只对 EQA 采用新的 nullable 辅助距离条件；不更改起点、目标、问题或答案语义。它与原严格条件不可直接计算提升。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "B0-local-eqa-v1",
+      "prompt": null,
+      "condition": {
+        "condition_id": "navigation-local-eqa-aux-distance-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets",
+        "eqa_aux_distance_policy": "unreachable_geodesic_is_missing_v1"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/eqa-aux-distance-a1/decision.json",
+        "sha256": "44cc4ad95d223e52d423b42faf4bee2e926ca0902cc8d16ba6d22b5fc3d4e46a"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677270+00:00"
+  },
+  "M2-keyframes-dev4-v2": {
+    "title": "有界关键帧回退重定位",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 RGBD ORB/PnP 对最新锚点失败后，最多尝试三个较旧锚点；仅保留最多八个已接受关键帧，保持原深度/运动门禁，互相冲突的合格位姿仍拒绝。",
+    "problem": "诊断关键帧是否减少估计位姿丢失，并检查姿态精度不退化。",
+    "parent_diff": "父节点为 B0-local-objectnav-v1，修改 odometry 及显式 v2 集成；新鲜对照臂为 B0-M2-dev4-control-v1。观察条件改变，首四 DEV 诊断不是正式同条件升级验证。",
+    "flow": [
+      "RGBD 特征首先匹配最新锚点",
+      "失败后最多尝试三个较旧已接受关键帧",
+      "检查深度、PnP/运动门限及多锚点位姿冲突",
+      "接受可信估计并维护最多八帧，否则明确失败；供记忆/动作使用"
+    ],
+    "signature": {
+      "parent": "B0-local-objectnav-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-rgbd-keyframes-v2-dev4",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets",
+        "estimated_pose_source": "estimated_rgbd_orb_pnp_keyframes_v2",
+        "observation_revision": "boundedacceptedkeyframes-v2"
+      },
+      "modules": [
+        [
+          "native-source/source/playground/benchmark/navigation/habitat/odometry.py",
+          "bfb4f54e5d2b729ed3fca85bbc7aca4dc4e93d6a79128fb012def751d931c683"
+        ],
+        [
+          "native-source/source/playground/benchmark/navigation/habitat/backend.py",
+          "05ee6ccfbfe6455061842a191ce3060ed73211f0d41d17cc946ed7952ed6f805"
+        ],
+        [
+          "native-source/source/playground/benchmark/navigation/habitat/trial_setup.py",
+          "679a031ee214898205d7b2fc3b2f6b6ee7a5472a4008af0f36facbe201daa21d"
+        ],
+        [
+          "native-source/source/playground/benchmark/navigation/habitat/plugin.mjs",
+          "364f1796ea1a89d95281292be9ac7d78130a2d883aa33bffb149e99a3bca8615"
+        ],
+        [
+          "native-source/source/playground/benchmark/navigation/memory-plugin.mjs",
+          "b6f2d7a516099aa3e344bdf4e3f26fbc7328cb5e77edd24e43c25fab5b4b8ce1"
+        ],
+        [
+          "memory-source/control/memory/socket_gateway.py",
+          "b700ac919677b6dc7a5aa57b1f6370edee91b39796d35424cbcbd0167917b816"
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "path": "control/habitat/odometry-relocalization-m2/experiment-a1/hypothesis.json",
+        "sha256": "78c2859827210bfe2dd0cdc18004c03b65999b7a7cff04c6ace6e17528c83fa4"
+      },
+      {
+        "path": "control/habitat/odometry-relocalization-m2/experiment-a1/freeze-receipt.json",
+        "sha256": "9c338f6cb091a39aa5fb88fc2fe01454501f3324d83f887756b1f16d11156754"
+      },
+      {
+        "path": "control/habitat/odometry-relocalization-m2/experiment-a1/decision.json",
+        "sha256": "7fa0725d2367b55cb807e783f77de1b9f216bdbe3516907101c4b2d6a395a392"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677380+00:00"
+  },
+  "EQA-aux-distance-supplemental-v1": {
+    "title": "补充条件下完成 EQA 分项测量",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。",
+    "problem": "在明确的辅助距离可缺失条件下覆盖全部原始 DEV8/selection4，并分别记录回答准确率与距离覆盖。",
+    "parent_diff": "相对 authoring 诊断保持该条件与 B0 提示词，扩展到完整原始任务集；不回填、替代或追认严格 B0 准入失败。",
+    "flow": [
+      "读取任务与当前允许观察",
+      "更新路线状态，按需检索记忆并核对图像",
+      "执行短动作，比较反馈与实际进展",
+      "证据满足时调用 STOP / 子目标停止 / ANSWER，由外部评估器评分"
+    ],
+    "signature": {
+      "parent": "EQA-aux-distance-authoring-v1",
+      "prompt": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "condition": {
+        "condition_id": "navigation-local-eqa-aux-distance-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets",
+        "eqa_aux_distance_policy": "unreachable_geodesic_is_missing_v1"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/eqa-aux-distance-a1/supplemental-v1/freeze-receipt.json",
+        "sha256": "8e6e875bd15d938dda8d13a5b855975182c65a14feba4a8714182b730fd1a8e9"
+      },
+      {
+        "path": "control/habitat/eqa-aux-distance-a1/decision.json",
+        "sha256": "44cc4ad95d223e52d423b42faf4bee2e926ca0902cc8d16ba6d22b5fc3d4e46a"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677441+00:00"
+  },
+  "G1-episode-relative-memory-v1": {
+    "title": "G1 原生会话的记忆工具可见性",
+    "concept": "目标是把单回合相对坐标记忆接入原生 Lightwheel 任务：先验证运行时工具可见，再允许任务通过记忆接口记录/检索观察，最后按原协议释放。",
+    "problem": "确认原生模型会话能实际调用工具，而非仅有侧车初始化。",
+    "parent_diff": "没有原始父节点，独立诊断根。已发生原生任务执行，但模型可见记忆工具缺失；任务执行证据不能当作记忆集成已准入。",
+    "flow": [
+      "检查组合、权限与 actor 环境",
+      "初始化记忆并验证传输/会话工具可见性",
+      "仅通过准入后调度原生任务",
+      "保留执行与释放回执，失败不计成功"
+    ],
+    "signature": {
+      "parent": null,
+      "prompt": null,
+      "condition": null,
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/g1/lightwheel-memory-native-a1/recovery-a2/closure.json",
+        "sha256": "70734a354fafee2a46c48b0f025027e12328d42509386d3ca533ca9279a1cdae"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677481+00:00"
+  },
+  "G1-episode-memory-v2-public-permissions-a4": {
+    "title": "G1 公开模块权限与 actor 传输诊断",
+    "concept": "先校验组合和 actor 用户的模块可读性，再初始化记忆、建立传输并读取原生会话可见性回执；通过后才允许原生任务调度。",
+    "problem": "区分权限可读、记忆初始化与会话传输三个独立关口。",
+    "parent_diff": "源记录没有父节点，保留独立诊断根。组合/可读性通过，但 actor 记忆传输失败；两个任务在原生调度前终态，不是等待中的导航成功。",
+    "flow": [
+      "检查组合、权限与 actor 环境",
+      "初始化记忆并验证传输/会话工具可见性",
+      "仅通过准入后调度原生任务",
+      "保留执行与释放回执，失败不计成功"
+    ],
+    "signature": {
+      "parent": null,
+      "prompt": null,
+      "condition": null,
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/g1/lightwheel-memory-native-a4/recovery/closure.json",
+        "sha256": "0b6b8bb40f6aaa9785e5dbef06b3dc256b56b511ab15cb9f2c55b33be5dbe008"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677514+00:00"
+  },
+  "P3-local-objectnav-v1": {
+    "title": "ObjectNav 选择集上的 P3 验证",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 使用已经冻结的 P3 执行/终止段。",
+    "problem": "在全部原始 ObjectNav selection 任务上检验即时执行和明确终止是否有收益。",
+    "parent_diff": "相对真实父节点 B0-local-objectnav-v1，只替换为已冻结 P3 提示词；保留此套件原始输入、预算与条件。不能将其他套件的正结果转移到这里。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "B0-local-objectnav-v1",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/p3-objectnav-selection-v1/freeze-receipt.json",
+        "sha256": "ce7ed8b0e9eff56c06950fb387cee66048fdf639ed053df3219c9a742a8cdd90"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677549+00:00",
+    "comparison_scopes": [
+      {
+        "suite": "HM3D ObjectNav",
+        "split": "selection",
+        "control": "B0-local-objectnav-v1",
+        "binding_source": "control/habitat/p3-objectnav-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      }
+    ]
+  },
+  "P3-local-ovon-v1": {
+    "title": "OVON 选择集上的 P3 验证",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 使用已经冻结的 P3 执行/终止段。",
+    "problem": "在全部原始 OVON selection 任务上检验即时执行和明确终止是否有收益。",
+    "parent_diff": "相对真实父节点 B0-local-ovon-v1，只替换为已冻结 P3 提示词；保留此套件原始输入、预算与条件。不能将其他套件的正结果转移到这里。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "B0-local-ovon-v1",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/p3-ovon-selection-v1/freeze-receipt.json",
+        "sha256": "8bf2a43650df4b0ca8b83641e776736caab6387ee6da69cacf989da68302dc27"
+      },
+      {
+        "path": "control/habitat/p3-ovon-selection-v1/pairing-proof.json",
+        "sha256": "e2e1b208407ae922bb380614ad2023b709740295e8a74c73786534d5e5963583"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677603+00:00",
+    "comparison_scopes": [
+      {
+        "suite": "HM3D-OVON",
+        "split": "selection",
+        "control": "B0-local-ovon-v1",
+        "binding_source": "control/habitat/p3-ovon-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      }
+    ]
+  },
+  "P3-local-goat-v1": {
+    "title": "GOAT 选择集上的 P3 验证",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 使用已经冻结的 P3 执行/终止段。",
+    "problem": "在全部原始 GOAT selection 任务上检验即时执行和明确终止是否有收益。",
+    "parent_diff": "相对真实父节点 B0-local-goat-v1，只替换为已冻结 P3 提示词；保留此套件原始输入、预算与条件。不能将其他套件的正结果转移到这里。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "B0-local-goat-v1",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/p3-goat-selection-v1/freeze-receipt.json",
+        "sha256": "49dcc5ffe0c06944f92509b408154d9bdc760bd709250fae66f2327104313a82"
+      },
+      {
+        "path": "control/habitat/p3-goat-selection-v1/pairing-proof.json",
+        "sha256": "e8c88225bee965cc28efb469830d25b6623213b098002a664828959be8ab5bd0"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677661+00:00",
+    "comparison_scopes": [
+      {
+        "suite": "GOAT",
+        "split": "selection",
+        "control": "B0-local-goat-v1",
+        "binding_source": "control/habitat/p3-goat-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      }
+    ]
+  },
+  "P3-local-eqa-v1": {
+    "title": "EQA 选择集上的 P3 验证",
+    "concept": "以当前图像、深度和允许的身体状态为输入，维护简短目标/路线状态；必要时检索带时间和不确定性的空间记忆，用新观察核对，再执行短距离动作。 使用已经冻结的 P3 执行/终止段。",
+    "problem": "在全部原始 EQA selection 任务上检验即时执行和明确终止是否有收益。",
+    "parent_diff": "相对真实父节点 B0-local-eqa-v1，只替换为已冻结 P3 提示词；保留此套件原始输入、预算与条件。不能将其他套件的正结果转移到这里。",
+    "flow": [
+      "读取任务与可行动观察",
+      "目标未解决且有预算时在本轮执行动作",
+      "当前证据满足目标或预算耗尽时调用声明终止接口",
+      "核对终态与释放，失败不表述为成功"
+    ],
+    "signature": {
+      "parent": "B0-local-eqa-v1",
+      "prompt": "fe437a6ee16877d7d19304cc403c15e5081ba555b200f568c53c6609fb6e62bf",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/p3-eqa-selection-v1/freeze-receipt.json",
+        "sha256": "8723a32d0c0e0b36e1c63a57887e5cd1e0a078335b2332a94909b237096ae2bf"
+      },
+      {
+        "path": "control/habitat/p3-eqa-selection-v1/pairing-proof.json",
+        "sha256": "0718138783f5f7e7c4376ae1de1390a5bf55a4ebd0d6c2cb8ea1b9d74b960d73"
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:03:30.677716+00:00",
+    "comparison_scopes": [
+      {
+        "suite": "MP3D-EQA",
+        "split": "selection",
+        "control": "B0-local-eqa-v1",
+        "binding_source": "control/habitat/p3-eqa-selection-v1/freeze-receipt.json",
+        "condition": "navigation-local-frozen-v1",
+        "basis": "Reviewed full original cohort freeze; same model/task/budgets and non-prompt bindings.",
+        "same_condition": true
+      }
+    ]
+  },
+  "P4-terminal-only": {
+    "title": "仅保留终止接口要求的消融验证",
+    "concept": "继续使用 B0 的观察、工作状态、记忆检索与路线策略，只明确终止协议：当前证据达到停止条件后调用 STOP、子目标停止或 ANSWER，核对返回状态；接口仍活跃时任务仍未结束。",
+    "problem": "区分 P3 的两个成分：终止指导本身能否修复缺少物理 STOP，而不加入即时执行或持续行动要求。",
+    "parent_diff": "真实父节点为 B0-local-v1。在 B0 工作状态段之前插入一个共享终止段；原 B0 内容顺序和字节保留。P3 是消融动机，不是原始父节点。",
+    "flow": [
+      "按原 B0 观察、记忆和路线策略行动",
+      "证据达到停止条件时调用声明终止动作",
+      "读取返回状态，仍活跃则保持未解决",
+      "仅根据允许证据与真实终态报告结果"
+    ],
+    "signature": {
+      "parent": "B0-local-v1",
+      "prompt": "5e1a7872d7e6e951bdcf73a758fcb354962c8812c6186150d20e15a6a0ab83cc",
+      "condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "modules": []
+    },
+    "sources": [
+      {
+        "path": "control/habitat/prompt-authoring-a4/hypothesis.json",
+        "sha256": "7e4cdbd93da63cbf89e574022dee3db0b9553c6ce41d491947350fae0c6ceff3",
+        "bytes": 5710
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a4/freeze-receipt.json",
+        "sha256": "7993cdaee78df6361d91f1ecc7fc06d37a0a226dafa43d9deb8f80d2770caeff",
+        "bytes": 1245
+      },
+      {
+        "path": "control/habitat/prompt-authoring-a4/P4-terminal-only.md",
+        "sha256": "5e1a7872d7e6e951bdcf73a758fcb354962c8812c6186150d20e15a6a0ab83cc",
+        "bytes": 3211
+      }
+    ],
+    "reviewed_at": "2026-09-18T11:09:37.506577+00:00"
+  }
+}

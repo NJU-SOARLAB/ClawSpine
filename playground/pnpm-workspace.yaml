@@ -1,0 +1,30 @@
+packages:
+  - packages/*
+
+# rclnodejs is an optional native production peer; portable CI uses RosPort fakes.
+autoInstallPeers: false
+strictPeerDependencies: false
+
+# Published package manifests keep installable semver dependencies. Local
+# Submodule development resolves them to the parent ClawSpine tree.
+overrides:
+  '@clawspine/core': 'link:../packages/core'
+  '@clawspine/dsh-domain-tools': 'link:../packages/dsh-domain-tools'
+  '@clawspine/dsh-runtime': 'link:../packages/dsh-runtime'
+  '@clawspine/hr-manipulation': 'link:../packages/hr-manipulation'
+  '@clawspine/mission-operator': 'link:../packages/mission-operator'
+
+catalog:
+  '@types/node': 24.3.0
+  typescript: 5.9.3
+  vitest: 3.2.4
+
+allowBuilds:
+  # The pinned TypeScript/test toolchain needs esbuild's platform binary on a
+  # fresh Linux worker; don't depend on the developer's prewarmed node_modules.
+  esbuild: true
+  # Portable workspace verification uses the explicit fake platform and never
+  # executes native ROS install hooks. The isolated Isaac profile must opt in,
+  # rebuild after sourcing ROS, and probe rclnodejs before boot.
+  es5-ext: false
+  rclnodejs: false

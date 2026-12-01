@@ -1,0 +1,638 @@
+{
+  "snapshot_id": "snapshot-79382caacb81c31b92d1",
+  "captured_at": "2026-09-18T07:03:09.728Z",
+  "source": "read-only /api/snapshot",
+  "candidates": [
+    {
+      "candidate_id": "M1-measured-action-feedback",
+      "generation": 1,
+      "module_bindings": [
+        {
+          "module": "habitat/action_feedback.py",
+          "archive_path": "control/habitat/action-feedback-m1/release/source-overlay.tgz",
+          "archive_member": "native-source/source/playground/benchmark/navigation/habitat/action_feedback.py",
+          "sha256": "4afcf8e1127fbc7a6dd3c77fbc75905f80927750f617e2868ea8ca06bee844b6",
+          "bytes": 3807,
+          "verification": "sealed_M1_archive_and_inventory_match"
+        },
+        {
+          "module": "habitat/backend.py",
+          "archive_path": "control/habitat/action-feedback-m1/release/source-overlay.tgz",
+          "archive_member": "native-source/source/playground/benchmark/navigation/habitat/backend.py",
+          "sha256": "ed8bdc0d049ef4488f53408a53f1f11f2c9cb542d5abb6cfe481b0661566828d",
+          "bytes": 21368,
+          "verification": "sealed_M1_archive_and_inventory_match"
+        },
+        {
+          "module": "habitat/plugin.mjs",
+          "archive_path": "control/habitat/action-feedback-m1/release/source-overlay.tgz",
+          "archive_member": "native-source/source/playground/benchmark/navigation/habitat/plugin.mjs",
+          "sha256": "348345b545a340964350bd93630943cb0e4deed57c04c1eedaa3807ae9b2210e",
+          "bytes": 10624,
+          "verification": "sealed_M1_archive_and_inventory_match"
+        },
+        {
+          "module": "habitat/trial_setup.py",
+          "archive_path": "control/habitat/action-feedback-m1/release/source-overlay.tgz",
+          "archive_member": "native-source/source/playground/benchmark/navigation/habitat/trial_setup.py",
+          "sha256": "4a640ef10ddc110bebed0d88bb1fadd855f9930e1e6aae9f22b46016554a77ed",
+          "bytes": 6046,
+          "verification": "sealed_M1_archive_and_inventory_match"
+        }
+      ],
+      "parent_candidate_id": "B0-local-objectnav-v1",
+      "label": "M1 measured action feedback",
+      "cohort": "development_authoring",
+      "benchmark_condition": {
+        "condition_id": "navigation-local-frozen-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets"
+      },
+      "scored": false,
+      "formal_promotion": false,
+      "hypothesis": "Explicit nominal executed motion versus estimated net displacement/shortestnetrotation and explicit unknown will reduce repetition after no-progress and improve ObjectNavsuccess without adding movement policy.",
+      "hypothesis_author": "codex",
+      "decision": "rejected",
+      "decision_author": "codex",
+      "artifact_author": "codex",
+      "adopted_by": null,
+      "adoption_reason": "No claim of navigation gain before all16comparable outcomes; no H/E decision.",
+      "prompt_chars": 2758,
+      "prompt_bytes": 2758,
+      "prompt_tokens": null,
+      "prompt_hash": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "source_inventory": {
+        "sha256": "1e2417a7c7f2c7576651ced7b19d88f633d11ef7d489f4a4fadfeb1dddcbc0ec",
+        "scope": "3changedintegrationfiles+1newfeedbackmodule;allotherObjectNavparentfilesidentical"
+      },
+      "evidence_ids": [
+        "control/habitat/action-feedback-m1/comparison-snapshots/2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a.json",
+        "control/habitat/action-feedback-m1/hypothesis.json",
+        "control/habitat/action-feedback-m1/freeze-receipt.json"
+      ],
+      "formal_baseline_unchanged": true,
+      "artifact_provenance": [
+        {
+          "path": "control/habitat/action-feedback-m1/hypothesis.json",
+          "sha256": "1b3eeb82711fd5107a17fcc5df37301451335ea29ed0eaf69358e05d1d833970",
+          "bytes": 3158
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/freeze-receipt.json",
+          "sha256": "f1cc44cc413eb5dd120c57d54e244770491db3623590b66c9399e22839cf736a",
+          "bytes": 1284
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/release.json",
+          "sha256": "8c7be36569e17212eba26af2fe209d301a7b75c0ca2a8ba037a5dbeba49f9ff0",
+          "bytes": 1012
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/validation.json",
+          "sha256": "845f9c5d84e16b078dba198beca85bb43f2d3af86fffb35dff40087be8523b7a",
+          "bytes": 1145
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/evidence-clarification.json",
+          "sha256": "2395af8aeace16162cfd7ad8353f3a36d064123dc3174b1c5e8cc175d26ca305",
+          "bytes": 559
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/comparison-snapshots/7d783d92f3b7b3916f38203bbf92e4449ee0717a5395a4b0ee7438ee02816c20.json",
+          "sha256": "934ebf8264b0fc68665014b45336527a96ddb819efa3bbba05c2454dd9b046ef",
+          "bytes": 5342
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/comparison-snapshots/7aa60a709260b2900095ccc07c761c7374daf0753de17bd6a1279c45c3ff2500.json",
+          "sha256": "0498047f11cf9867bfe7ac098c4330cdf43d660c7252b54a9d2c5ca447c076b8",
+          "bytes": 5472
+        },
+        {
+          "path": "control/habitat/action-feedback-m1/comparison-snapshots/2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a.json",
+          "sha256": "d40061113e85de74b2f346da057e3a49335469849bbfc4085f79cdae2a94c6da",
+          "bytes": 5396
+        }
+      ],
+      "comparisons": [
+        {
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/7d783d92f3b7b3916f38203bbf92e4449ee0717a5395a4b0ee7438ee02816c20.json",
+          "comparison_at": "2026-09-18T05:24:23.474132+00:00",
+          "comparison_candidate": "M1-measured-action-feedback",
+          "per_model": [
+            {
+              "model": "qwen3.8-flash",
+              "matched_valid_pairs": 2,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 280,
+                "known_tokens": 16308187,
+                "unknown_requests": 4,
+                "coverage": 0.9857142857142858,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 2,
+                "valid": 2,
+                "successes": 0,
+                "mean_spl": null,
+                "requests": 151,
+                "known_tokens": 9027655,
+                "unknown_requests": 4,
+                "coverage": 0.9735099337748344,
+                "usage_final": false,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 122,
+                "feedback_status_counts": {
+                  "estimated": 88,
+                  "unknown": 34
+                }
+              }
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "matched_valid_pairs": 1,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 442,
+                "known_tokens": 23393136,
+                "unknown_requests": 3,
+                "coverage": 0.9932126696832579,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 1,
+                "valid": 1,
+                "successes": 0,
+                "mean_spl": null,
+                "requests": 185,
+                "known_tokens": 9016625,
+                "unknown_requests": 3,
+                "coverage": 0.9837837837837838,
+                "usage_final": false,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 169,
+                "feedback_status_counts": {
+                  "estimated": 47,
+                  "unknown": 122
+                }
+              }
+            }
+          ],
+          "limitations": [
+            "CompleteoriginalObjectNavDEVcohort only; H/E requiresfullselection.",
+            "All16candidate and16control slots retained; partialvalidpair deltas aredescriptive only.",
+            "Provider/native/toolerrors andunknown usage explicit; inflight usage isnotfinal.",
+            "Runtime feedbackpresence ismodule-use evidence, notnavigationgain.",
+            "B0controlswere earlierprospective runs; temporal/providerconfounds remain."
+          ]
+        },
+        {
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/7aa60a709260b2900095ccc07c761c7374daf0753de17bd6a1279c45c3ff2500.json",
+          "comparison_at": "2026-09-18T05:31:49.411852+00:00",
+          "comparison_candidate": "M1-measured-action-feedback",
+          "per_model": [
+            {
+              "model": "qwen3.8-flash",
+              "matched_valid_pairs": 6,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 280,
+                "known_tokens": 16308187,
+                "unknown_requests": 4,
+                "coverage": 0.9857142857142858,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 6,
+                "valid": 6,
+                "successes": 0,
+                "mean_spl": null,
+                "requests": 285,
+                "known_tokens": 17599568,
+                "unknown_requests": 6,
+                "coverage": 0.9789473684210527,
+                "usage_final": false,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 234,
+                "feedback_status_counts": {
+                  "estimated": 132,
+                  "unknown": 102
+                }
+              }
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "matched_valid_pairs": 3,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 442,
+                "known_tokens": 23393136,
+                "unknown_requests": 3,
+                "coverage": 0.9932126696832579,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 3,
+                "valid": 3,
+                "successes": 0,
+                "mean_spl": null,
+                "requests": 373,
+                "known_tokens": 22288251,
+                "unknown_requests": 5,
+                "coverage": 0.9865951742627346,
+                "usage_final": false,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 349,
+                "feedback_status_counts": {
+                  "estimated": 90,
+                  "unknown": 259
+                }
+              }
+            }
+          ],
+          "limitations": [
+            "CompleteoriginalObjectNavDEVcohort only; H/E requiresfullselection.",
+            "All16candidate and16control slots retained; partialvalidpair deltas aredescriptive only.",
+            "Provider/native/toolerrors andunknown usage explicit; inflight usage isnotfinal.",
+            "Runtime feedbackpresence ismodule-use evidence, notnavigationgain.",
+            "B0controlswere earlierprospective runs; temporal/providerconfounds remain."
+          ]
+        },
+        {
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a.json",
+          "comparison_at": "2026-09-18T06:00:44.874540+00:00",
+          "comparison_candidate": "M1-measured-action-feedback",
+          "per_model": [
+            {
+              "model": "qwen3.8-flash",
+              "matched_valid_pairs": 8,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 280,
+                "known_tokens": 16308187,
+                "unknown_requests": 4,
+                "coverage": 0.9857142857142858,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 321,
+                "known_tokens": 21422717,
+                "unknown_requests": 6,
+                "coverage": 0.9813084112149533,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 269,
+                "feedback_status_counts": {
+                  "estimated": 154,
+                  "unknown": 115
+                }
+              }
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "matched_valid_pairs": 8,
+              "descriptive_valid_pair_SR_delta": 0,
+              "descriptive_valid_pair_SPL_delta": 0,
+              "baseline": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 442,
+                "known_tokens": 23393136,
+                "unknown_requests": 3,
+                "coverage": 0.9932126696832579,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 0,
+                "feedback_status_counts": {}
+              },
+              "candidate": {
+                "trials": 8,
+                "finished": 8,
+                "valid": 8,
+                "successes": 0,
+                "mean_spl": 0,
+                "requests": 570,
+                "known_tokens": 35686498,
+                "unknown_requests": 8,
+                "coverage": 0.9859649122807017,
+                "usage_final": true,
+                "cost_known_cny": null,
+                "cost_coverage": 0,
+                "feedback_results": 536,
+                "feedback_status_counts": {
+                  "estimated": 159,
+                  "unknown": 377
+                }
+              }
+            }
+          ],
+          "limitations": [
+            "CompleteoriginalObjectNavDEVcohort only; H/E requiresfullselection.",
+            "All16candidate and16control slots retained; partialvalidpair deltas aredescriptive only.",
+            "Provider/native/toolerrors andunknown usage explicit; inflight usage isnotfinal.",
+            "Runtime feedbackpresence ismodule-use evidence, notnavigationgain.",
+            "B0controlswere earlierprospective runs; temporal/providerconfounds remain."
+          ]
+        }
+      ],
+      "history": [
+        {
+          "event_id": "M1-proposal-1e2417a7c7f2c7576651ced7b19d88f633d11ef7d489f4a4fadfeb1dddcbc0ec",
+          "occurred_at": "2026-09-18T05:04:25.065432+00:00",
+          "decision": "frozen_for_unscored_DEV_comparison",
+          "evidence_ids": [
+            "control/habitat/action-feedback-m1/hypothesis.json",
+            "control/habitat/action-feedback-m1/freeze-receipt.json",
+            "control/habitat/action-feedback-m1/release.json",
+            "control/habitat/action-feedback-m1/validation.json",
+            "control/habitat/action-feedback-m1/evidence-clarification.json"
+          ]
+        },
+        {
+          "event_id": "M1-comparison-7d783d92f3b7b3916f38203bbf92e4449ee0717a5395a4b0ee7438ee02816c20",
+          "occurred_at": "2026-09-18T05:24:23.474132+00:00",
+          "decision": "pending_incomplete_evidence",
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/7d783d92f3b7b3916f38203bbf92e4449ee0717a5395a4b0ee7438ee02816c20.json",
+          "evidence_ids": [
+            "control/habitat/action-feedback-m1/comparison-snapshots/7d783d92f3b7b3916f38203bbf92e4449ee0717a5395a4b0ee7438ee02816c20.json",
+            "control/habitat/action-feedback-m1/hypothesis.json",
+            "control/habitat/action-feedback-m1/freeze-receipt.json"
+          ]
+        },
+        {
+          "event_id": "M1-comparison-7aa60a709260b2900095ccc07c761c7374daf0753de17bd6a1279c45c3ff2500",
+          "occurred_at": "2026-09-18T05:31:49.411852+00:00",
+          "decision": "pending_incomplete_evidence",
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/7aa60a709260b2900095ccc07c761c7374daf0753de17bd6a1279c45c3ff2500.json",
+          "evidence_ids": [
+            "control/habitat/action-feedback-m1/comparison-snapshots/7aa60a709260b2900095ccc07c761c7374daf0753de17bd6a1279c45c3ff2500.json",
+            "control/habitat/action-feedback-m1/hypothesis.json",
+            "control/habitat/action-feedback-m1/freeze-receipt.json"
+          ]
+        },
+        {
+          "event_id": "M1-comparison-2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a",
+          "occurred_at": "2026-09-18T06:00:44.874540+00:00",
+          "decision": "rejected",
+          "comparison_id": "control/habitat/action-feedback-m1/comparison-snapshots/2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a.json",
+          "evidence_ids": [
+            "control/habitat/action-feedback-m1/comparison-snapshots/2682db5909c04bc09f16a8bb37830b0db8a16c87f2e4e0f945c79b7561edfe0a.json",
+            "control/habitat/action-feedback-m1/hypothesis.json",
+            "control/habitat/action-feedback-m1/freeze-receipt.json"
+          ]
+        }
+      ],
+      "updated_at": "2026-09-18T06:00:44.874540+00:00",
+      "decision_at": "2026-09-18T06:00:44.874540+00:00",
+      "decision_reasons": [
+        "16/16 M1trials ended; completepairedcoverage=True.",
+        "SR/SPL nonregression for eachmodel and at leastone strictSRgain required. Feedbackpresence isuseevidence only."
+      ],
+      "per_model": [
+        {
+          "model": "qwen3.8-flash",
+          "matched_valid_pairs": 8,
+          "descriptive_valid_pair_SR_delta": 0,
+          "descriptive_valid_pair_SPL_delta": 0,
+          "baseline": {
+            "trials": 8,
+            "finished": 8,
+            "valid": 8,
+            "successes": 0,
+            "mean_spl": 0,
+            "requests": 280,
+            "known_tokens": 16308187,
+            "unknown_requests": 4,
+            "coverage": 0.9857142857142858,
+            "usage_final": true,
+            "cost_known_cny": null,
+            "cost_coverage": 0,
+            "feedback_results": 0,
+            "feedback_status_counts": {}
+          },
+          "candidate": {
+            "trials": 8,
+            "finished": 8,
+            "valid": 8,
+            "successes": 0,
+            "mean_spl": 0,
+            "requests": 321,
+            "known_tokens": 21422717,
+            "unknown_requests": 6,
+            "coverage": 0.9813084112149533,
+            "usage_final": true,
+            "cost_known_cny": null,
+            "cost_coverage": 0,
+            "feedback_results": 269,
+            "feedback_status_counts": {
+              "estimated": 154,
+              "unknown": 115
+            }
+          }
+        },
+        {
+          "model": "deepseek-v4.1-flash",
+          "matched_valid_pairs": 8,
+          "descriptive_valid_pair_SR_delta": 0,
+          "descriptive_valid_pair_SPL_delta": 0,
+          "baseline": {
+            "trials": 8,
+            "finished": 8,
+            "valid": 8,
+            "successes": 0,
+            "mean_spl": 0,
+            "requests": 442,
+            "known_tokens": 23393136,
+            "unknown_requests": 3,
+            "coverage": 0.9932126696832579,
+            "usage_final": true,
+            "cost_known_cny": null,
+            "cost_coverage": 0,
+            "feedback_results": 0,
+            "feedback_status_counts": {}
+          },
+          "candidate": {
+            "trials": 8,
+            "finished": 8,
+            "valid": 8,
+            "successes": 0,
+            "mean_spl": 0,
+            "requests": 570,
+            "known_tokens": 35686498,
+            "unknown_requests": 8,
+            "coverage": 0.9859649122807017,
+            "usage_final": true,
+            "cost_known_cny": null,
+            "cost_coverage": 0,
+            "feedback_results": 536,
+            "feedback_status_counts": {
+              "estimated": 159,
+              "unknown": 377
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "CompleteoriginalObjectNavDEVcohort only; H/E requiresfullselection.",
+        "All16candidate and16control slots retained; partialvalidpair deltas aredescriptive only.",
+        "Provider/native/toolerrors andunknown usage explicit; inflight usage isnotfinal.",
+        "Runtime feedbackpresence ismodule-use evidence, notnavigationgain.",
+        "B0controlswere earlierprospective runs; temporal/providerconfounds remain."
+      ],
+      "usage_scope": "Billingpublished separately M1-only; B0costs descriptive controls, nevernewusageevents."
+    },
+    {
+      "candidate_id": "EQA-aux-distance-authoring-v1",
+      "generation": 0,
+      "parent_candidate_id": "B0-local-eqa-v1",
+      "label": "EQA auxiliary-distance admission diagnostic",
+      "cohort": "development_authoring",
+      "benchmark_condition": {
+        "condition_id": "navigation-local-eqa-aux-distance-v1",
+        "claim_scope": "local_vln_ce_like",
+        "official_equivalence": false,
+        "runtime_version": "0.3.3",
+        "geometry_policy": "frozen_local_assets",
+        "eqa_aux_distance_policy": "unreachable_geodesic_is_missing_v1"
+      },
+      "scored": false,
+      "formal_promotion": false,
+      "hypothesis": "Permit explicit EQA-only auxiliary geodesic missingness under a distinct condition without changing starts/goals/answer semantics.",
+      "hypothesis_author": "codex",
+      "decision": "retain_for_full_original_supplemental_condition_evaluation",
+      "decision_author": "codex",
+      "artifact_author": "codex",
+      "source_inventory": {
+        "sha256": "35d7d5b2190d1210f468dfb02ea462d1e2f6f7095343689396d2f8f82a7cebd5",
+        "scope": "Frozen isolated EQA-only condition; same original failed task and B0prompt."
+      },
+      "evidence_ids": [
+        "control/habitat/eqa-aux-distance-a1/decision.json"
+      ],
+      "per_model": {
+        "qwen3.8-flash": {
+          "admitted": true,
+          "released": true,
+          "native_status": "timeout",
+          "body_status": "timeout",
+          "primitive_steps": 51,
+          "ANSWER_actions": 0,
+          "answer_accuracy": 0,
+          "distance_to_goal": null,
+          "geodesic_available": false,
+          "bindings_verified": true,
+          "native_requests": 20,
+          "known_native_tokens": 698374,
+          "unknown_usage_requests": 0
+        },
+        "deepseek-v4.1-flash": {
+          "admitted": true,
+          "released": true,
+          "native_status": "completed",
+          "body_status": "answered",
+          "primitive_steps": 140,
+          "ANSWER_actions": 1,
+          "answer_accuracy": 0,
+          "distance_to_goal": null,
+          "geodesic_available": false,
+          "bindings_verified": true,
+          "native_requests": 33,
+          "known_native_tokens": 1514637,
+          "unknown_usage_requests": 0
+        }
+      },
+      "limitations": [
+        "Targeted prior failed DEV unit only; both answer accuracies0. This validates answer-task admission and truthful missing NE, not navigation or answer improvement. New condition cannot be pooled with or used to rescore primary B0."
+      ],
+      "artifact_provenance": [
+        {
+          "path": "control/habitat/eqa-aux-distance-a1/decision.json",
+          "sha256": "44cc4ad95d223e52d423b42faf4bee2e926ca0902cc8d16ba6d22b5fc3d4e46a"
+        }
+      ],
+      "module_bindings": [],
+      "comparisons": [],
+      "history": [
+        {
+          "event_id": "candidate-eqa-aux-admission-35d7d5b2190d1210f468dfb02ea462d1e2f6f7095343689396d2f8f82a7cebd5",
+          "occurred_at": "2026-09-18T06:45:20.366123+00:00",
+          "decision": "retain_for_full_original_supplemental_condition_evaluation",
+          "evidence_ids": [
+            "control/habitat/eqa-aux-distance-a1/decision.json"
+          ]
+        }
+      ],
+      "updated_at": "2026-09-18T06:45:20.366123+00:00"
+    }
+  ]
+}

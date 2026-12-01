@@ -1,0 +1,14 @@
+node_modules/
+dist/
+state/
+*.log
+.env
+.env.*
+*.sqlite*
+*.key
+*api-key*
+__pycache__/
+review/*.png
+.*-render-*/
+.lineage-schema-*/
+.subscription-render-*/

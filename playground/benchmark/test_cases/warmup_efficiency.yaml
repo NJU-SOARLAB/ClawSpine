@@ -1,0 +1,43 @@
+name: warmup_handshake_efficiency
+category: warmup
+description: >
+  Measures the complete warmup handshake time from WebSocket connection to
+  all three agents reporting warmup_ready. Includes tool discovery verification.
+setup:
+  robot_type: any
+  required_tools: []
+  initial_conditions: {}
+steps:
+  # Connect agent P0
+  - action: connect_agent
+    agent_id: safeguard
+    priority: 0
+    timeout_s: 5
+  # Connect agent P1
+  - action: connect_agent
+    agent_id: task
+    priority: 1
+    timeout_s: 5
+  # Connect agent P2
+  - action: connect_agent
+    agent_id: maintenance
+    priority: 2
+    timeout_s: 5
+  # Verify all agents received tool schemas
+  - action: assert_blackboard
+    field: _system.uptime_s
+    expected: 0
+    timeout_s: 1
+metrics:
+  - name: total_warmup_time
+    type: duration
+    max_acceptable_s: 2.0
+    unit: seconds
+  - name: tool_discovery_count
+    type: count
+    expected: 3
+  - name: all_agents_ready
+    type: boolean
+    expected: true
+tags: [warmup, handshake, efficiency]
+repeat: 3

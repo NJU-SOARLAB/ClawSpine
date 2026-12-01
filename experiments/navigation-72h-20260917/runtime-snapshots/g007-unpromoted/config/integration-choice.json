@@ -1,0 +1,40 @@
+{
+  "checkpoint_id": "benchmark-g002-a565a966a81c",
+  "at": "2026-09-20T09:27:35.518224+00:00",
+  "candidate": "A60 common repaired runtime plus existing ordered-route-evidence prompt",
+  "control": "Same A60 common repaired runtime plus existing B0 prompt",
+  "models": [
+    "qwen3.8-flash",
+    "deepseek-v4.1-flash"
+  ],
+  "why": "Test the common generic execution/STOP/ordered-evidence policy on the complete original selection inventory after input repair. Mixed prior DEV outcomes are counterevidence, not proof of broad gain or an automatic prohibition on testing. No favorable benchmark rows chosen.",
+  "all_outcomes": {
+    "path": "control/reviews/review-20260920T085801Z-600916/integration/local-outcome-accounting.json",
+    "sha256": "245d6c40169b162b0c9af47983cfd57b1ee17a8d1c112ddc7892c2e5fc0c00d8"
+  },
+  "counterevidence": [
+    "P3 historical completed-suite regressions rule out treating its favorable DEV rows as a selection winner.",
+    "Route-evidence reference often timed out; a single valid success does not establish benefit. A34 STOP gain failed to replicate at A35.",
+    "Feedback/count bundle navigation no_gain and retention rules preclude its routine incorporation.",
+    "Guided recall single DeepSeek pair remains scoped; content search unmeasured; current execution profile fails full composition. None is included."
+  ],
+  "scientific_claim": "Prospective integrated comparison only, no default/cross-model promotion or measured gain.",
+  "condition": "Retain original per-suite task/evaluator/observation semantics; both arms equal except prompt.",
+  "selection_denominator": 76,
+  "paired_denominator": 152,
+  "executable_trials": 120,
+  "unavailable_g1_paired_rows": 32,
+  "decision_rule": {
+    "control": "contemporaneous accepted integrated parent on same tasks/model/condition/evaluator/observation; B0/P3 historical references only",
+    "keep": "all152 rows valid; no per-suite/model success-count regression and at least one positive group; explicit science decision; no automatic promotion",
+    "missing": "unrun/unavailable/invalid retained; incomplete => inconclusive, no full comparable score",
+    "no_cross_model_or_scope_merge": true,
+    "holdout_tuning": false
+  },
+  "stop_rule": "No scored allocation until source/evaluator/dependency/config identities are verified. No paid retry; current worker readiness measured in registered allocation. Preserve every failure/unrun row and final reserve.",
+  "status": "assembled_prospective_not_admitted",
+  "evaluator_review": {
+    "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/evaluator-code-comparison.json",
+    "sha256": "90de55e1e17a8d0d602648dca1b9d178e25138ee0d0cf3abd1c987e8b4dfc9d0"
+  }
+}

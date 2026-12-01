@@ -1,0 +1,44 @@
+{
+  "at": "2026-09-19T13:22:32.682897+00:00",
+  "source_sha256": "d0166e5d0f77390f1715de13c7f267a7e56c418418a1410bcab356ae5bc2d024",
+  "full_repair_accepted": true,
+  "failed_conditions": [],
+  "default_promoted": false,
+  "evidence": [
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/repair-evidence.json",
+      "sha256": "a344af82f8a4767974f388bdb1b9572936cc495d57e09d3691a2af7b1f263af2"
+    },
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/current-chain.json",
+      "sha256": "04cacc938aaa3b630b11b65314416eca2acf8c3430e6b1f6784f7aa1f334e31a"
+    },
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/first-observation-check.json",
+      "sha256": "dfa950e41e8d6a5e4de0b2845d149fb9d43ee07019ca549a3bd9ea3b826aa64e"
+    },
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/step-evidence.json",
+      "sha256": "b78ef3cffe6fbea4682949e0749e40cd86951ce4c4295f1b822b4e58056215ad"
+    },
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/sensor-coverage-reuse.json",
+      "sha256": "1d0464c5f24a130d281caef617c6f2c98b561e2101eacc0bd696bb5a5f98e5ef"
+    },
+    {
+      "path": "/home/user/develop/ClawSpineVLN72h/navigation-20260917T183002Z/control/habitat/input-reliability-a60/execution-freeze.json",
+      "sha256": "ed484202a33c881d037f68d089e8ded20a879d4466d0ed1f960cdb9136ee1ded"
+    }
+  ],
+  "deployment_conditions": [
+    "exclusive allocation",
+    "one live renderer per GPU with lifetime lease; same-GPU requests queued",
+    "current-worker acquisition and bounded same-state recovery",
+    "fixed instance model and cloud embedding"
+  ],
+  "limits": [
+    "DEV interface and controlled long-session validation; no navigation benchmark gain inferred",
+    "hardware root cause remains unknown; recovery/isolation validated under stated deployment conditions",
+    "same-GPU dual-live renderer capability remains unsupported"
+  ]
+}

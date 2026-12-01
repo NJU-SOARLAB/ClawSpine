@@ -1,0 +1,33 @@
+diff --git a/lib/index.js b/lib/index.js
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -722,10 +722,12 @@
+ 	}
+ 	/** Generic channel registry scoped to the Context reading this service. */
+ 	get rpc() {
+-		const owner = this.ctx;
++		const service = this;
+ 		return {
+-			handle: (channel, handler) => this.register(owner, channel, handler),
+-			intercept: (channel, matches, handler) => this.registerInterceptor(owner, channel, matches, handler)
++			ctx: this.ctx,
++			[Service.tracker]: { property: "ctx", noShadow: true },
++			handle(channel, handler) { return service.register(this.ctx, channel, handler); },
++			intercept(channel, matches, handler) { return service.registerInterceptor(this.ctx, channel, matches, handler); }
+ 		};
+ 	}
+ 	/** Exact Fetch-route registry scoped to the Context reading this service. */
+@@ -868,7 +870,12 @@
+ 				await bridge(req, res, fetchHandler, admission.peer);
+ 			}
+ 		};
+-		return owner.effect(() => owner.webServer.register(route), `client-connection: ${channel} rpc channel`);
++		return owner.effect(() => {
++			const carrier = owner.inject(["webServer"], (webCtx) => {
++				webCtx.effect(() => webCtx.webServer.register(route), `client-connection: ${channel} physical route`);
++			});
++			return () => carrier.dispose();
++		}, `client-connection: ${channel} rpc channel`);
+ 	}
+ 	registerInterceptor(owner, channel, matches, handler) {
+ 		if (channel !== "/api") throw new Error(`connection: invalid shared RPC channel ${JSON.stringify(channel)}`);

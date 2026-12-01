@@ -1,0 +1,32 @@
+{
+  "version": "deepseek-peak-calendar-2026-10-01",
+  "as_of": "2026-10-01",
+  "timezone": "Asia/Shanghai",
+  "covered_years": [2026],
+  "holiday_ranges": [
+    ["2026-01-01", "2026-01-03"],
+    ["2026-02-15", "2026-02-23"],
+    ["2026-04-04", "2026-04-06"],
+    ["2026-05-01", "2026-05-05"],
+    ["2026-06-19", "2026-06-21"],
+    ["2026-09-25", "2026-09-27"],
+    ["2026-10-01", "2026-10-07"]
+  ],
+  "weekend_rule": "Always off-peak, including government-designated make-up working weekends. DeepSeek explicitly defines peak as Monday-Friday and all weekends as off-peak.",
+  "unknown_year_rule": "Outside weekday peak windows, off-peak remains known. Within a weekday peak window, retain both tariffs until the holiday calendar is verified.",
+  "sources": [
+    {
+      "id": "deepseek_peak_holidays_20261001",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "checked_at": "2026-10-01",
+      "fact_summary": "Native API peak is Monday-Friday 09:00-12:00 and 14:00-18:00 Beijing time, excluding Chinese public holidays. Weekends and public holidays are off-peak all day. CNY input/cache/output rates remain 2/0.04/8 peak and 1/0.02/4 off-peak per million tokens."
+    },
+    {
+      "id": "china_public_holidays_2026",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm",
+      "checked_at": "2026-10-01",
+      "published_at": "2025-11-04",
+      "title": "国务院办公厅关于2026年部分节假日安排的通知（国办发明电〔2025〕7号）"
+    }
+  ]
+}

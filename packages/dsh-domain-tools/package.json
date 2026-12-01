@@ -1,0 +1,42 @@
+{
+  "name": "@clawspine/dsh-domain-tools",
+  "version": "0.1.0",
+  "description": "In-process Mission and HR proxy tools for ClawSpine DSH deployments",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./mission-store": {
+      "types": "./dist/mission-store.d.ts",
+      "default": "./dist/mission-store.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "verify": "corepack pnpm@11.7.0 typecheck && corepack pnpm@11.7.0 test && corepack pnpm@11.7.0 build"
+  },
+  "dependencies": {
+    "@clawspine/core": "workspace:*",
+    "@clawspine/dsh-runtime": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "license": "LGPL-3.0-or-later"
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "clawspine.navigation-suite-plan.v1",
+  "status": "preregistered_counts_episodes_not_yet_frozen",
+  "seed": 20260918,
+  "models": [
+    "qwen3.8-flash",
+    "deepseek-v4.1-flash"
+  ],
+  "suites": [
+    {
+      "suite": "R2R-CE",
+      "dev": 16,
+      "selection": 8,
+      "holdout": 16,
+      "wall_seconds": 600,
+      "suite_slug": "r2r_ce"
+    },
+    {
+      "suite": "RxR-CE",
+      "dev": 8,
+      "selection": 4,
+      "holdout": 8,
+      "wall_seconds": 600,
+      "suite_slug": "rxr_ce"
+    },
+    {
+      "suite": "HM3D ObjectNav",
+      "dev": 8,
+      "selection": 4,
+      "holdout": 8,
+      "wall_seconds": 600,
+      "suite_slug": "hm3d_objectnav"
+    },
+    {
+      "suite": "HM3D-OVON",
+      "dev": 16,
+      "selection": 8,
+      "holdout": 16,
+      "wall_seconds": 600,
+      "suite_slug": "hm3d_ovon"
+    },
+    {
+      "suite": "GOAT",
+      "dev": 4,
+      "selection": 2,
+      "holdout": 4,
+      "wall_seconds": 1800,
+      "unit": "complete_sequence",
+      "suite_slug": "goat_bench"
+    },
+    {
+      "suite": "MP3D-EQA",
+      "dev": 8,
+      "selection": 4,
+      "holdout": 8,
+      "wall_seconds": 600,
+      "suite_slug": "mp3d_eqa"
+    },
+    {
+      "suite": "G1 Sonic",
+      "dev": 16,
+      "selection": 8,
+      "holdout": 16,
+      "wall_seconds": 1080,
+      "suite_slug": "g1_sonic"
+    }
+  ],
+  "regression": {
+    "suite": "eb_navigation",
+    "dev": 5,
+    "wall_seconds": 120
+  },
+  "per_model_version": {
+    "dev": 76,
+    "selection": 38,
+    "holdout": 76
+  },
+  "baseline_dev_selection_both_models": 228,
+  "max_holdout_b0_h_e_both_models": 456,
+  "freeze_requirements": [
+    "source_snapshot",
+    "official_annotation_hashes",
+    "episode_ids",
+    "scene_ids",
+    "public_observations",
+    "action_budgets",
+    "whole_sequence_subgoal_denominators",
+    "evaluator_version",
+    "hardware_runtime_admission",
+    "candidate_prompt_and_modules"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "query_only": [
+    "query_layer/"
+  ],
+  "schema_version": 1
+}

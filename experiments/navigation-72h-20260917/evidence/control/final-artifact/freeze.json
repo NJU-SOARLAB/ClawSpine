@@ -1,0 +1,254 @@
+{
+  "schema": "benchmark.final-artifact-freeze.v1",
+  "at": "2026-09-20T14:23:43.952329+00:00",
+  "transition_digest": "03ecc926b56e70975a93c4e17bc864985dbc969a8e5c5c9affb244344bb3e3ce",
+  "review_id": "review-20260920T142100Z-e9660e",
+  "status": "FROZEN",
+  "obligation": "stage:final-artifact-freeze",
+  "due_at": "2026-09-20T14:30:02.152112+00:00",
+  "deadline": "2026-09-20T18:30:02.152112+00:00",
+  "final_reserve_seconds": 7200,
+  "preparation": {
+    "path": "control/final-artifact/preparation-20260920T140440Z/manifest.json",
+    "sha256": "4122906e1fe0be3f00cfa9dbaa7f3a2fd8aa5d494619fc61d20152b4b18934a9"
+  },
+  "authorization": {
+    "path": "control/reviews/review-20260920T142100Z-e9660e/oversight-task.json",
+    "sha256": "20ba24d100cb1ee887184418f778b6dbc38a3aaa6f938adcb575cc5a75293e95"
+  },
+  "parent_checkpoint": "benchmark-g007-43abfbf5fd2e",
+  "parent_freeze": {
+    "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/freeze.json",
+    "sha256": "7ddb05b1f7364aa771dde5757af20232a36b5781146274d04c398e908340e8e3"
+  },
+  "parent_decision": {
+    "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/decision.json",
+    "sha256": "0f387c9b942c0455616fd0d1cac3889861056a07e730c359dbff20ee4c55b414"
+  },
+  "artifacts": {
+    "control": {
+      "status": "integrated_frozen",
+      "candidate_id": "benchmark-g007-control-registry-r4-20260920T131200Z",
+      "models": [
+        "qwen3.8-flash",
+        "deepseek-v4.1-flash"
+      ],
+      "native_candidate_sha256": "6d72fac261e614912277e32f24384b057d20a4b173131449ea56e501d6e4fa23",
+      "files": [
+        {
+          "role": "source",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/scored-source-v3.tgz",
+          "sha256": "3d82e5e2f25d19c3007f8652adecb01fd65a38f7b4802132248d15826a11ad2d"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-runtime.tgz",
+          "sha256": "e46a780e8906638e5dfa2755cb0e8ca2d0baf08a3c76512748facb1747d1cf32"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-sdk-overlay.tgz",
+          "sha256": "2409e2ab045ca7e78c3653af30c5ffe7f55fc930f199f6dea702a9b8cc1fc01b"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/memory-base.tgz",
+          "sha256": "39cd39ba7bbedaae58a80803b02265b719a4f72d8cde9c76531e2b58effede9c"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration-v4/pinned-python-dependencies.tar",
+          "sha256": "9fe11ace9a9863043c221d670da7b9738d904946f6e5930e267060fda77b7e9e"
+        },
+        {
+          "role": "prompt",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/control-prompt.md",
+          "sha256": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171"
+        },
+        {
+          "role": "runtime",
+          "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/runtime-bindings.json",
+          "sha256": "38da33657bb488f4f45ec143994187bd486e9bbb7f9f3911a333e1bcb498cff4"
+        },
+        {
+          "role": "modules",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/module-composition-v3.json",
+          "sha256": "c8237d16b8a2706fe40d880bec480acb5a9cf5093c7e882daff37a5cb8c3561d"
+        }
+      ],
+      "selection_rationale": {
+        "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/integration-choice.json",
+        "sha256": "a80939a201d4c818aaf9cc3467fbc08f9bd9e7a1ab85da9f987301215e2ed0dd"
+      },
+      "native_qualification": "requires actual allocated worker evidence; no gain or promotion claim",
+      "sha256": "063d64338f22d5bcdda5c5aed136519ea075aafc69230d4fb926ec66a05c7fee"
+    },
+    "candidate": {
+      "status": "integrated_frozen",
+      "candidate_id": "benchmark-g007-candidate-registry-r4-20260920T131200Z",
+      "models": [
+        "qwen3.8-flash",
+        "deepseek-v4.1-flash"
+      ],
+      "native_candidate_sha256": "8a69774039e4308de371d7f3f0b5e45b664a8b1293ee10c6e366ec7c0af972de",
+      "files": [
+        {
+          "role": "source",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/scored-source-v3.tgz",
+          "sha256": "3d82e5e2f25d19c3007f8652adecb01fd65a38f7b4802132248d15826a11ad2d"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-runtime.tgz",
+          "sha256": "e46a780e8906638e5dfa2755cb0e8ca2d0baf08a3c76512748facb1747d1cf32"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-sdk-overlay.tgz",
+          "sha256": "2409e2ab045ca7e78c3653af30c5ffe7f55fc930f199f6dea702a9b8cc1fc01b"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/memory-base.tgz",
+          "sha256": "39cd39ba7bbedaae58a80803b02265b719a4f72d8cde9c76531e2b58effede9c"
+        },
+        {
+          "role": "dependencies",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration-v4/pinned-python-dependencies.tar",
+          "sha256": "9fe11ace9a9863043c221d670da7b9738d904946f6e5930e267060fda77b7e9e"
+        },
+        {
+          "role": "prompt",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/candidate-prompt.md",
+          "sha256": "37a56624b3e09025d700b536efa69d120741b87c8c22414c724007f41566675c"
+        },
+        {
+          "role": "runtime",
+          "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/runtime-bindings.json",
+          "sha256": "38da33657bb488f4f45ec143994187bd486e9bbb7f9f3911a333e1bcb498cff4"
+        },
+        {
+          "role": "modules",
+          "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/module-composition-v3.json",
+          "sha256": "c8237d16b8a2706fe40d880bec480acb5a9cf5093c7e882daff37a5cb8c3561d"
+        }
+      ],
+      "selection_rationale": {
+        "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/integration-choice.json",
+        "sha256": "a80939a201d4c818aaf9cc3467fbc08f9bd9e7a1ab85da9f987301215e2ed0dd"
+      },
+      "native_qualification": "requires actual allocated worker evidence; no gain or promotion claim",
+      "sha256": "41d1abfc39e2bb090ed9a0f5076e4d1cd7730b2aaac65126b20b0cdf2de6c69a"
+    }
+  },
+  "verified_files": [
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/scored-source-v3.tgz",
+      "sha256": "3d82e5e2f25d19c3007f8652adecb01fd65a38f7b4802132248d15826a11ad2d",
+      "bytes": 146930
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-runtime.tgz",
+      "sha256": "e46a780e8906638e5dfa2755cb0e8ca2d0baf08a3c76512748facb1747d1cf32",
+      "bytes": 76959805
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/pinned-sdk-overlay.tgz",
+      "sha256": "2409e2ab045ca7e78c3653af30c5ffe7f55fc930f199f6dea702a9b8cc1fc01b",
+      "bytes": 7100
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/memory-base.tgz",
+      "sha256": "39cd39ba7bbedaae58a80803b02265b719a4f72d8cde9c76531e2b58effede9c",
+      "bytes": 662221
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration-v4/pinned-python-dependencies.tar",
+      "sha256": "9fe11ace9a9863043c221d670da7b9738d904946f6e5930e267060fda77b7e9e",
+      "bytes": 495534080
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/control-prompt.md",
+      "sha256": "fc3150914c9f202cadf6851b206f123afc92c3ba247f3e1e943771387e2f4171",
+      "bytes": 2758
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/runtime-bindings.json",
+      "sha256": "38da33657bb488f4f45ec143994187bd486e9bbb7f9f3911a333e1bcb498cff4",
+      "bytes": 1465
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/module-composition-v3.json",
+      "sha256": "c8237d16b8a2706fe40d880bec480acb5a9cf5093c7e882daff37a5cb8c3561d",
+      "bytes": 938
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/integration-choice.json",
+      "sha256": "a80939a201d4c818aaf9cc3467fbc08f9bd9e7a1ab85da9f987301215e2ed0dd",
+      "bytes": 2734
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/candidate-prompt.md",
+      "sha256": "37a56624b3e09025d700b536efa69d120741b87c8c22414c724007f41566675c",
+      "bytes": 5954
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g002-a565a966a81c/integration/runtime-recipe.json",
+      "sha256": "775cc3b6cfceb5cd27b9a7f5d50a2fd1acab797b982af773affc92f53b6af39a",
+      "bytes": 1212
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/source-publication.json",
+      "sha256": "35be802a30f71a54045919229d4fb677a01bf22a6cba5e9f65a9b48418b0114a",
+      "bytes": 1193
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/verify_worker_bindings.py",
+      "sha256": "00a33d349c4ec8c462229d4628702b6e2dd4ba52ca399ad84c9beef1eda1e56b",
+      "bytes": 1628
+    },
+    {
+      "path": "control/benchmark-checkpoints/service-registry-20260920T131200Z/repair-evidence.json",
+      "sha256": "0ab2f9375d039d3bdd87ddca7fb86210d95dbcfd6b504a91a084a5e59da910d9",
+      "bytes": 2125
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/integration/outer-repair.tar",
+      "sha256": "3d0c6c49cf24a3d88573e6d803297f964139adab71469bb2ff74db59943f43af",
+      "bytes": 645120
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/freeze.json",
+      "sha256": "7ddb05b1f7364aa771dde5757af20232a36b5781146274d04c398e908340e8e3",
+      "bytes": 254533
+    },
+    {
+      "path": "control/benchmark-checkpoints/benchmark-g007-43abfbf5fd2e/decision.json",
+      "sha256": "0f387c9b942c0455616fd0d1cac3889861056a07e730c359dbff20ee4c55b414",
+      "bytes": 2214
+    },
+    {
+      "path": "control/benchmark-checkpoints/service-registry-20260920T131200Z/terminal-readback.json",
+      "sha256": "8a69f3e6fdfe80b3e0a5b084a1e944ab3abf92cb4655612e127f7fb7f3dcd8a0",
+      "bytes": 2150
+    }
+  ],
+  "retention": "Retain deployed control and experimental candidate separately; no new selection or default promotion.",
+  "promotion": false,
+  "full_comparison_complete": false,
+  "holdout_sealed": true,
+  "denominator": {
+    "planned": 152,
+    "valid": 1,
+    "invalid": 8,
+    "unrun": 111,
+    "unavailable": 32
+  },
+  "reserved_gpu_hours_added": 0,
+  "next_owner": "original primary SID 01a0b429-03b5-7e90-9910-952b54f7bb7c; Astra high/Krill",
+  "remaining_work": [
+    "Final sealed-evaluation feasibility and audit before18:30, preserve final7200seconds from16:30; no holdout opened by this freeze.",
+    "Historical post-actor integrity cause UNKNOWN; no diagnostic rerun or invalid-row reclassification. Any future full32 comparison needs new cause-specific evidence and original resource checks."
+  ],
+  "loaded_code_sha256": "5d2e1e0865ad27d96980c19abf33c3898bf8e761dfea19421d02dcff844271b3"
+}

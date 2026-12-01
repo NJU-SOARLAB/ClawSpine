@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.key
+*.token
+/g1-adapter/assets/
+/data/
+/models/
+/conda-envs/
+/runs/
+/probes/

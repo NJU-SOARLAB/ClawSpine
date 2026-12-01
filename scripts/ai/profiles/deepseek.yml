@@ -1,0 +1,59 @@
+# Official production route: DeepSeek's 2026-09-10 release maps deepseek-flash
+# to V4.1 Flash. Do not substitute a guessed version id or an expiring alias.
+# This overlay is appended after the existing Qwen bundle. Disable that
+# adapter explicitly: an empty providers dictionary would merge, not clear it.
+- id: llm-pi-ai
+  disabled: true
+
+- id: llm-deepseek
+  disabled: false
+  config:
+    apiKeyEnv: DEEPSEEK_API_KEY
+    baseURL: https://api.deepseek.com
+    thinking: disabled
+    reasoningEffort: "off"
+    maxTokens: 8192
+    defaultContextWindow: 1000000
+    streamIdleTimeoutMs: 30000
+    # Native DSH tries the Files API before its inline-base64 fallback.
+    # Bound a failed file resolution; this is not a Safety HR budget change.
+    filesApiTimeoutMs: 1500
+    retryPolicy:
+      mode: normal
+      maxRetries: 0
+    models:
+      - id: deepseek-flash
+        name: DeepSeek V4.1 Flash
+        contextWindow: 1000000
+        inputModalities: [text, image]
+
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+
+- id: clawspine-dsh-runtime
+  config:
+    modelRoles:
+      - role: reasoning
+        provider: deepseek-official
+        model: deepseek-flash
+        requiredModalities: [text]
+        maxTokens: 8192
+      - role: vision
+        provider: deepseek-official
+        model: deepseek-flash
+        requiredModalities: [text, image]
+        maxTokens: 4096
+      - role: fast-safety
+        provider: deepseek-official
+        model: deepseek-flash
+        requiredModalities: [text]
+        # Correlated actuation audits repeat long opaque native tool-call IDs.
+        # 128 tokens truncated real verdicts; retain room for the complete JSON.
+        maxTokens: 512
+      - role: maintenance
+        provider: deepseek-official
+        model: deepseek-flash
+        requiredModalities: [text]
+        maxTokens: 2048

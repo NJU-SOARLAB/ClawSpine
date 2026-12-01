@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {"id":"original-route-pilot","title":"原始指令导航试跑","suite":"R2R-CE","kind":"route","source":"control/habitat/driver-pilot/terminal-a3.json","metrics_source":"reports/job-52541-health-summary.json","condition":"同一开发情景的双模型试跑；原始开发提示词。"},
+    {"id":"p1-route-comparison","title":"B0 / P1 提示词对照","suite":"R2R-CE","kind":"route","source":"control/habitat/prompt-authoring-a1/comparison.json","condition":"同一原始开发 episode，两个模型 × B0/P1；单样本对照，实际 GPU 型号未独立回读。"},
+    {"id":"eqa-development","title":"具身问答开发任务","suite":"MP3D-EQA","kind":"eqa","source":"control/habitat/native-goat-eqa-a2/eqa-terminal.json","condition":"原始开发问题，双模型 B0；到达环境终态不等于已经回答。"},
+    {"id":"goat-development","title":"GOAT 完整多目标序列","suite":"GOAT","kind":"goat","source":"control/habitat/native-goat-eqa-a2/goat-terminal.json","condition":"每个模型保留原始 10 个子目标分母；交付/停止子任务次数不等于成功数。"},
+    {"id":"p2-two-suite-comparison","title":"B0 / P2 跨任务对照","suite":"R2R-CE / RxR-CE","kind":"route","source":"control/habitat/prompt-authoring-a2/comparison.json","condition":"R2R 与 RxR 开发 episode，双模型 × 新 B0/P2；结果以终态回执为准。","optional":true}
+  ],
+  "in_progress": [
+    {"id":"p2-two-suite","title":"P2 与新 B0：R2R + RxR","planned":8,"source":"control/habitat/prompt-authoring-a2/checkpoint.json","result_group":"p2-two-suite-comparison","job_attempts":["prompt-authoring-a2-p2","prompt-authoring-a2-b0"]},
+    {"id":"g1-semantic-mission","title":"G1 场景中的语义导航任务","planned":2,"source":"control/g1/semantic-native-a2/readback.json","job_attempts":["g1-semantic-native-a2"]}
+  ]
+}

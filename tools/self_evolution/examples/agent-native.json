@@ -1,0 +1,20 @@
+{
+  "id": "agent-native-cpu-validation",
+  "limits": {
+    "max_workers": 4,
+    "max_gpus": 0,
+    "resource_classes": {"controller": 1, "codex": 2, "local": 2, "gpu": 1}
+  },
+  "agent_native": {
+    "enabled": true,
+    "controller_id": "clawspine-native-owner",
+    "profile": "krill",
+    "provider": "krill",
+    "reasoning_effort": "high",
+    "context_compaction_threshold": 60000,
+    "sandbox": "danger-full-access",
+    "goal": "在当前隔离工作区完成一次CPU编排验证：自主登记一个小型普通worker，等结果后接续，检查产物，再登记明确完成。不要启动GPU或旧实验。"
+  },
+  "search": {"enabled": false, "scopes": {}},
+  "repair": {"enabled": false}
+}

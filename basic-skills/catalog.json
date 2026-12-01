@@ -1,0 +1,24 @@
+{
+  "schema": "clawspine.basic-skills.v1",
+  "skills": [
+    {
+      "id": "sonic",
+      "name": "NVIDIA GEAR SONIC",
+      "kind": "whole-body-control",
+      "instructions": "sonic/SKILL.md",
+      "source": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+      "entryPoints": ["execute_whole_body", "execute_navigation", "execute_low_reflex"],
+      "description": "Whole-body motion tracking and balance on deployments configured with the SONIC controller. Read the live controller contract for supported commands."
+    },
+    {
+      "id": "pi05",
+      "name": "Physical Intelligence π0.5 base",
+      "kind": "vision-language-action-inference",
+      "instructions": "pi05/SKILL.md",
+      "source": "https://github.com/Physical-Intelligence/openpi",
+      "checkpoint": "gs://openpi-assets/checkpoints/pi05_base",
+      "entryPoints": ["pi05_infer"],
+      "description": "Pretrained base VLA: image slots, a 32-dimensional state and text produce a raw 50×32 action chunk. No additional task-specific training."
+    }
+  ]
+}
