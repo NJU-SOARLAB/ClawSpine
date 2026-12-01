@@ -11,7 +11,7 @@ Built by **[SOARLAB at Nanjing University](https://www.soar-lab.org/)** and rele
 [Architecture](docs/migration/ARCHITECTURE.md) ·
 [PiPER Guide](docs/guides/piper.md) ·
 [Contributing](CONTRIBUTING.md) ·
-[OhMyBeni (MONDO Beni Stack)](https://github.com/NJU-SOARLAB/oh-my-beni)
+[OhMyBeni (Mondo Beni Stack)](https://github.com/NJU-SOARLAB/oh-my-beni)
 
 ![Native DSH trajectory beside the G1 robot Dashboard with first- and third-person cameras](docs/assets/native-dashboard.png)
 
@@ -21,7 +21,7 @@ Built by **[SOARLAB at Nanjing University](https://www.soar-lab.org/)** and rele
 
 - **Native DSH integration:** Keep DSH conversations, tool trajectories, model selection, and plugin settings untouched while docking robot cameras, telemetry, and independent human stop controls right beside them.
 - **ClawSpine v2 Body Protocol & EventBridge:** Platform-neutral body contract (`@clawspine/dsh-runtime/body-protocol`), native DSH inbox event routing (`interrupt` / `wake` / `ambient`), bounded tool waits with automatic background handles, and one-shot human-only resume authority.
-- **Multi-embodiment adapters:** Ships with a persistent 100 Hz PiPER dual-arm Body Daemon (`playground/tools/piper`), a mobile/whole-body Unitree G1 / RoboDojo adapter, and the shared protocol used by **[OhMyBeni](https://github.com/NJU-SOARLAB/oh-my-beni)** for the MONDO Beni wheel-legged companion robot.
+- **Multi-embodiment adapters:** Ships with a persistent 100 Hz PiPER dual-arm Body Daemon (`playground/tools/piper`), a mobile/whole-body Unitree G1 / RoboDojo adapter, and the shared protocol used by **[OhMyBeni](https://github.com/NJU-SOARLAB/oh-my-beni)** for the Mondo Beni wheel-legged companion robot.
 - **Provider-neutral & reproducible:** DeepSeek Harness is the runtime framework, not a locked-in model vendor. Isolated workspaces and an outer evaluator keep infrastructure failures separate from task success.
 
 > This is experimental research software, not a safety-certified robot controller. Always keep a physical out-of-band E-stop ready when operating real hardware.
@@ -31,8 +31,8 @@ Built by **[SOARLAB at Nanjing University](https://www.soar-lab.org/)** and rele
 This release (`v0.2.0`) pins **Node 24**, **pnpm 11.7.0**, **DSH 0.2.2-rc.5**, and **Cordis 4.1.0**. Running full GPU physics simulation additionally requires the included [`playground/`](playground/) sources, an NVIDIA GPU / Docker runtime, and prepared Isaac/controller/scene assets.
 
 ```bash
-git clone https://github.com/NJU-SOARLAB/claw-spine.git
-cd claw-spine
+git clone https://github.com/NJU-SOARLAB/ClawSpine.git
+cd ClawSpine
 corepack pnpm@11.7.0 install --frozen-lockfile
 corepack pnpm@11.7.0 build
 
@@ -72,7 +72,7 @@ See [Contributing](CONTRIBUTING.md) for focused checks and experiment boundaries
 
 ## Ecosystem & Companion Repositories
 
-- **[OhMyBeni (`NJU-SOARLAB/oh-my-beni`)](https://github.com/NJU-SOARLAB/oh-my-beni):** Cross-platform Rust real-time stack, 3D cockpit, 15-state ESKF odometry, full-duplex DSP AEC voice, and native ROS 2 DDS bridge for MONDO Beni, pairing directly with ClawSpine `v0.2.0` (`DSH 0.2.2-rc.5`) via Git submodule.
+- **[OhMyBeni (`NJU-SOARLAB/oh-my-beni`)](https://github.com/NJU-SOARLAB/oh-my-beni):** Cross-platform Rust real-time stack, 3D cockpit, 15-state ESKF odometry, full-duplex DSP AEC voice, and native ROS 2 DDS bridge for Mondo Beni, pairing directly with ClawSpine `v0.2.0` (`DSH 0.2.2-rc.5`) via Git submodule.
 
 ## Documentation & Reports
 
